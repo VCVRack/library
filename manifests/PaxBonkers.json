@@ -1,7 +1,7 @@
 {
   "slug": "PaxBonkers",
   "name": "PaxBonkers",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "license": "GPL-3.0-or-later",
   "brand": "pax.bonkers",
   "author": "pax.bonkers",
@@ -62,6 +62,16 @@
         "Distortion",
         "Effect",
         "Waveshaper"
+      ]
+    },
+    {
+      "slug": "Lottchen",
+      "name": "Lottchen",
+      "description": "Two wavetable kicks, Lotte and Luise, sharing one sound core: a straight kick and one that steps out of line, with choke, accent, drift and a duck output. After Erich K\u00e4stner's Das doppelte Lottchen.",
+      "manualUrl": "https://github.com/paxbonkers/PaxBonkersVCV/blob/main/docs/Lottchen.md",
+      "tags": [
+        "Drum",
+        "Synth voice"
       ]
     }
   ]
