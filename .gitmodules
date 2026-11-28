@@ -1299,3 +1299,6 @@
 [submodule "repos/NegativeDamage"]
 	path = repos/NegativeDamage
 	url = https://github.com/mdwelsh/MesoTyphoonVCV
+[submodule "repos/AmetistaWaves"]
+	path = repos/AmetistaWaves
+	url = https://github.com/elaviolet/vcv-ametistawaves
