@@ -5110,7 +5110,7 @@
     }
   },
   "Bidoo": {
-    "buildTimestamp": 1795822248,
+    "buildTimestamp": 1795889179,
     "creationTimestamp": 1518016501.0,
     "modules": {
       "vOId": {
@@ -5304,6 +5304,9 @@
       },
       "PARTICULES": {
         "creationTimestamp": 1794420624
+      },
+      "PRISME": {
+        "creationTimestamp": 1795889179
       }
     }
   },
