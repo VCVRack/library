@@ -1302,3 +1302,6 @@
 [submodule "repos/AmetistaWaves"]
 	path = repos/AmetistaWaves
 	url = https://github.com/elaviolet/vcv-ametistawaves
+[submodule "repos/Nauta"]
+	path = repos/Nauta
+	url = https://github.com/alenauta/vcv-rack-mcu-bridge

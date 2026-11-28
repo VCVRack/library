@@ -20098,5 +20098,14 @@
         "creationTimestamp": 1795883841
       }
     }
+  },
+  "Nauta": {
+    "buildTimestamp": 1795885172,
+    "creationTimestamp": 1795885172,
+    "modules": {
+      "McuBridge": {
+        "creationTimestamp": 1795885172
+      }
+    }
   }
 }

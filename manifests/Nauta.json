@@ -1,0 +1,28 @@
+{
+  "slug": "Nauta",
+  "name": ".:nauta:.",
+  "version": "2.0.0",
+  "license": "MIT",
+  "brand": ".:nauta:.",
+  "author": "nauta",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/alenauta",
+  "pluginUrl": "https://github.com/alenauta/vcv-rack-mcu-bridge",
+  "manualUrl": "https://github.com/alenauta/vcv-rack-mcu-bridge/blob/main/MANUAL.md",
+  "sourceUrl": "https://github.com/alenauta/vcv-rack-mcu-bridge",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "McuBridge",
+      "name": "MCU Bridge",
+      "description": "Bidirectional Mackie Control Universal (MCU) parameter bridge with customizable per-module layouts and automatic profile persistence",
+      "tags": [
+        "MIDI",
+        "Controller",
+        "External",
+        "Utility"
+      ]
+    }
+  ]
+}
