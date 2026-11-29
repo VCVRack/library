@@ -1311,3 +1311,6 @@
 [submodule "repos/FightingPint"]
 	path = repos/FightingPint
 	url = https://github.com/agentf64/RackNavigator
+[submodule "repos/LjomiSystems"]
+	path = repos/LjomiSystems
+	url = https://github.com/andyxr/ljomi_tracker

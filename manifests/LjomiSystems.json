@@ -1,0 +1,26 @@
+{
+  "slug": "LjomiSystems",
+  "name": "Ljomi Systems",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Ljomi Systems",
+  "author": "Andy Deighton",
+  "authorEmail": "",
+  "authorUrl": "https://ljomi-systems.com",
+  "pluginUrl": "https://github.com/andyxr/ljomi_tracker",
+  "manualUrl": "https://github.com/andyxr/ljomi_tracker#readme",
+  "sourceUrl": "https://github.com/andyxr/ljomi_tracker",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "Tracker",
+      "name": "Tracker",
+      "description": "Six-lane stem player with Flux-mode DJ effects",
+      "tags": [
+        "Sampler",
+        "Effect"
+      ]
+    }
+  ]
+}
