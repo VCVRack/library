@@ -1305,3 +1305,6 @@
 [submodule "repos/Nauta"]
 	path = repos/Nauta
 	url = https://github.com/alenauta/vcv-rack-mcu-bridge
+[submodule "repos/SynTHBloK"]
+	path = repos/SynTHBloK
+	url = https://github.com/NoiZeeToyZ/SynTHBloK

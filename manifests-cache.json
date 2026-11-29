@@ -20110,5 +20110,77 @@
         "creationTimestamp": 1795885172
       }
     }
+  },
+  "SynTHBloK": {
+    "buildTimestamp": 1795970515,
+    "creationTimestamp": 1795970515,
+    "modules": {
+      "Blank": {
+        "creationTimestamp": 1795970515
+      },
+      "BlokMaster": {
+        "creationTimestamp": 1795970515
+      },
+      "FX": {
+        "creationTimestamp": 1795970515
+      },
+      "DualFilter": {
+        "creationTimestamp": 1795970515
+      },
+      "Euclid": {
+        "creationTimestamp": 1795970515
+      },
+      "GrainForge": {
+        "creationTimestamp": 1795970515
+      },
+      "JamProbe": {
+        "creationTimestamp": 1795970515
+      },
+      "Kick": {
+        "creationTimestamp": 1795970515
+      },
+      "Jam": {
+        "creationTimestamp": 1795970515
+      },
+      "Matrix8": {
+        "creationTimestamp": 1795970515
+      },
+      "Mix24": {
+        "creationTimestamp": 1795970515
+      },
+      "Mix8": {
+        "creationTimestamp": 1795970515
+      },
+      "Mix12": {
+        "creationTimestamp": 1795970515
+      },
+      "NoizeeFlagshipFilter": {
+        "creationTimestamp": 1795970515
+      },
+      "Player": {
+        "creationTimestamp": 1795970515
+      },
+      "PlayerView": {
+        "creationTimestamp": 1795970515
+      },
+      "Poly": {
+        "creationTimestamp": 1795970515
+      },
+      "Pulse": {
+        "creationTimestamp": 1795970515
+      },
+      "Quad": {
+        "creationTimestamp": 1795970515
+      },
+      "Resonator": {
+        "creationTimestamp": 1795970515
+      },
+      "SnareHat": {
+        "creationTimestamp": 1795970515
+      },
+      "Stereo": {
+        "creationTimestamp": 1795970515
+      }
+    }
   }
 }
