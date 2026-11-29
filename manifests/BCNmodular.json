@@ -1,18 +1,18 @@
 {
   "slug": "BCNmodular",
   "name": "BCNmodular",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "license": "GPL-3.0-or-later",
   "brand": "BCNmodular",
-  "description": "Probabilistic Voice Router, Arranger & Arrangement Structure Generator",
+  "description": "Probabilistic voice router, arrangement structure generator and micro-timing humanizer",
   "author": "Santi Fort",
-  "authorEmail": "bcnmodular.t36yq@aleeas.com",
+  "authorEmail": "santi@bcnmodular.com",
   "authorUrl": "https://github.com/santifort-commits/BCNmodular",
   "pluginUrl": "https://github.com/santifort-commits/BCNmodular",
-  "manualUrl": "https://github.com/santifort-commits/BCNmodular/raw/main/doc/BCNmodular_Manual_v2.1.pdf",
+  "manualUrl": "https://github.com/santifort-commits/BCNmodular/raw/main/doc/BCNmodular_Manual_v2.2.pdf",
   "sourceUrl": "https://github.com/santifort-commits/BCNmodular",
   "donateUrl": "",
-  "changelogUrl": "",
+  "changelogUrl": "https://github.com/santifort-commits/BCNmodular#changelog",
   "modules": [
     {
       "slug": "Maestro",
@@ -51,6 +51,17 @@
         "Clock modulator"
       ],
       "keywords": "expander channels link core probability density voice"
+    },
+    {
+      "slug": "OrganicClock",
+      "name": "OrganicClock",
+      "description": "Micro-timing humanizer for up to four gate or trigger channels, with a shared variation source, Beat Protect and a polyphonic align path",
+      "tags": [
+        "Clock modulator",
+        "Random",
+        "Polyphonic"
+      ],
+      "keywords": "humanize humanizer groove timing microtiming jitter swing feel drums gates delay lfsr"
     }
   ]
 }
