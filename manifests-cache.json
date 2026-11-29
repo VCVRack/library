@@ -20182,5 +20182,14 @@
         "creationTimestamp": 1795970515
       }
     }
+  },
+  "FightingPint": {
+    "buildTimestamp": 1795971865,
+    "creationTimestamp": 1795971865,
+    "modules": {
+      "Navigator": {
+        "creationTimestamp": 1795971865
+      }
+    }
   }
 }

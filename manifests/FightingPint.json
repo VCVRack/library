@@ -1,0 +1,23 @@
+{
+  "slug": "FightingPint",
+  "name": "Fighting Pint",
+  "brand": "Fighting Pint",
+  "version": "2.0.2",
+  "license": "GPL-3.0-or-later",
+  "author": "Fighting Pint",
+  "authorEmail": "agentf64@gmail.com",
+  "authorUrl": "",
+  "pluginUrl": "https://github.com/agentf64/RackNavigator",
+  "sourceUrl": "https://github.com/agentf64/RackNavigator",
+  "modules": [
+    {
+      "slug": "Navigator",
+      "name": "Navigator",
+      "description": "Pop-out minimap for navigating large racks",
+      "tags": [
+        "Utility",
+        "Visual"
+      ]
+    }
+  ]
+}

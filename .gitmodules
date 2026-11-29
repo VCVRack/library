@@ -1308,3 +1308,6 @@
 [submodule "repos/SynTHBloK"]
 	path = repos/SynTHBloK
 	url = https://github.com/NoiZeeToyZ/SynTHBloK
+[submodule "repos/FightingPint"]
+	path = repos/FightingPint
+	url = https://github.com/agentf64/RackNavigator
