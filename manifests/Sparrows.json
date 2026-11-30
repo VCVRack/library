@@ -1,23 +1,23 @@
 {
   "slug": "Sparrows",
   "name": "Sparrows",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "license": "GPL-3.0-or-later",
   "brand": "Sparrows",
   "author": "Marco Passerini",
   "authorEmail": "marco.passerini@gmail.com",
-  "pluginUrl": "https://github.com/mpasserini/SparrowsModules",
+  "pluginUrl": "https://github.com/mpasserini/SparrowsModules/blob/main/README.md",
   "authorUrl": "https://github.com/mpasserini",
-  "manualUrl": "https://github.com/mpasserini/SparrowsModules",
+  "manualUrl": "https://github.com/mpasserini/SparrowsModules/blob/main/MANUAL.md",
   "sourceUrl": "https://github.com/mpasserini/SparrowsModules",
-  "changelogUrl": "https://github.com/mpasserini/SparrowsModules",
+  "changelogUrl": "https://github.com/mpasserini/SparrowsModules/blob/main/CHANGELOG.md",
   "minRackVersion": "2.4.0",
   "modules": [
     {
       "slug": "Clockode",
       "name": "Clockode",
-      "description": "16 step sequencer shiftable step timing",
-      "manualUrl": "https://github.com/mpasserini/SparrowsModules",
+      "description": "A 16-step clock source with shiftable step timing. It generates its own clock (adjustable Tempo) or can be driven by an external clock, and outputs a trigger for each of the 16 steps. Step count is also CV-controllable.",
+      "manualUrl": "https://github.com/mpasserini/SparrowsModules/blob/main/MANUAL.md",
       "tags": [
         "Sequencer",
         "Clock generator",
@@ -27,8 +27,17 @@
     {
       "slug": "Gatto",
       "name": "Gatto",
-      "description": "16 step gate Sequencer with variable step length",
-      "manualUrl": "https://github.com/mpasserini/SparrowsModules",
+      "description": "A 16-step gate sequencer with variable step length. Each step has a trimmer to set its gate duration (0\u2013100%, this is the main difference from the other plugin called Gatto2), so you can go from tight ticks to overlapping legato gates. Gate output drives envelopes, or anything else that reacts to gates.",
+      "manualUrl": "https://github.com/mpasserini/SparrowsModules/blob/main/MANUAL.md",
+      "tags": [
+        "Sequencer"
+      ]
+    },
+    {
+      "slug": "Gatto2",
+      "name": "Gatto2",
+      "description": "A 16-step gate sequencer with variable step length. Each step has a trimmer to set its gate duration (0\u20132 sec, this is the main difference from the other plugin called Gatto), so you can go from tight ticks to overlapping legato gates. Gate output drives envelopes, or anything else that reacts to gates.",
+      "manualUrl": "https://github.com/mpasserini/SparrowsModules/blob/main/MANUAL.md",
       "tags": [
         "Sequencer"
       ]
@@ -36,8 +45,8 @@
     {
       "slug": "Civciv",
       "name": "Civciv",
-      "description": "16 step CV sequencer with octaves, slides, quantization",
-      "manualUrl": "https://github.com/mpasserini/SparrowsModules",
+      "description": "A 16-step CV sequencer for pitches, with per-step octave switches, quantization to semitones or microtonal scales (adjustable quantization setting), and a Slide (portamento) control with adjustable slide time. Outputs a CV signal.",
+      "manualUrl": "https://github.com/mpasserini/SparrowsModules/blob/main/MANUAL.md",
       "tags": [
         "Sequencer",
         "Quantizer"
@@ -46,8 +55,8 @@
     {
       "slug": "Triggo",
       "name": "Triggo",
-      "description": "16 step trigger sequencer",
-      "manualUrl": "https://github.com/mpasserini/SparrowsModules",
+      "description": "A compact 16-step trigger sequencer. Click in a pattern, set the number of steps, and it fires triggers on the active steps \u2014 a simple and fast way to program percussion or rhythmic accents.",
+      "manualUrl": "https://github.com/mpasserini/SparrowsModules/blob/main/MANUAL.md",
       "tags": [
         "Sequencer"
       ]
@@ -55,8 +64,8 @@
     {
       "slug": "Frisbee",
       "name": "Frisbee",
-      "description": "16 step sequencer shiftable step timing",
-      "manualUrl": "https://github.com/mpasserini/SparrowsModules",
+      "description": "A 16-step trigger sequencer with internal variable clock. The 16 step knobs indicate the time each step takes (0 to 2sec). The sequence can be started or looped.",
+      "manualUrl": "https://github.com/mpasserini/SparrowsModules/blob/main/MANUAL.md",
       "tags": [
         "Sequencer",
         "Clock generator",
