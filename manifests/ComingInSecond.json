@@ -1,7 +1,7 @@
 {
   "slug": "ComingInSecond",
   "name": "Coming in Second",
-  "version": "2.4.0",
+  "version": "2.5.1",
   "license": "GPL-3.0-or-later",
   "brand": "Coming in Second",
   "author": "Jeremy Jensen",
@@ -72,6 +72,18 @@
         "Attenuator",
         "Utility",
         "Polyphonic"
+      ]
+    },
+    {
+      "slug": "EvansHowl",
+      "name": "Evan's Howl",
+      "description": "Four chiptune oscillators: three pulse waves and a triangle/noise voice, with gates, sync, ring mod and a little sequencer",
+      "manualUrl": "https://github.com/cominginsecond/ComingInSecond#evans-howl",
+      "tags": [
+        "VCO",
+        "Noise",
+        "Mixer",
+        "Sequencer"
       ]
     }
   ]
