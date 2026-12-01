@@ -1,7 +1,7 @@
 {
   "slug": "AmetistaWaves",
   "name": "Ametista Waves",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "license": "GPL-3.0-or-later",
   "brand": "Ametista Waves",
   "author": "Daniela Bevilacqua",
@@ -14,16 +14,81 @@
   "changelogUrl": "https://github.com/elaviolet/vcv-ametistawaves/blob/main/CHANGELOG.md",
   "modules": [
     {
+      "slug": "StellarMandala",
+      "name": "Stellar Mandala",
+      "description": "Spatial chord oscillator: every voice is a mandala of circles turning on circles, drawn exactly as it sounds; chord, strum or arpeggio; three views with their own sound, voices orbiting around your head, binaural beat",
+      "tags": [
+        "Oscillator",
+        "Arpeggiator",
+        "Polyphonic",
+        "Visual"
+      ],
+      "manualUrl": "https://github.com/elaviolet/vcv-ametistawaves#stellar-mandala"
+    },
+    {
+      "slug": "Harmono",
+      "name": "Harmono",
+      "description": "Harmonograph expander for Stellar Mandala: the chord drawn as pendulums at the ratios of its voices; just intonation switch; X/Y scope with a trail on its own",
+      "tags": [
+        "Expander",
+        "Visual",
+        "Utility"
+      ],
+      "manualUrl": "https://github.com/elaviolet/vcv-ametistawaves#harmono"
+    },
+    {
+      "slug": "Celestia",
+      "name": "Celestia",
+      "description": "Chord progression sequencer drawn on the circle of fifths: root and chord type for Stellar Mandala, progressions inside a major, minor or lydian scale, with variations",
+      "tags": [
+        "Sequencer",
+        "Visual"
+      ],
+      "manualUrl": "https://github.com/elaviolet/vcv-ametistawaves#celestia"
+    },
+    {
+      "slug": "Alchimia",
+      "name": "Alchimia",
+      "description": "Ethereal stereo filter: warm drive (Ignis), LP/BP/HP morph, then a colour stage: Luna comb, Sol sweeping low-pass, Aether air and the Ouroboros circling echo, all raised by Elixir",
+      "tags": [
+        "Filter",
+        "Effect",
+        "Visual"
+      ],
+      "manualUrl": "https://github.com/elaviolet/vcv-ametistawaves#alchimia"
+    },
+    {
+      "slug": "Ametista",
+      "name": "Ametista",
+      "description": "Ethereal shimmer reverb: a tail that climbs by octaves or fifths, glass chimes tuned to what you play, and Crystallize to freeze the sound",
+      "tags": [
+        "Effect",
+        "Reverb",
+        "Visual"
+      ],
+      "manualUrl": "https://github.com/elaviolet/vcv-ametistawaves#ametista"
+    },
+    {
       "slug": "VenusRose",
       "name": "Venus Rose",
-      "description": "Orbital modulator: the 8-year dance of Venus and Earth as X/Y, nearness, meetings, evening star, retrograde, a sky melody and a stereo planetary drone",
+      "description": "Orbital modulator: the 8-year dance of Venus and Earth as X/Y, nearness, meetings, morning star, retrograde, a sky melody and a stereo planetary drone",
       "tags": [
-        "LFO",
+        "Low-frequency oscillator",
         "Function generator",
         "Sequencer",
         "Oscillator",
         "Visual"
-      ]
+      ],
+      "manualUrl": "https://github.com/elaviolet/vcv-ametistawaves#venus-rose"
+    },
+    {
+      "slug": "Blank8",
+      "name": "Blank 8 HP",
+      "description": "Ametista Waves blank panel",
+      "tags": [
+        "Blank"
+      ],
+      "manualUrl": "https://github.com/elaviolet/vcv-ametistawaves#blank-8-hp"
     }
   ]
 }
