@@ -1,0 +1,39 @@
+{
+  "slug": "FikAudio",
+  "name": "Fik Audio",
+  "version": "2.1.0",
+  "license": "GPL-3.0-or-later",
+  "description": "Extreme time-stretching: Paulstretch and its multi-head expander",
+  "brand": "Fik Audio",
+  "author": "fik",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/fikster",
+  "pluginUrl": "https://github.com/fikster/FikAudio",
+  "manualUrl": "https://github.com/fikster/FikAudio/blob/main/docs/Paulstretch-Manual.pdf",
+  "sourceUrl": "https://github.com/fikster/FikAudio",
+  "donateUrl": "",
+  "changelogUrl": "https://github.com/fikster/FikAudio/blob/main/CHANGELOG.md",
+  "minRackVersion": "2.4.0",
+  "modules": [
+    {
+      "slug": "Paulstretch",
+      "name": "Paulstretch",
+      "description": "Extreme time-stretch of a recorded buffer (Paul's Extreme Sound Stretch)",
+      "tags": [
+        "Effect",
+        "Sampler",
+        "Recording"
+      ]
+    },
+    {
+      "slug": "PaulstretchHeads",
+      "name": "Paulstretch Heads",
+      "description": "Expander for Paulstretch: four more stretch heads on its buffer, each with its own stretch, pitch, start, freeze, reverse, scan and outputs; up to three can be chained",
+      "tags": [
+        "Effect",
+        "Expander",
+        "Sampler"
+      ]
+    }
+  ]
+}
