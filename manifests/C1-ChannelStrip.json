@@ -1,20 +1,21 @@
 {
   "slug": "C1-ChannelStrip",
   "name": "C1 Channel Strip",
-  "version": "2.1.6",
+  "version": "2.1.7",
   "license": "GPL-3.0-or-later",
   "brand": "Twisted Cable",
   "author": "Latif Karoumi",
   "authorEmail": "",
   "authorUrl": "",
   "pluginUrl": "",
-  "manualUrl": "",
+  "manualUrl": "https://eurikon.github.io/TwistedCable/free/c1-channelstrip/",
   "sourceUrl": "https://github.com/Eurikon/C1-ChannelStrip",
   "donateUrl": "",
   "changelogUrl": "",
   "modules": [
     {
       "slug": "ChanIn",
+      "manualUrl": "https://eurikon.github.io/TwistedCable/free/c1-channelstrip/manual/chan-in/",
       "name": "CHAN-IN",
       "description": "Input with VCA, high/low cuts, and phase invert",
       "tags": [
@@ -26,6 +27,7 @@
     },
     {
       "slug": "ChanInCV",
+      "manualUrl": "https://eurikon.github.io/TwistedCable/free/c1-channelstrip/manual/chi-x/",
       "name": "CHI-X",
       "description": "CV expander for CHAN-IN",
       "tags": [
@@ -35,6 +37,7 @@
     },
     {
       "slug": "Shape",
+      "manualUrl": "https://eurikon.github.io/TwistedCable/free/c1-channelstrip/manual/shape/",
       "name": "SHAPE",
       "description": "Gate with metering and sidechain",
       "tags": [
@@ -45,6 +48,7 @@
     },
     {
       "slug": "ShapeCV",
+      "manualUrl": "https://eurikon.github.io/TwistedCable/free/c1-channelstrip/manual/sh-x/",
       "name": "SH-X",
       "description": "CV expander for SHAPE",
       "tags": [
@@ -54,6 +58,7 @@
     },
     {
       "slug": "C1EQ",
+      "manualUrl": "https://eurikon.github.io/TwistedCable/free/c1-channelstrip/manual/eq/",
       "name": "C1-EQ",
       "description": "4 band EQ with analog character",
       "tags": [
@@ -63,6 +68,7 @@
     },
     {
       "slug": "C1COMP",
+      "manualUrl": "https://eurikon.github.io/TwistedCable/free/c1-channelstrip/manual/comp/",
       "name": "C1-COMP",
       "description": "Compressor with 4 modes",
       "tags": [
@@ -72,6 +78,7 @@
     },
     {
       "slug": "C1COMPCV",
+      "manualUrl": "https://eurikon.github.io/TwistedCable/free/c1-channelstrip/manual/com-x/",
       "name": "COM-X",
       "description": "CV expander for C1-COMP",
       "tags": [
@@ -81,6 +88,7 @@
     },
     {
       "slug": "ChanOut",
+      "manualUrl": "https://eurikon.github.io/TwistedCable/free/c1-channelstrip/manual/chan-out/",
       "name": "CHAN-OUT",
       "description": "Output with saturation and limiting",
       "tags": [
@@ -91,6 +99,7 @@
     },
     {
       "slug": "ChanOutCV",
+      "manualUrl": "https://eurikon.github.io/TwistedCable/free/c1-channelstrip/manual/cho-x/",
       "name": "CHO-X",
       "description": "CV expander for CHAN-OUT",
       "tags": [
