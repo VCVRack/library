@@ -1,0 +1,20 @@
+{
+  "slug": "slimtome",
+  "name": "slimtome",
+  "version": "2.1.86",
+  "license": "GPL-3.0-or-later",
+  "brand": "slimtome",
+  "author": "EFM Rack project",
+  "modules": [
+    {
+      "slug": "FM1Rack",
+      "name": "EFM Rack",
+      "description": "Play up to two independently routed FM-1 firmware engines in one Rack module.",
+      "tags": [
+        "Synth voice",
+        "Digital"
+      ]
+    }
+  ],
+  "sourceUrl": "https://github.com/slimtome-svg/efm-rack"
+}

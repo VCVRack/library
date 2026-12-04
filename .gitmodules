@@ -1317,3 +1317,6 @@
 [submodule "repos/FikAudio"]
 	path = repos/FikAudio
 	url = https://github.com/fikster/FikAudio
+[submodule "repos/slimtome"]
+	path = repos/slimtome
+	url = https://github.com/slimtome-svg/efm-rack
