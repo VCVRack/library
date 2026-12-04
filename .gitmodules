@@ -1320,3 +1320,6 @@
 [submodule "repos/slimtome"]
 	path = repos/slimtome
 	url = https://github.com/slimtome-svg/efm-rack
+[submodule "repos/DeadAir"]
+	path = repos/DeadAir
+	url = https://codeberg.org/null4bl3/DeadAir

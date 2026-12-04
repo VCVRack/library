@@ -1,0 +1,61 @@
+{
+  "slug": "DeadAir",
+  "name": "DeadAir",
+  "version": "2.0.2",
+  "license": "GPL-3.0-or-later",
+  "brand": "Dead Air",
+  "author": "Eik Amen / null4bl3",
+  "authorEmail": "fremadbagud@gmail.com",
+  "authorUrl": "",
+  "pluginUrl": "https://codeberg.org/null4bl3/DeadAir",
+  "manualUrl": "",
+  "sourceUrl": "https://codeberg.org/null4bl3/DeadAir",
+  "donateUrl": "https://www.paypal.com/donate/?hosted_button_id=4LAC498G39372",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "MiniFM",
+      "name": "MiniFM",
+      "description": "3-op FM/ring-mod oscillator with MiniFreak-style Wave/Timbre/Shape macros, resonant filter, and CV control.",
+      "tags": [
+        "Oscillator"
+      ]
+    },
+    {
+      "slug": "AudioCue",
+      "name": "AudioCue",
+      "description": "A cue-point sample player. Load a folder of WAV files, drop up to 8 cursors anywhere in the active sample's waveform, and trigger each cursor independently with its own trigger input, audio output, and AD envelope.",
+      "tags": [
+        "Sampler"
+      ]
+    },
+    {
+      "slug": "MiniBass",
+      "name": "MiniBass",
+      "description": "West Coast-style bass oscillator: saturate, fold, and grit macros with hard sync, anti-aliased at 4x oversampling, and CV control over all three macros.",
+      "tags": [
+        "Oscillator",
+        "Waveshaper"
+      ]
+    },
+    {
+      "slug": "MiniNoise",
+      "name": "MiniNoise",
+      "description": "A noise VCO, inspired by the Arturia MiniFreak noise engine. MiniNoise combines three morphing noise types \u2014 particle crackle, white noise, and inharmonic metallic FM-ish shimmer \u2014 with a pitch-tracking filter and an internal tonal oscillator, all tuned from a single 1V/oct pitch pipeline.",
+      "tags": [
+        "Oscillator"
+      ]
+    },
+    {
+      "slug": "Crox",
+      "name": "Crox",
+      "description": "An opinionated percussion sequencer with a slight random drift.",
+      "tags": [
+        "Oscillator",
+        "Random",
+        "Sequencer",
+        "Synth voice"
+      ]
+    }
+  ]
+}
