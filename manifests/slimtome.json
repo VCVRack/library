@@ -1,7 +1,7 @@
 {
   "slug": "slimtome",
   "name": "slimtome",
-  "version": "2.1.87",
+  "version": "2.1.88",
   "license": "GPL-3.0-or-later",
   "brand": "slimtome",
   "author": "EFM Rack project",
@@ -9,12 +9,14 @@
     {
       "slug": "FM1Rack",
       "name": "EFM Rack",
-      "description": "Play up to two independently routed FM-1 firmware engines in one Rack module.",
+      "description": "Choose from 100 M-VAVE FM-1 engines, play two together via MIDI or CV, and crossfade between them or route each to its own stereo effects.",
       "tags": [
         "Synth voice",
         "Digital"
       ]
     }
   ],
-  "sourceUrl": "https://github.com/slimtome-svg/efm-rack"
+  "sourceUrl": "https://github.com/slimtome-svg/efm-rack",
+  "pluginUrl": "https://efmrack.com/",
+  "manualUrl": "https://efmrack.com/assets/EFM-Rack-User-Manual-100-Engines.pdf"
 }
