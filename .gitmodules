@@ -1326,3 +1326,6 @@
 [submodule "repos/Atomic"]
 	path = repos/Atomic
 	url = https://github.com/jakub-ciupinski/Atomic
+[submodule "repos/MeltedElectronics"]
+	path = repos/MeltedElectronics
+	url = https://github.com/meltdream/melted-electronics-vcv

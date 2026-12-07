@@ -1,0 +1,40 @@
+{
+  "slug": "MeltedElectronics",
+  "name": "Melted Electronics",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Melted Electronics",
+  "author": "Melted Electronics",
+  "authorUrl": "https://meltedelectronics.com",
+  "pluginUrl": "https://meltedelectronics.com/raster-weaver/",
+  "manualUrl": "https://github.com/meltdream/melted-electronics-vcv#readme",
+  "sourceUrl": "https://github.com/meltdream/melted-electronics-vcv",
+  "changelogUrl": "https://github.com/meltdream/melted-electronics-vcv/blob/main/CHANGELOG.md",
+  "modules": [
+    {
+      "slug": "RasterWeaverLink",
+      "name": "Raster Weaver Link",
+      "description": "Controls the Raster Weaver video synthesizer over OSC: macros, crossfader, stage control, any parameter by touching it, audio envelopes",
+      "manualUrl": "https://github.com/meltdream/melted-electronics-vcv#readme",
+      "tags": [
+        "Controller",
+        "External",
+        "Envelope follower",
+        "Visual"
+      ],
+      "keywords": "OSC video synthesizer Raster Weaver"
+    },
+    {
+      "slug": "RasterWeaverTargets",
+      "name": "Raster Weaver Targets",
+      "description": "Eight more targets for Raster Weaver Link: CV to any control in Raster Weaver. Place to the right of Link; chain as many as you need.",
+      "manualUrl": "https://github.com/meltdream/melted-electronics-vcv#more-targets-raster-weaver-targets",
+      "tags": [
+        "External",
+        "Expander",
+        "Visual"
+      ],
+      "keywords": "OSC video synthesizer Raster Weaver"
+    }
+  ]
+}
