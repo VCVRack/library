@@ -1,7 +1,7 @@
 {
   "slug": "bikeshed",
   "name": "Bikeshed",
-  "version": "2.1.2",
+  "version": "2.2.0",
   "license": "GPL-3.0-or-later",
   "brand": "Bikeshed",
   "author": "Mike Marion",
@@ -14,9 +14,18 @@
   "changelogUrl": "https://github.com/marionm/bikeshed-vcv-rack/blob/main/CHANGELOG.md",
   "modules": [
     {
+      "slug": "Breakpoint",
+      "name": "Breakpoint",
+      "description": "Time-stretched buffer delay with adjustable playback speed of the delayed signal",
+      "manualUrl": "https://github.com/marionm/bikeshed-vcv-rack/blob/main/doc/Breakpoint.md",
+      "tags": [
+        "Delay"
+      ]
+    },
+    {
       "slug": "EntropyPool",
       "name": "Entropy Pool",
-      "description": "Indexable randomness",
+      "description": "240 step sliceable, randomizable sequencer",
       "manualUrl": "https://github.com/marionm/bikeshed-vcv-rack/blob/main/doc/EntropyPool.md",
       "tags": [
         "Random",
@@ -26,7 +35,7 @@
     {
       "slug": "EntropyPuddle",
       "name": "Entropy Puddle",
-      "description": "Indexable randomness",
+      "description": "96 step sliceable, randomizable sequencer",
       "manualUrl": "https://github.com/marionm/bikeshed-vcv-rack/blob/main/doc/EntropyPuddle.md",
       "tags": [
         "Random",
