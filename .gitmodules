@@ -1323,3 +1323,6 @@
 [submodule "repos/DeadAir"]
 	path = repos/DeadAir
 	url = https://codeberg.org/null4bl3/DeadAir
+[submodule "repos/Atomic"]
+	path = repos/Atomic
+	url = https://github.com/jakub-ciupinski/Atomic
