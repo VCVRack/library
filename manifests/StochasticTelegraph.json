@@ -1,7 +1,7 @@
 {
   "slug": "StochasticTelegraph",
   "name": "Stochastic Telegraph",
-  "version": "2.0.31",
+  "version": "2.0.32",
   "minRackVersion": "2.6.1",
   "license": "GPL-3.0-or-later",
   "brand": "Stochastic Telegraph",
@@ -36,6 +36,7 @@
       "manualUrl": "https://github.com/mahlenmorris/VCVRack/blob/main/Memory.md#brainwash",
       "tags": [
         "Expander",
+        "Polyphonic",
         "Recording",
         "Sampler"
       ]
@@ -91,6 +92,7 @@
       "manualUrl": "https://github.com/mahlenmorris/VCVRack/blob/main/Memory.md#embellish",
       "tags": [
         "Expander",
+        "Polyphonic",
         "Recording",
         "Sampler"
       ]
@@ -114,6 +116,7 @@
       "tags": [
         "Delay",
         "Expander",
+        "Polyphonic",
         "Sampler"
       ]
     },
@@ -145,6 +148,7 @@
       "manualUrl": "https://github.com/mahlenmorris/VCVRack/blob/main/Memory.md#memorycv",
       "tags": [
         "Recording",
+        "Polyphonic",
         "Sampler"
       ]
     },
@@ -156,6 +160,7 @@
       "tags": [
         "Delay",
         "Expander",
+        "Polyphonic",
         "Sampler"
       ]
     },
