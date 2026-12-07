@@ -1,7 +1,7 @@
 {
   "slug": "RobotBoy",
   "name": "Robot Boy",
-  "version": "2.5.1",
+  "version": "2.6.0",
   "license": "MIT",
   "sourceUrl": "https://github.com/gabriel-roth/RobotBoy",
   "manualUrl": "https://github.com/gabriel-roth/RobotBoy#readme",
@@ -116,6 +116,24 @@
         "Recording",
         "Controller",
         "Envelope generator"
+      ]
+    },
+    {
+      "slug": "Mockingbird",
+      "name": "Mockingbird",
+      "description": "Step recorder: records stepped CV and plays it back as an editable step sequencer.",
+      "tags": [
+        "Sequencer",
+        "Recording"
+      ]
+    },
+    {
+      "slug": "MockingbirdChick",
+      "name": "Chick",
+      "description": "Mockingbird expander: eight more edit cursors, each with Select and Edit knobs and Edit CV.",
+      "tags": [
+        "Sequencer",
+        "Expander"
       ]
     },
     {
