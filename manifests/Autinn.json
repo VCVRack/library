@@ -1,7 +1,7 @@
 {
   "slug": "Autinn",
   "name": "Autinn",
-  "version": "2.6.32",
+  "version": "2.6.36",
   "minRackVersion": "2.4.0",
   "license": "GPL-3.0-or-later",
   "brand": "Autinn",
@@ -10,10 +10,10 @@
   "authorEmail": "",
   "authorUrl": "",
   "pluginUrl": "",
-  "manualUrl": "https://github.com/NikolaiVChr/Autinn/wiki",
+  "manualUrl": "https://library.vcvrack.com/Autinn#manual",
   "sourceUrl": "https://github.com/NikolaiVChr/Autinn",
   "donateUrl": "https://www.paypal.me/autinn",
-  "changelogUrl": "https://github.com/NikolaiVChr/Autinn/wiki/Changelog",
+  "changelogUrl": "https://library.vcvrack.com/Autinn/Changelog",
   "modules": [
     {
       "slug": "Amp",
@@ -121,6 +121,7 @@
       "tags": [
         "Filter",
         "Physical modeling",
+        "Polyphonic",
         "Dual"
       ]
     },
@@ -132,6 +133,7 @@
       "tags": [
         "Filter",
         "Physical modeling",
+        "Polyphonic",
         "Dual"
       ]
     },

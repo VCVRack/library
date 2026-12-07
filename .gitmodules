@@ -605,7 +605,7 @@
 	url = https://github.com/kilpatrickaudio/Kilpatrick-Toolbox.git
 [submodule "repos/Autinn"]
 	path = repos/Autinn
-	url = https://github.com/NikolaiVChr/Autinn.git
+	url = https://github.com/NikolaiVChr/Autinn
 [submodule "repos/htLocal"]
 	path = repos/htLocal
 	url = https://github.com/HTlocal/VCV-Modules-HTLocal.git
