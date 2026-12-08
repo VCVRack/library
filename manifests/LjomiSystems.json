@@ -1,15 +1,15 @@
 {
   "slug": "LjomiSystems",
   "name": "Ljomi Systems",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "license": "GPL-3.0-or-later",
   "brand": "Ljomi Systems",
   "author": "Andy Deighton",
   "authorEmail": "",
   "authorUrl": "https://ljomi-systems.com",
-  "pluginUrl": "https://github.com/andyxr/ljomi_tracker",
-  "manualUrl": "https://github.com/andyxr/ljomi_tracker#readme",
-  "sourceUrl": "https://github.com/andyxr/ljomi_tracker",
+  "pluginUrl": "https://github.com/andyxr/ljomi-systems",
+  "manualUrl": "https://github.com/andyxr/ljomi-systems#readme",
+  "sourceUrl": "https://github.com/andyxr/ljomi-systems",
   "donateUrl": "",
   "changelogUrl": "",
   "modules": [
@@ -20,7 +20,17 @@
       "tags": [
         "Sampler",
         "Effect"
-      ]
+      ],
+      "manualUrl": "https://github.com/andyxr/ljomi-systems/blob/main/docs/Tracker.md"
+    },
+    {
+      "slug": "Vol",
+      "name": "Vol",
+      "description": "CV routing to samples",
+      "tags": [
+        "Sampler"
+      ],
+      "manualUrl": "https://github.com/andyxr/ljomi-systems/blob/main/docs/Vol.md"
     }
   ]
 }

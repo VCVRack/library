@@ -1310,7 +1310,7 @@
 	url = https://github.com/agentf64/RackNavigator
 [submodule "repos/LjomiSystems"]
 	path = repos/LjomiSystems
-	url = https://github.com/andyxr/ljomi_tracker
+	url = https://github.com/andyxr/ljomi-systems
 [submodule "repos/FikAudio"]
 	path = repos/FikAudio
 	url = https://github.com/fikster/FikAudio
