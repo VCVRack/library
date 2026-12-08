@@ -1,7 +1,7 @@
 {
   "slug": "Xiehuo",
   "name": "Xiehuo",
-  "version": "2.3.0",
+  "version": "2.9.0",
   "license": "GPL-3.0-or-later",
   "brand": "Xiehuo",
   "author": "Xiehuo",
@@ -11,24 +11,27 @@
   "sourceUrl": "https://github.com/Xiehuo0624/SpectralDissector-VCV",
   "donateUrl": "",
   "changelogUrl": "https://github.com/Xiehuo0624/SpectralDissector-VCV/blob/main/CHANGELOG.md",
+  "minRackVersion": "2.6.0",
   "modules": [
     {
       "slug": "SpectralDissector",
       "name": "Spectral Dissector",
-      "description": "High-fidelity 10-band spectral dissector (HPSS harmonic/noise/percussive separation).",
+      "description": "10-band spectral dissector: STFT + per-bin HPSS harmonic/noise/percussive separation, cepstral denoise gate, 8 harmonic bands + gated residual + percussive output, spectrum analyzer, 8 CV inputs. Aligned to M4L 26.11.08; VCV extensions: FFT-size switch, per-band gains, output trims.",
       "tags": [
         "Effect",
         "Utility"
-      ]
+      ],
+      "keywords": "spectral dissector hpss harmonic percussive noise separation stft fft cepstrum band split"
     },
     {
       "slug": "SpectralDissectorEXP",
       "name": "Spectral Dissector EXP",
-      "description": "Right-channel breakout expander for Spectral Dissector: 1 mono R input plus 12 mono outputs (Dry R, Band 1-10 R, Mix R). Audio only.",
+      "description": "Right-channel breakout for Spectral Dissector: 1 mono R input plus 12 mono outputs (Dry R, Band 1-10 R, Mix R). Audio only.",
       "tags": [
         "Expander",
         "Utility"
-      ]
+      ],
+      "keywords": "expander breakout right channel"
     }
   ]
 }
