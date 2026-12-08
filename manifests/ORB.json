@@ -1,0 +1,44 @@
+{
+  "slug": "ORB",
+  "name": "ORB",
+  "version": "2.6.0",
+  "license": "GPL-3.0-only",
+  "brand": "ORB",
+  "author": "deenbee",
+  "pluginUrl": "https://github.com/deenbee/Orb-Bass",
+  "manualUrl": "https://github.com/deenbee/Orb-Bass#readme",
+  "sourceUrl": "https://github.com/deenbee/Orb-Bass",
+  "modules": [
+    {
+      "slug": "Bass",
+      "name": "Bass",
+      "description": "Acid bass voice with a 16-step sequencer and random patterns, sample-exact port of the OpenRB-338 engine",
+      "tags": [
+        "Synth voice",
+        "Sequencer",
+        "Random"
+      ]
+    },
+    {
+      "slug": "FX",
+      "name": "FX",
+      "description": "Distortion, tempo-synced delay and compressor in series, sample-exact port of the OpenRB-338 engine's effects",
+      "tags": [
+        "Distortion",
+        "Delay",
+        "Compressor",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "PCF",
+      "name": "PCF",
+      "description": "Pattern controlled filter: 55 trigger patterns synced to a clock drive a low-pass or band-pass filter's envelope, sample-exact port of the OpenRB-338 engine's PCF",
+      "tags": [
+        "Filter",
+        "Effect"
+      ]
+    }
+  ],
+  "minRackVersion": "2.4.0"
+}

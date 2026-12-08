@@ -1329,3 +1329,6 @@
 [submodule "repos/MeltedElectronics"]
 	path = repos/MeltedElectronics
 	url = https://github.com/meltdream/melted-electronics-vcv
+[submodule "repos/ORB"]
+	path = repos/ORB
+	url = https://github.com/deenbee/Orb-Bass
