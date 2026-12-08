@@ -1,6 +1,5 @@
 import os
 import re
-import shlex
 import subprocess
 import sys
 import termios
@@ -108,36 +107,28 @@ def choose(prompt, choices):
 		termios.tcsetattr(fd, termios.TCSADRAIN, settings)
 
 
-def run(command, *args, cwd=None, input=None, capture_stdout=False, capture_stderr=False, raise_on_nonzero=True):
-	env = None
-	if cwd:
-		env = os.environ.copy()
-		# Some programs read the PWD environment variable, and we're not calling a shell that automatically sets it, so set it here.
-		env['PWD'] = os.path.abspath(cwd)
-	stdout = subprocess.PIPE if capture_stdout else subprocess.DEVNULL
-	# Merge streams when both are captured.
-	if capture_stdout and capture_stderr:
-		stderr = subprocess.STDOUT
-	else:
-		stderr = subprocess.PIPE if capture_stderr else subprocess.DEVNULL
-	result = subprocess.run([command, *args], cwd=cwd, env=env, input=input, stdout=stdout, stderr=stderr, text=True)
-	output = result.stdout if capture_stdout else result.stderr
-	if raise_on_nonzero and result.returncode != 0:
-		message = f"Command exited with status {result.returncode}:\n{shlex.join([command, *args])}"
-		if cwd:
-			message += f"\nWorking directory: {cwd!r}"
-		if output:
-			message += f"\n\n{output}"
-		raise RuntimeError(message)
-	return output
+def run(command, *args, stdout=False, stderr=False, stdin=None, raise_on_error=True, cwd=None, env=None):
+	environ = os.environ.copy()
+	if env:
+		environ.update(env)
+	if cwd is not None:
+		environ["PWD"] = os.path.abspath(cwd)
+	stdout_pipe = subprocess.PIPE if stdout else subprocess.DEVNULL
+	stderr_pipe = subprocess.PIPE if stderr else subprocess.DEVNULL
+	result = subprocess.run([command, *args], stdout=stdout_pipe, stderr=stderr_pipe, input=stdin, check=raise_on_error, cwd=cwd, env=environ, text=True)
+	return result.stdout if stdout else result.stderr
 
 
-def run_retry(command, *args, cwd=None):
+def run_retry(*args, **kwargs):
+	"""Calls run() and prompts to retry if the command fails.
+	Returns captured output on success, or an empty string if outputs are disabled, or None if the user ignores a failure.
+	"""
 	while True:
 		try:
-			run(command, *args, cwd=cwd, capture_stderr=True)
-			return True
-		except Exception as error:
-			warn(error)
+			return run(*args, **kwargs) or ""
+		except subprocess.CalledProcessError as exception:
+			warn(exception)
+			if exception.stderr:
+				warn(exception.stderr.rstrip())
 			if choose("[r]etry, [i]gnore: ", "ri") == "i":
-				return False
+				return None

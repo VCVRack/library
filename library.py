@@ -5,6 +5,7 @@ import sys
 import os
 import json
 import shutil
+import subprocess
 import webbrowser
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from urllib.parse import urlsplit
@@ -131,13 +132,13 @@ def review(paths=None, commit=None, repo_url=None):
 		return
 
 	info("Pulling library repo")
-	run_retry("git", "pull")
+	run_retry("git", "pull", stderr=True)
 
 	info("Synchronizing submodule URLs")
-	run("git", "submodule", "sync", "--recursive", capture_stderr=True)
+	run("git", "submodule", "sync", "--recursive", stderr=True)
 
 	info("Updating library submodules")
-	run("git", "submodule", "update", "--init", "--recursive", capture_stderr=True)
+	run("git", "submodule", "update", "--init", "--recursive", stderr=True)
 
 	plugins = create_plugins(paths, commit, repo_url)
 	try:
@@ -187,7 +188,7 @@ def review(paths=None, commit=None, repo_url=None):
 
 		# If source plugins need building, clear the toolchain build directory.
 		if any(plugin.source_dir for plugin in reviewed_plugins):
-			run("make", "plugin-build-clean", cwd=config.TOOLCHAIN_DIR, capture_stderr=True)
+			run("make", "plugin-build-clean", cwd=config.TOOLCHAIN_DIR, stderr=True)
 
 		# Build source plugins.
 		built_plugins = []
@@ -231,13 +232,13 @@ def review(paths=None, commit=None, repo_url=None):
 			while True:
 				warnings = []
 				try:
-					run("./Rack", cwd=config.RACK_SYSTEM_DIR, capture_stderr=True)
-				except Exception as exception:
-					warnings.append(str(exception))
+					run("./Rack", cwd=config.RACK_SYSTEM_DIR, stderr=True)
+				except subprocess.CalledProcessError as exception:
+					warnings.append(f"{exception}\n{exception.stderr.rstrip()}")
 
 				# Read warnings and debug messages from Rack log.
 				log_path = os.path.join(config.RACK_USER_DIR, "log.txt")
-				output = run("grep", "-E", r"\b(warn|debug)\b", log_path, capture_stdout=True, raise_on_nonzero=False)
+				output = run("grep", "-E", r"\b(warn|debug)\b", log_path, stdout=True, raise_on_error=False)
 				if output:
 					warnings.append(output.rstrip("\n"))
 				if not warnings:
@@ -299,23 +300,23 @@ def review(paths=None, commit=None, repo_url=None):
 		except FileNotFoundError:
 			pass
 	info("Generating screenshots with Rack")
-	run_retry("./Rack", "-t", "4", cwd=config.RACK_SYSTEM_DIR)
+	run_retry("./Rack", "-t", "4", cwd=config.RACK_SYSTEM_DIR, stderr=True)
 
 	# Resize screenshots
 	info("Resizing screenshots")
-	run_retry("make", f"-j{os.cpu_count() or 1}", cwd=config.SCREENSHOTS_DIR)
+	run_retry("make", f"-j{os.cpu_count() or 1}", cwd=config.SCREENSHOTS_DIR, stderr=True)
 
 	# Upload packages
 	info("Uploading packages")
-	run_retry("make", "upload", cwd=config.PACKAGES_DIR)
+	run_retry("make", "upload", cwd=config.PACKAGES_DIR, stderr=True)
 
 	# Upload screenshots
 	info("Uploading screenshots")
-	run_retry("make", "upload", cwd=config.SCREENSHOTS_DIR)
+	run_retry("make", "upload", cwd=config.SCREENSHOTS_DIR, stderr=True)
 
 	# Upload manuals
 	info("Uploading manuals")
-	run_retry("make", "upload", cwd=config.MANUALS_DIR)
+	run_retry("make", "upload", cwd=config.MANUALS_DIR, stderr=True)
 
 	# Copy manifests to library
 	for plugin in reviewed_plugins:
@@ -333,10 +334,10 @@ def review(paths=None, commit=None, repo_url=None):
 		return
 
 	info("Committing library repo")
-	run("git", "add", "--", *commit_paths, capture_stderr=True)
-	run("git", "commit", "--only", "-m", commit_message, "--", *commit_paths, capture_stderr=True)
+	run("git", "add", "--", *commit_paths, stderr=True)
+	run("git", "commit", "--only", "-m", commit_message, "--", *commit_paths, stderr=True)
 	info("Pushing library repo")
-	run_retry("git", "push")
+	run_retry("git", "push", stderr=True)
 
 	for plugin in reviewed_plugins:
 		slug = plugin.get_slug()
@@ -346,12 +347,12 @@ def review(paths=None, commit=None, repo_url=None):
 			continue
 		# Close the plugin's issue with a publication comment.
 		try:
-			output = run("gh", "issue", "list", "--repo", "VCVRack/library", "--state", "all", "--search", f'in:title "{slug}"', "--limit", "1000", "--json", "title,url", capture_stdout=True, capture_stderr=True)
+			output = run("gh", "issue", "list", "--repo", "VCVRack/library", "--state", "all", "--search", f'in:title "{slug}"', "--limit", "1000", "--json", "title,url", stdout=True, stderr=True)
 			issues = [issue for issue in json.loads(output) if issue["title"].casefold() == slug.casefold()]
 			if len(issues) != 1:
 				raise RuntimeError(f'Expected one issue titled "{slug}", found {len(issues)}.')
 			url = issues[0]["url"]
-			run_retry("gh", "issue", "close", url, "--comment", publication_message)
+			run_retry("gh", "issue", "close", url, "--comment", publication_message, stderr=True)
 			webbrowser.open(url)
 		except Exception as exception:
 			warn(f"Could not post publication comment for {plugin.get_slug()}: {exception}")

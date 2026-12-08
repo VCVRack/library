@@ -5,6 +5,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import tempfile
 
 from . import config, modulargrid
@@ -61,49 +62,49 @@ class Plugin:
 			return
 
 		if os.path.isdir(self.source_dir):
-			changes = run("git", "status", "--porcelain", cwd=self.source_dir, capture_stdout=True)
+			changes = run("git", "status", "--porcelain", cwd=self.source_dir, stdout=True)
 			if changes:
 				raise RuntimeError(f"Repository {self.source_dir!r} has uncommitted changes.\n\n{changes}")
 
 			# If commit hash or tag is requested, try to get the currently checked out commit hash.
 			if self.repo_commit and not self.previous_repo_commit and not self.created_repo:
-				try:
-					self.previous_repo_commit = run("git", "rev-parse", "HEAD", cwd=self.source_dir, capture_stdout=True).strip()
-				except RuntimeError:
-					pass
+				self.previous_repo_commit = run("git", "rev-parse", "--verify", "--quiet", "HEAD", cwd=self.source_dir, stdout=True, raise_on_error=False).strip() or None
 
 			# If URL change is requested, record its original URL so we can revert later.
 			if self.repo_url and not self.previous_repo_url and not self.created_repo:
 				if self.is_source_in_library():
-					self.previous_repo_url = run("git", "config", "--file", ".gitmodules", "--get", f"submodule.{self.source_dir}.url", capture_stdout=True).strip()
+					self.previous_repo_url = run("git", "config", "--file", ".gitmodules", "--get", f"submodule.{self.source_dir}.url", stdout=True).strip()
 				else:
-					self.previous_repo_url = run("git", "remote", "get-url", "origin", cwd=self.source_dir, capture_stdout=True).strip()
+					self.previous_repo_url = run("git", "remote", "get-url", "origin", cwd=self.source_dir, stdout=True).strip()
 
 		# Set repository URL or create repository
 		if self.repo_url:
 			if self.is_source_in_library():
 				# Repository is inside library, so change its submodule URL or add it as a submodule.
 				if os.path.isdir(self.source_dir):
-					run("git", "submodule", "set-url", "--", self.source_dir, self.repo_url, capture_stderr=True)
+					run("git", "submodule", "set-url", "--", self.source_dir, self.repo_url, stderr=True)
 				else:
-					run("git", "submodule", "add", "--", self.repo_url, self.source_dir, capture_stderr=True)
+					try:
+						run("git", "submodule", "add", "--", self.repo_url, self.source_dir, stderr=True)
+					except subprocess.CalledProcessError as exception:
+						raise RuntimeError(f"{exception}\n{exception.stderr.rstrip()}") from exception
 					self.created_repo = True
 			else:
 				# Repository is outside library, so change its remote URL or clone it.
 				if os.path.isdir(self.source_dir):
-					run("git", "remote", "set-url", "origin", self.repo_url, cwd=self.source_dir, capture_stderr=True)
+					run("git", "remote", "set-url", "origin", self.repo_url, cwd=self.source_dir, stderr=True)
 				else:
-					run("git", "clone", "--", self.repo_url, self.source_dir, capture_stderr=True)
+					run("git", "clone", "--", self.repo_url, self.source_dir, stderr=True)
 					self.created_repo = True
 
 		# Check out requested commit hash
 		if self.repo_commit:
 			info(f"Checking out {self.source_dir} at {self.repo_commit}")
-			run("git", "fetch", "--", "origin", cwd=self.source_dir, capture_stderr=True)
-			run("git", "checkout", "--detach", self.repo_commit, "--", cwd=self.source_dir, capture_stderr=True)
+			run("git", "fetch", "--", "origin", cwd=self.source_dir, stderr=True)
+			run("git", "checkout", "--detach", self.repo_commit, "--", cwd=self.source_dir, stderr=True)
 
 		# Initialize submodules
-		run("git", "submodule", "update", "--init", "--recursive", cwd=self.source_dir, capture_stderr=True)
+		run("git", "submodule", "update", "--init", "--recursive", cwd=self.source_dir, stderr=True)
 
 	def accept_repo(self):
 		"""Discards saved information for undoing repository changes."""
@@ -117,9 +118,9 @@ class Plugin:
 		if self.created_repo:
 			info(f"Removing {self.source_dir}")
 			if self.is_source_in_library():
-				git_dir = run("git", "rev-parse", "--absolute-git-dir", cwd=self.source_dir, capture_stdout=True).strip()
-				run("git", "submodule", "deinit", "-f", "--", self.source_dir, capture_stderr=True)
-				run("git", "rm", "-f", "--", self.source_dir, capture_stderr=True)
+				git_dir = run("git", "rev-parse", "--absolute-git-dir", cwd=self.source_dir, stdout=True).strip()
+				run("git", "submodule", "deinit", "-f", "--", self.source_dir, stderr=True)
+				run("git", "rm", "-f", "--", self.source_dir, stderr=True)
 				shutil.rmtree(git_dir)
 			else:
 				shutil.rmtree(self.source_dir)
@@ -129,16 +130,16 @@ class Plugin:
 		# If original commit hash is recorded, restore it.
 		if self.previous_repo_commit:
 			info(f"Restoring {self.source_dir} to {self.previous_repo_commit}")
-			run("git", "checkout", "--detach", self.previous_repo_commit, cwd=self.source_dir, capture_stderr=True)
-			run("git", "submodule", "update", "--init", "--recursive", cwd=self.source_dir, capture_stderr=True)
+			run("git", "checkout", "--detach", self.previous_repo_commit, cwd=self.source_dir, stderr=True)
+			run("git", "submodule", "update", "--init", "--recursive", cwd=self.source_dir, stderr=True)
 
 		# If original URL is recorded, restore it.
 		if self.previous_repo_url:
 			info(f"Restoring {self.source_dir} repository URL")
 			if self.is_source_in_library():
-				run("git", "submodule", "set-url", "--", self.source_dir, self.previous_repo_url, capture_stderr=True)
+				run("git", "submodule", "set-url", "--", self.source_dir, self.previous_repo_url, stderr=True)
 			else:
-				run("git", "remote", "set-url", "origin", self.previous_repo_url, cwd=self.source_dir, capture_stderr=True)
+				run("git", "remote", "set-url", "origin", self.previous_repo_url, cwd=self.source_dir, stderr=True)
 
 		self.accept_repo()
 
@@ -190,7 +191,7 @@ class Plugin:
 			return dist_dir
 
 		os.mkdir(dist_dir)
-		run("tar", "--zstd", "-xf", os.path.abspath(package_path), "-C", dist_dir, capture_stderr=True)
+		run("tar", "--zstd", "-xf", os.path.abspath(package_path), "-C", dist_dir, stderr=True)
 		return dist_dir
 
 	def load_manifest(self):
@@ -427,13 +428,13 @@ class Plugin:
 		if not self.source_dir:
 			return []
 		try:
-			output = run("git", "ls-files", "-z", "--", ".", cwd=self.source_dir, capture_stdout=True)
-		except RuntimeError:
+			output = run("git", "ls-files", "-z", "--", ".", cwd=self.source_dir, stdout=True)
+		except subprocess.CalledProcessError:
 			return []
 		warnings = []
 
 		# Check for uncommitted changes.
-		changes = run("git", "status", "--porcelain", cwd=self.source_dir, capture_stdout=True)
+		changes = run("git", "status", "--porcelain", cwd=self.source_dir, stdout=True)
 		if changes:
 			warnings.append(f"Repository {self.source_dir!r} has uncommitted changes.\n{changes}")
 
@@ -571,7 +572,7 @@ class Plugin:
 
 		# Check minimum glibc and libstdc++ versions for Linux.
 		if platform == "lin":
-			version_info = run("env", "LC_ALL=C", "readelf", "--version-info", "--wide", binary_path, capture_stdout=True, capture_stderr=True)
+			version_info = run("readelf", "--version-info", "--wide", binary_path, stdout=True, stderr=True, env={"LC_ALL": "C"})
 			version_needs = version_info.partition("Version needs section")[2]
 			library_versions = [
 				# (symbol version prefix, maximum supported version)
@@ -590,7 +591,7 @@ class Plugin:
 		# Check minimum macOS version.
 		if platform == "mac":
 			cpu = {"mac-x64": "x86_64", "mac-arm64": "arm64"}[architecture]
-			headers = run("llvm-objdump", "--macho", "--private-headers", f"--arch={cpu}", binary_path, capture_stdout=True, capture_stderr=True)
+			headers = run("llvm-objdump", "--macho", "--private-headers", f"--arch={cpu}", binary_path, stdout=True, stderr=True)
 			minimum_version = re.search(r"LC_(?:VERSION_MIN_MACOSX|BUILD_VERSION).*?\b(?:version|minos) (\d+(?:\.\d+)+)", headers, re.DOTALL).group(1)
 			supported_version = {"mac-x64": "10.9", "mac-arm64": "11.0"}[architecture]
 			if version_key(minimum_version) > version_key(supported_version + ".0"):
@@ -627,9 +628,9 @@ class Plugin:
 		version = self.get_version()
 		for architecture in config.ARCHITECTURES:
 			try:
-				run("make", f"-j{os.cpu_count() or 1}", f"plugin-build-{architecture}", f"PLUGIN_DIR={source_dir}", cwd=config.TOOLCHAIN_DIR, capture_stderr=True)
-			except Exception as exception:
-				raise RuntimeError(f"Building for {architecture} failed.\n{exception}") from exception
+				run("make", f"-j{os.cpu_count() or 1}", f"plugin-build-{architecture}", f"PLUGIN_DIR={source_dir}", cwd=config.TOOLCHAIN_DIR, stderr=True)
+			except subprocess.CalledProcessError as exception:
+				raise RuntimeError(f"Building for {architecture} failed.\n{exception}\n{exception.stderr.rstrip()}") from exception
 
 		# Record the packages left in the toolchain output directory.
 		package_paths = []
