@@ -1,0 +1,46 @@
+{
+  "slug": "Squeegee",
+  "version": "2.3.1",
+  "name": "Squeegee Design",
+  "brand": "Squeegee",
+  "license": "MIT",
+  "author": "Adam Hruby",
+  "authorEmail": "squeegeesus@gmail.com",
+  "authorUrl": "https://github.com/adamhruby",
+  "pluginUrl": "https://github.com/adamhruby/squeegee",
+  "manualUrl": "https://github.com/adamhruby/squeegee#readme",
+  "sourceUrl": "https://github.com/adamhruby/squeegee",
+  "changelogUrl": "https://github.com/adamhruby/squeegee/blob/main/CHANGELOG.md",
+  "description": "Typographic labels, blank panels and a patterned rack backdrop for VCV Rack",
+  "modules": [
+    {
+      "slug": "Typo",
+      "name": "Typo",
+      "description": "Rewritable label: type straight into the panel. Crayon palette, 1-64 HP, vertical or horizontal.",
+      "tags": [
+        "Utility"
+      ],
+      "manualUrl": "https://github.com/adamhruby/squeegee/blob/main/README.md"
+    },
+    {
+      "slug": "Blank",
+      "name": "Blank",
+      "description": "Blank panel in any crayon colour, freely resizable from 1 HP to 100 HP.",
+      "tags": [
+        "Blank",
+        "Utility"
+      ],
+      "manualUrl": "https://github.com/adamhruby/squeegee/blob/main/README.md"
+    },
+    {
+      "slug": "Backdrop",
+      "name": "Backdrop",
+      "description": "Repaints the whole rack background: crayon colours plus tile and symbol patterns, CV-controlled, full bleed or interior.",
+      "tags": [
+        "Visual",
+        "Utility"
+      ],
+      "manualUrl": "https://github.com/adamhruby/squeegee/blob/main/README.md"
+    }
+  ]
+}

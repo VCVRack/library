@@ -1329,3 +1329,6 @@
 [submodule "repos/ORB"]
 	path = repos/ORB
 	url = https://github.com/deenbee/Orb-Bass
+[submodule "repos/Squeegee"]
+	path = repos/Squeegee
+	url = https://github.com/adamhruby/squeegee
