@@ -1,7 +1,7 @@
 {
   "slug": "slimtome",
   "name": "slimtome",
-  "version": "2.1.88",
+  "version": "2.1.89",
   "license": "GPL-3.0-or-later",
   "brand": "slimtome",
   "author": "EFM Rack project",
@@ -9,7 +9,7 @@
     {
       "slug": "FM1Rack",
       "name": "EFM Rack",
-      "description": "Choose from 100 M-VAVE FM-1 engines, play two together via MIDI or CV, and crossfade between them or route each to its own stereo effects.",
+      "description": "Play two of 100 M-VAVE FM-1 community engines side by side via MIDI or CV. Pair a bass synth with drums or layer a piano over a pad. Record and loop knob movements, crossfade between engines, and send each to its own stereo effects.",
       "tags": [
         "Synth voice",
         "Digital"
