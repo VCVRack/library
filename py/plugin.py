@@ -537,6 +537,8 @@ class Plugin:
 			package_path = self.get_package_path(architecture)
 			if not package_path:
 				continue
+			size = os.path.getsize(package_path) / 1024 ** 2
+			print(f"{os.path.basename(package_path)} ({size:.1f} MiB)")
 			dist_dirs_by_architecture[architecture] = self.extract_package(package_path)
 
 		# Review all extracted contents
