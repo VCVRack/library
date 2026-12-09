@@ -1335,3 +1335,6 @@
 [submodule "repos/soccocore"]
 	path = repos/soccocore
 	url = https://github.com/soccocore/rack.git
+[submodule "repos/SpaceKidLabs"]
+	path = repos/SpaceKidLabs
+	url = https://github.com/SpacekidLabs/spacekidlabs-vcv

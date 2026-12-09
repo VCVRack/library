@@ -1,0 +1,37 @@
+{
+  "slug": "SpaceKidLabs",
+  "name": "SpaceKidLabs",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "SpaceKidLabs",
+  "author": "SpaceKidLabs",
+  "authorEmail": "",
+  "authorUrl": "https://spacekidlabs.com",
+  "pluginUrl": "https://spacekidlabs.com",
+  "manualUrl": "",
+  "sourceUrl": "https://github.com/SpacekidLabs/spacekidlabs-vcv",
+  "donateUrl": "",
+  "changelogUrl": "https://github.com/SpacekidLabs/spacekidlabs-vcv/blob/main/CHANGELOG.md",
+  "modules": [
+    {
+      "slug": "FAX",
+      "name": "FAX",
+      "description": "Sends your sound down a fax or phone line as a 1-bit picture and plays back what prints",
+      "tags": [
+        "Distortion",
+        "Effect",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "MARBLE",
+      "name": "MARBLE",
+      "description": "Two dropped marbles: every trigger starts a run of hits that gets faster and softer as the marble settles. Trigger and velocity out, optional sync to the incoming triggers",
+      "tags": [
+        "Clock modulator",
+        "Sequencer",
+        "Dual"
+      ]
+    }
+  ]
+}
