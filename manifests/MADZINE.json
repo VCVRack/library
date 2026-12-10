@@ -1,7 +1,7 @@
 {
   "slug": "MADZINE",
   "name": "MADZINE",
-  "version": "2.7.0",
+  "version": "2.8.0",
   "license": "GPL-3.0-or-later",
   "brand": "MADZINE",
   "author": "MAD",
@@ -247,7 +247,7 @@
     {
       "slug": "UniversalRhythm",
       "name": "Universal Rhythm",
-      "description": "Cross-cultural rhythm generator with 10 world music styles and 8-voice drum synthesis",
+      "description": "Cross-cultural rhythm generator with 9 world music styles and 8-voice drum synthesis",
       "tags": [
         "Sequencer",
         "Clock generator",
@@ -353,7 +353,7 @@
     {
       "slug": "theKICK",
       "name": "theKICK",
-      "description": "Kick drum synthesizer with pitch sweep, bend curve and tanh waveshaper",
+      "description": "Kick drum synthesizer with pitch envelope and tanh waveshaper",
       "tags": [
         "Drum",
         "Synth voice"
