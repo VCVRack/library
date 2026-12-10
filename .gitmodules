@@ -482,7 +482,7 @@
 	url = https://github.com/StudioSixPlusOne/rack-modules.git
 [submodule "repos/CaptainsSounds"]
 	path = repos/CaptainsSounds
-	url = https://github.com/mikeallisonJS/vcv-CaptainsSounds.git
+	url = https://github.com/mikeallisonJS/vcv-CaptainsSounds
 [submodule "repos/KautenjaDSP-RackNES"]
 	path = repos/KautenjaDSP-RackNES
 	url = https://github.com/Kautenja/RackNES.git

@@ -1,7 +1,7 @@
 {
   "slug": "CaptainsSounds",
   "name": "Captain's Sounds",
-  "version": "1.0.7",
+  "version": "2.0.0",
   "license": "GPL-3.0-only",
   "brand": "Captain's Sounds",
   "author": "Mike Allison",
@@ -11,7 +11,7 @@
   "manualUrl": "",
   "sourceUrl": "https://github.com/mikeallisonJS/vcv-CaptainsSounds",
   "donateUrl": "https://captainofbass.com/donate",
-  "changelogUrl": "https://github.com/mikeallisonJS/vcv-CaptainsSounds/CHANGELOG.md",
+  "changelogUrl": "https://github.com/mikeallisonJS/vcv-CaptainsSounds/blob/main/CHANGELOG.md",
   "modules": [
     {
       "slug": "Blank901",
@@ -97,15 +97,6 @@
         "Digital",
         "Oscillator",
         "Tuner"
-      ]
-    },
-    {
-      "slug": "DBug",
-      "name": "DBug",
-      "description": "Debug expander allowing for simple debug from any module.",
-      "tags": [
-        "Expander",
-        "Utility"
       ]
     },
     {
