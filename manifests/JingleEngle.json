@@ -1,0 +1,39 @@
+{
+  "slug": "JingleEngle",
+  "name": "JingleEngle",
+  "version": "2.8.1",
+  "license": "GPL-3.0-or-later",
+  "brand": "JingleEngle",
+  "author": "JingleEngle",
+  "authorEmail": "",
+  "authorUrl": "https://jingleengle.com",
+  "pluginUrl": "https://github.com/JingleEngle/JingleEngle-VCV",
+  "manualUrl": "https://github.com/JingleEngle/JingleEngle-VCV#readme",
+  "sourceUrl": "https://github.com/JingleEngle/JingleEngle-VCV",
+  "donateUrl": "",
+  "changelogUrl": "https://github.com/JingleEngle/JingleEngle-VCV/blob/main/CHANGELOG.md",
+  "modules": [
+    {
+      "slug": "Fractolian",
+      "name": "Fractolian",
+      "description": "Four-seed fractal oscillator with fourteen formulas, adaptive Position, three scan modes, XY morphing, polyphonic CV and 16 tone memories.",
+      "tags": [
+        "Oscillator",
+        "Waveshaper",
+        "Random",
+        "Polyphonic"
+      ],
+      "manualUrl": "https://github.com/JingleEngle/JingleEngle-VCV/blob/main/docs/fractolian/manual.md"
+    },
+    {
+      "slug": "Rift",
+      "name": "Rift",
+      "description": "Circuit-bent Valley Plateau: every hidden constant of the Dattorro plate exposed as a knob with CV, ordered by sonic impact, with tested safe limits.",
+      "manualUrl": "https://github.com/JingleEngle/JingleEngle-VCV/blob/main/docs/rift/manual.md",
+      "tags": [
+        "Reverb",
+        "Effect"
+      ]
+    }
+  ]
+}

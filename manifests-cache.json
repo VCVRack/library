@@ -20398,5 +20398,17 @@
         "creationTimestamp": 1796948384
       }
     }
+  },
+  "JingleEngle": {
+    "buildTimestamp": 1796949056,
+    "creationTimestamp": 1796949056,
+    "modules": {
+      "Fractolian": {
+        "creationTimestamp": 1796949056
+      },
+      "Rift": {
+        "creationTimestamp": 1796949056
+      }
+    }
   }
 }

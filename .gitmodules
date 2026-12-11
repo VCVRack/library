@@ -1338,3 +1338,6 @@
 [submodule "repos/SpaceKidLabs"]
 	path = repos/SpaceKidLabs
 	url = https://github.com/SpacekidLabs/spacekidlabs-vcv
+[submodule "repos/JingleEngle"]
+	path = repos/JingleEngle
+	url = https://github.com/JingleEngle/JingleEngle-VCV
