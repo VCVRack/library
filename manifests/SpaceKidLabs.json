@@ -1,7 +1,7 @@
 {
   "slug": "SpaceKidLabs",
   "name": "SpaceKidLabs",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "license": "GPL-3.0-or-later",
   "brand": "SpaceKidLabs",
   "author": "SpaceKidLabs",
@@ -31,6 +31,16 @@
         "Clock modulator",
         "Sequencer",
         "Dual"
+      ]
+    },
+    {
+      "slug": "GENDY",
+      "name": "GENDY",
+      "description": "Dynamic stochastic synthesis oscillator after Xenakis: a waveform of breakpoints that walk at random",
+      "tags": [
+        "Oscillator",
+        "Random",
+        "Polyphonic"
       ]
     }
   ]
