@@ -20437,5 +20437,17 @@
         "creationTimestamp": 1796949056
       }
     }
+  },
+  "pocket-instruments": {
+    "buildTimestamp": 1797048569,
+    "creationTimestamp": 1797048569,
+    "modules": {
+      "Probe": {
+        "creationTimestamp": 1797048569
+      },
+      "Rhythm": {
+        "creationTimestamp": 1797048569
+      }
+    }
   }
 }

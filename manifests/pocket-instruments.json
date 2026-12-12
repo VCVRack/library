@@ -1,0 +1,37 @@
+{
+  "slug": "pocket-instruments",
+  "name": "Pocket Instruments",
+  "version": "2.0.0",
+  "license": "MIT",
+  "brand": "Pocket Instruments",
+  "author": "Kenny Inggs",
+  "authorEmail": "pocket.instruments.project@gmail.com",
+  "authorUrl": "",
+  "pluginUrl": "",
+  "manualUrl": "https://github.com/kinggs/pocket-instruments/blob/main/manual/rhythm.md",
+  "sourceUrl": "https://github.com/kinggs/pocket-instruments",
+  "donateUrl": "",
+  "changelogUrl": "https://github.com/kinggs/pocket-instruments/blob/main/CHANGELOG.md",
+  "modules": [
+    {
+      "slug": "Probe",
+      "name": "Probe (P3)",
+      "description": "Not an instrument. Plays the engine's test fixtures and checks itself: clock in, reset in, gate out, and the drums' mix out",
+      "tags": [
+        "Utility",
+        "Drum"
+      ],
+      "hidden": true
+    },
+    {
+      "slug": "Rhythm",
+      "name": "Rhythm",
+      "description": "A tiny rhythm machine: sixteen sounds, sixteen steps. Inspired by Teenage Engineering's PO-12 and its way of working, with its own sounds and panel; not a clone, and not affiliated with Teenage Engineering. Every sound has its own trigger and voice output, and each effect its own gate, send and return, so it patches like any other module",
+      "tags": [
+        "Drum",
+        "Sequencer",
+        "Polyphonic"
+      ]
+    }
+  ]
+}
