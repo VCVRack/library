@@ -16860,7 +16860,7 @@
     }
   },
   "LydD-Modules": {
-    "buildTimestamp": 1791204285.2723472,
+    "buildTimestamp": 1797047772,
     "creationTimestamp": 1759801617.523616,
     "modules": {
       "Poppy-fields": {
@@ -16904,6 +16904,21 @@
       },
       "Seethe-Distort": {
         "creationTimestamp": 1783190402.115534
+      },
+      "Chasm-Reverb": {
+        "creationTimestamp": 1797047772
+      },
+      "Lana-Logic": {
+        "creationTimestamp": 1797047772
+      },
+      "Flutter_EVCA": {
+        "creationTimestamp": 1797047772
+      },
+      "Flitter_Filter": {
+        "creationTimestamp": 1797047772
+      },
+      "Flatter_Allpass": {
+        "creationTimestamp": 1797047772
       }
     }
   },

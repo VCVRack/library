@@ -3,9 +3,9 @@
   "name": "LydD Modules",
   "author": "Lydian",
   "license": "GPL-3.0-or-later",
-  "manualUrl": "https://github.com/Lydian-Des/LydD_Modules/blob/main/README.md",
   "sourceUrl": "https://github.com/Lydian-Des/LydD_Modules",
-  "version": "2.0.32",
+  "version": "2.0.41",
+  "manualUrl": "https://github.com/Lydian-Des/LydD_Modules/blob/main/README.md",
   "modules": [
     {
       "slug": "Poppy-fields",
@@ -41,7 +41,8 @@
       "description": "Toroidal Oscillator",
       "manualUrl": "https://github.com/Lydian-Des/LydD_Modules/blob/main/Manual-Torus.md",
       "tags": [
-        "VCO"
+        "VCO",
+        "LFO"
       ]
     },
     {
@@ -74,7 +75,7 @@
     {
       "slug": "The-Onceler",
       "name": "Onceler",
-      "description": "Wait for Gates",
+      "description": "Gate Waiter",
       "tags": [
         "Utility",
         "Clock modulator",
@@ -125,12 +126,59 @@
       ]
     },
     {
+      "slug": "Chasm-Reverb",
+      "name": "Chasm",
+      "description": "Stereo Material Reverb",
+      "tags": [
+        "Effect",
+        "Reverb"
+      ]
+    },
+    {
       "slug": "Seethe-Distort",
       "name": "Seethe",
       "description": "Saturation",
       "tags": [
         "Effect",
         "Distortion"
+      ]
+    },
+    {
+      "slug": "Lana-Logic",
+      "name": "Lana",
+      "description": "Cascading Logic",
+      "tags": [
+        "Utility",
+        "Logic"
+      ]
+    },
+    {
+      "slug": "Flutter_EVCA",
+      "name": "Flutter",
+      "description": "Auto-Envelope VCA",
+      "tags": [
+        "Utility",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "Flitter_Filter",
+      "name": "Flitter",
+      "description": "Multi-Mode Auto-Filter",
+      "tags": [
+        "Utility",
+        "Filter",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "Flatter_Allpass",
+      "name": "Flatter",
+      "description": "Dual Allpass Filter with WaveFolder",
+      "tags": [
+        "Utility",
+        "Filter",
+        "Effect"
       ]
     }
   ]
