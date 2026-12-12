@@ -1,7 +1,7 @@
 {
   "slug": "SpaceKidLabs",
   "name": "SpaceKidLabs",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "license": "GPL-3.0-or-later",
   "brand": "SpaceKidLabs",
   "author": "SpaceKidLabs",
@@ -40,6 +40,15 @@
       "tags": [
         "Oscillator",
         "Random",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "ALIAS",
+      "name": "ALIAS",
+      "description": "A saw whose harmonics fold back at a moving virtual sample rate: set it in Hz or as a ratio of the note",
+      "tags": [
+        "Oscillator",
         "Polyphonic"
       ]
     }
