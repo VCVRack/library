@@ -1,7 +1,7 @@
 {
   "slug": "PUNOVintage",
   "name": "PUNO VINTAGE",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "license": "proprietary",
   "brand": "PUNO Electronic Instruments",
   "author": "PUNO Electronic Instruments",
@@ -214,6 +214,7 @@
     {
       "slug": "NASTROTAPE",
       "name": "NASTRO TAPE",
+      "description": "Mono tape delay with wow, flutter and a gradual release when feedback is reduced.",
       "tags": [
         "Delay"
       ]
@@ -233,6 +234,101 @@
       "tags": [
         "Compressor",
         "Limiter"
+      ]
+    },
+    {
+      "slug": "AXISPAN",
+      "name": "AXIS PAN",
+      "description": "Voltage-controlled equal-power stereo panner with mono audio input.",
+      "tags": [
+        "Mixer",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "MOTUSFOLLOW",
+      "name": "MOTUS FOLLOW",
+      "description": "Monophonic peak envelope follower and gate for bipolar audio or CV.",
+      "tags": [
+        "Envelope follower",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "VERSACV",
+      "name": "VERSA CV",
+      "description": "Dual CV Processor",
+      "tags": [
+        "Attenuator",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "LIMENCOMP",
+      "name": "LIMEN COMP",
+      "description": "Monophonic voltage-controlled comparator with complementary gates.",
+      "tags": [
+        "Logic",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "FUSIOMIX",
+      "name": "FUSIO MIX",
+      "description": "Voltage-controlled mono audio crossfader.",
+      "tags": [
+        "Mixer"
+      ]
+    },
+    {
+      "slug": "PLICAFOLD",
+      "name": "PLICA FOLD",
+      "description": "An analog-inspired four-stage wavefolder for expressive harmonic transformation.",
+      "tags": [
+        "Waveshaper"
+      ]
+    },
+    {
+      "slug": "LUMENGATE",
+      "name": "LUMEN GATE",
+      "description": "Low-Pass Gate \u2014 Variable Response.",
+      "tags": [
+        "Low-pass gate",
+        "Filter",
+        "Voltage-controlled amplifier"
+      ]
+    },
+    {
+      "slug": "PRISMA",
+      "name": "PRISMA",
+      "description": "Fixed Filter Bank",
+      "tags": [
+        "Filter",
+        "Equalizer"
+      ]
+    },
+    {
+      "slug": "PIASTRA",
+      "name": "PIASTRA VERB",
+      "description": "Plate Reverb",
+      "tags": [
+        "Reverb"
+      ]
+    },
+    {
+      "slug": "BLANK1",
+      "name": "BLANK 1",
+      "description": "1 HP blank panel",
+      "tags": [
+        "Blank"
+      ]
+    },
+    {
+      "slug": "BLANK7",
+      "name": "BLANK 7",
+      "description": "7 HP blank panel",
+      "tags": [
+        "Blank"
       ]
     }
   ]
