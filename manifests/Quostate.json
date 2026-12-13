@@ -2,7 +2,7 @@
   "slug": "Quostate",
   "name": "Quostate",
   "brand": "Quostate",
-  "version": "2.2.2",
+  "version": "2.4.1",
   "license": "GPL-3.0-or-later",
   "author": "Esteban Gomez",
   "authorEmail": "estebanmolca@gmail.com",
@@ -26,6 +26,17 @@
       "manualUrl": "https://github.com/HiddenSide/Quostate/blob/main/MorphFastMini_manual_EN.md",
       "tags": [
         "Function generator",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "LS-Exp",
+      "name": "LS-Exp",
+      "description": "Expander for LSystem: external scale/root control, degree/step outputs and display",
+      "manualUrl": "https://github.com/HiddenSide/Quostate/blob/main/LS-Exp_manual_EN.md",
+      "tags": [
+        "Expander",
+        "Quantizer",
         "Utility"
       ]
     }
