@@ -18108,7 +18108,7 @@
     }
   },
   "BerserkAudio": {
-    "buildTimestamp": 1787662711.6346953,
+    "buildTimestamp": 1797140880,
     "creationTimestamp": 1783190401.5015423,
     "modules": {
       "Scrambler": {
@@ -18122,6 +18122,9 @@
       },
       "Combverb": {
         "creationTimestamp": 1787662872.9446237
+      },
+      "Matherizer": {
+        "creationTimestamp": 1797140880
       }
     }
   },
