@@ -1,0 +1,80 @@
+{
+  "slug": "scrapcode-modular",
+  "name": "Scrapcode Modular",
+  "version": "2.0.18",
+  "license": "GPL-3.0-or-later",
+  "brand": "Scrapcode Modular",
+  "author": "Scrapcode Modular",
+  "authorEmail": "vcvsupport@scrapcode.co.uk",
+  "authorUrl": "https://www.scrapcode.co.uk",
+  "sourceUrl": "https://github.com/scrapcodemodular/ScrapcodeModularVCV",
+  "manualUrl": "https://www.scrapcode.co.uk/manuals-and-diy-instructions",
+  "modules": [
+    {
+      "slug": "AXIOM",
+      "name": "AXIOM",
+      "description": "Euclidean Rhythm Generator",
+      "manualUrl": "https://www.scrapcode.co.uk/manuals-and-diy-instructions",
+      "modularGridUrl": "https://modulargrid.net/e/scrapcode-modular-axiom",
+      "tags": [
+        "Clock generator",
+        "Hardware clone",
+        "Quad",
+        "Sequencer",
+        "Digital"
+      ]
+    },
+    {
+      "slug": "WONK",
+      "name": "WONK",
+      "description": "Quad Envelope Generator",
+      "manualUrl": "https://www.scrapcode.co.uk/manuals-and-diy-instructions",
+      "modularGridUrl": "https://modulargrid.net/e/scrapcode-modular-wonk",
+      "tags": [
+        "Quad",
+        "Digital",
+        "Envelope generator",
+        "Hardware clone",
+        "Low-frequency oscillator"
+      ]
+    },
+    {
+      "slug": "QUATT",
+      "name": "QUATT",
+      "description": "Multenuverter",
+      "manualUrl": "https://www.scrapcode.co.uk/manuals-and-diy-instructions",
+      "modularGridUrl": "https://modulargrid.net/e/scrapcode-modular-quatt",
+      "tags": [
+        "Quad",
+        "Attenuator",
+        "Utility",
+        "Hardware clone"
+      ]
+    },
+    {
+      "slug": "X",
+      "name": "X",
+      "description": "Compact Passive Multiple",
+      "manualUrl": "https://www.scrapcode.co.uk/manuals-and-diy-instructions",
+      "modularGridUrl": "https://modulargrid.net/e/scrapcode-modular-x",
+      "tags": [
+        "Hardware clone",
+        "Quad",
+        "Multiple",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "ORAND",
+      "name": "ORAND",
+      "description": "Passive Logic Gates",
+      "manualUrl": "https://www.scrapcode.co.uk/manuals-and-diy-instructions",
+      "modularGridUrl": "https://modulargrid.net/e/scrapcode-modular-orand",
+      "tags": [
+        "Hardware clone",
+        "Logic",
+        "Utility"
+      ]
+    }
+  ]
+}
