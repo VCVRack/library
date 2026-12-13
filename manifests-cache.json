@@ -20512,5 +20512,14 @@
         "creationTimestamp": 1797135914
       }
     }
+  },
+  "Blamsoft-XFX": {
+    "buildTimestamp": 1797167839,
+    "creationTimestamp": 1797167839,
+    "modules": {
+      "Chain": {
+        "creationTimestamp": 1797167839
+      }
+    }
   }
 }

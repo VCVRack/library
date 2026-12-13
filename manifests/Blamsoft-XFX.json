@@ -1,0 +1,31 @@
+{
+  "brand": "Blamsoft",
+  "slug": "Blamsoft-XFX",
+  "name": "Blamsoft XFX",
+  "version": "2.0.0",
+  "license": "MIT",
+  "author": "Blamsoft",
+  "authorEmail": "info@blamsoft.com",
+  "authorUrl": "https://blamsoft.com",
+  "pluginUrl": "https://blamsoft.com/vcv-rack/xfx-chain",
+  "manualUrl": "https://blamsoft.com/vcv-rack/xfx-chain/manual",
+  "sourceUrl": "https://github.com/Blamsoft/Blamsoft-XFX",
+  "donateUrl": "",
+  "modules": [
+    {
+      "slug": "Chain",
+      "name": "XFX Chain",
+      "description": "A multi-effects module with seven chainable effects, sidechaining, clock sync, and assignable CV inputs.",
+      "tags": [
+        "Effect",
+        "Compressor",
+        "Equalizer",
+        "Chorus",
+        "Phaser",
+        "Distortion",
+        "Delay",
+        "Reverb"
+      ]
+    }
+  ]
+}

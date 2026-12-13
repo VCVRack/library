@@ -1344,3 +1344,6 @@
 [submodule "repos/scrapcode-modular"]
 	path = repos/scrapcode-modular
 	url = https://github.com/scrapcodemodular/ScrapcodeModularVCV
+[submodule "repos/Blamsoft-XFX"]
+	path = repos/Blamsoft-XFX
+	url = https://github.com/Blamsoft/Blamsoft-XFX
