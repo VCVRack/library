@@ -1,7 +1,7 @@
 {
   "slug": "ORB",
   "name": "ORB",
-  "version": "2.9.0",
+  "version": "2.10.0",
   "license": "GPL-3.0-only",
   "brand": "ORB",
   "author": "deenbee",
@@ -65,6 +65,15 @@
         "Random",
         "Sample and hold",
         "Low-frequency oscillator"
+      ]
+    },
+    {
+      "slug": "Mix",
+      "name": "Mix",
+      "description": "ReBirth's mixer: four channels with level, pan, delay send and mute into a stereo master, with a send and return for ORB FX's delay, sample-exact port of the OpenRB-338 engine's mixer",
+      "tags": [
+        "Mixer",
+        "Panning"
       ]
     }
   ],
