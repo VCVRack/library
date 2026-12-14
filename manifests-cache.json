@@ -18225,11 +18225,14 @@
     }
   },
   "Bruer": {
-    "buildTimestamp": 1793657722,
+    "buildTimestamp": 1797228746,
     "creationTimestamp": 1784004117.361652,
     "modules": {
       "SEQ1": {
         "creationTimestamp": 1784004117.4018614
+      },
+      "RUMBLE": {
+        "creationTimestamp": 1797228746
       }
     }
   },
