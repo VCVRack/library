@@ -1,7 +1,7 @@
 {
   "slug": "PaxBonkers",
   "name": "PaxBonkers",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "license": "GPL-3.0-or-later",
   "brand": "pax.bonkers",
   "author": "pax.bonkers",
@@ -72,6 +72,16 @@
       "tags": [
         "Drum",
         "Synth voice"
+      ]
+    },
+    {
+      "slug": "Babel",
+      "name": "Babel",
+      "description": "A 16-pad sampler whose pattern is a picture: a 16 x 16 image is read like a punch card, every dark pixel fires its pad.",
+      "tags": [
+        "Sampler",
+        "Sequencer",
+        "Drum"
       ]
     }
   ]
