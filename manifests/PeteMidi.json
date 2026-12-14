@@ -1,0 +1,26 @@
+{
+  "slug": "PeteMidi",
+  "name": "Pete Midi",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Pete Midi",
+  "author": "Pete Midi",
+  "authorEmail": "info@petemidi.com",
+  "authorUrl": "https://petemidi.com",
+  "pluginUrl": "https://github.com/PeteMidi/Arpegizer-VCV",
+  "manualUrl": "https://github.com/PeteMidi/Arpegizer-VCV#readme",
+  "sourceUrl": "https://github.com/PeteMidi/Arpegizer-VCV",
+  "description": "MIDI and performance modules for VCV Rack",
+  "modules": [
+    {
+      "slug": "Arpegizer",
+      "name": "Arpegizer",
+      "description": "LFO-based Wavetable Arpeggiator with MIDI and CV",
+      "tags": [
+        "Arpeggiator",
+        "Sequencer",
+        "MIDI"
+      ]
+    }
+  ]
+}

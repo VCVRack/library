@@ -1347,3 +1347,6 @@
 [submodule "repos/Blamsoft-XFX"]
 	path = repos/Blamsoft-XFX
 	url = https://github.com/Blamsoft/Blamsoft-XFX
+[submodule "repos/PeteMidi"]
+	path = repos/PeteMidi
+	url = https://github.com/PeteMidi/Arpegizer-VCV
