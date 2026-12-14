@@ -1,12 +1,12 @@
 {
   "slug": "Autinn",
   "name": "Autinn",
-  "version": "2.6.40",
+  "version": "2.6.41",
   "minRackVersion": "2.4.0",
   "license": "GPL-3.0-or-later",
   "brand": "Autinn",
   "author": "Nikolai V. Chr.",
-  "description": "",
+  "description": "Oscillators, filters, distortion, dynamics, drums and utilities. Mostly polyphonic, many with an analog character and anti-aliased where it matters.",
   "authorEmail": "",
   "authorUrl": "",
   "pluginUrl": "",
@@ -386,6 +386,16 @@
       "hidden": false,
       "tags": [
         "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Nissen",
+      "name": "Nissen",
+      "description": "Panel with a small person who lives in your rack.",
+      "keywords": "toy fun pet companion mascot animation dance dancer stickman gnome christmas",
+      "hidden": false,
+      "tags": [
+        "Visual"
       ]
     }
   ]
