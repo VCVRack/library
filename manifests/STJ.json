@@ -1,14 +1,14 @@
 {
   "slug": "STJ",
   "name": "STJ",
-  "version": "2.16.0",
+  "version": "2.16.1",
   "license": "GPL-3.0-or-later",
   "brand": "STJ",
   "author": "Santi Jay",
   "authorUrl": "https://github.com/SantiJay7",
   "sourceUrl": "https://github.com/SantiJay7/STJModules",
   "pluginUrl": "https://github.com/SantiJay7/STJModules",
-  "manualUrl": "https://github.com/SantiJay7/STJModules",
+  "manualUrl": "https://github.com/SantiJay7/STJModules/blob/main/MANUALS.md",
   "description": "STJ: Balatube and Membrane modal percussion, SampleGate sampler/recorder and audio-to-CV converter, and Wizar Matrix computer-keyboard mapper (46 assignable keys)",
   "modules": [
     {
