@@ -1,7 +1,7 @@
 {
   "slug": "SignalFunctionSet",
   "name": "Signal Function Set",
-  "version": "2.27.2",
+  "version": "2.28.0",
   "_comment": "Build script will modify slug/name/version for dev builds to allow coexistence",
   "license": "GPL-3.0-or-later",
   "brand": "SignalFunctionSet",
@@ -673,6 +673,17 @@
       "hidden": true
     },
     {
+      "slug": "Stray",
+      "name": "Stray",
+      "description": "Stereo delay that crossfades at random to other points in its buffer.",
+      "manualUrl": "https://signalfunctionset.com/projects/stray/",
+      "tags": [
+        "Delay",
+        "Effect",
+        "Random"
+      ]
+    },
+    {
       "slug": "Garamut",
       "name": "Garamut",
       "description": "Slit drum with two lips, struck from either side by up to sixteen poly channels.",
@@ -713,6 +724,28 @@
       "tags": [
         "Synth voice",
         "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Incquencer",
+      "name": "Incquencer",
+      "description": "Up to eight channels repeat short sequences and move on at different times.",
+      "manualUrl": "https://signalfunctionset.com/projects/incquencer/",
+      "tags": [
+        "Sequencer",
+        "Polyphonic",
+        "Random"
+      ]
+    },
+    {
+      "slug": "IncquencerOut",
+      "name": "Incquencer Out",
+      "description": "Expander for Incquencer with separate outputs for each channel.",
+      "manualUrl": "https://signalfunctionset.com/projects/incquencer-out/",
+      "tags": [
+        "Expander",
+        "Sequencer",
+        "Utility"
       ]
     }
   ]
