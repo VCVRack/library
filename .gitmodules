@@ -1353,3 +1353,6 @@
 [submodule "repos/Theia"]
 	path = repos/Theia
 	url = https://github.com/jayhill90/Theia
+[submodule "repos/WAAAH-DAWAAAH"]
+	path = repos/WAAAH-DAWAAAH
+	url = https://github.com/WAAAH-modular/DAWAAAH-Tools

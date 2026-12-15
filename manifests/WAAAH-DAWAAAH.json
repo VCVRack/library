@@ -1,0 +1,100 @@
+{
+  "slug": "WAAAH-DAWAAAH",
+  "name": "DAWAAAH! Tools",
+  "version": "2.3.2",
+  "license": "GPL-3.0-or-later",
+  "brand": "WAAAH!",
+  "author": "WAAAH!",
+  "description": "Sequencers, voice effects and audio tools from the DAWAAAH! studio",
+  "pluginUrl": "https://github.com/WAAAH-modular/DAWAAAH-Tools",
+  "sourceUrl": "https://github.com/WAAAH-modular/DAWAAAH-Tools",
+  "manualUrl": "https://github.com/WAAAH-modular/DAWAAAH-Tools#readme",
+  "modules": [
+    {
+      "slug": "Radar",
+      "name": "RADAR",
+      "description": "Circular sequencer: geometric shapes whose corners fire 8 gate, trigger and V/OCT outputs",
+      "tags": [
+        "Sequencer",
+        "Drum",
+        "Polyphonic",
+        "Clock modulator"
+      ]
+    },
+    {
+      "slug": "Orbit",
+      "name": "ORBIT",
+      "description": "Gravity sequencer: balls orbit a sun and fire 8 outputs when they collide",
+      "tags": [
+        "Sequencer",
+        "Random",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Bounce",
+      "name": "BOUNCE",
+      "description": "Balls bouncing on a floor of notes, firing 8 outputs",
+      "tags": [
+        "Sequencer",
+        "Random",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Arpeggiator",
+      "name": "ARPEGGIATOR",
+      "description": "Polyphonic arpeggiator with 7 modes, octaves, swing and hold",
+      "tags": [
+        "Arpeggiator",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Oscilloscope",
+      "name": "OSCILLOSCOPE",
+      "description": "Phosphor tube oscilloscope with X-Y mode, plus stereo pan, rotate and orbit",
+      "tags": [
+        "Visual",
+        "Panning"
+      ]
+    },
+    {
+      "slug": "VocalTune",
+      "name": "VOCAL TUNE",
+      "description": "Real-time pitch correction to a scale or to patched notes, with detected pitch outputs",
+      "tags": [
+        "Effect",
+        "Tuner"
+      ]
+    },
+    {
+      "slug": "Comb",
+      "name": "COMB",
+      "description": "Comb filter tuned with V/OCT",
+      "tags": [
+        "Filter",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "Vocoder",
+      "name": "VOCODER",
+      "description": "16 to 32 band vocoder with a built-in 8-voice synth, 4 LFOs and an envelope follower",
+      "tags": [
+        "Vocoder",
+        "Polyphonic",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "Retrigger",
+      "name": "RETRIGGER",
+      "description": "Loops the audio that is playing on the clock grid, from 1/1 to 1/64",
+      "tags": [
+        "Effect",
+        "Sampler"
+      ]
+    }
+  ]
+}
