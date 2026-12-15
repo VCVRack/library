@@ -20463,7 +20463,7 @@
     }
   },
   "SpaceKidLabs": {
-    "buildTimestamp": 1797047384,
+    "buildTimestamp": 1797343205,
     "creationTimestamp": 1796822742,
     "modules": {
       "FAX": {
@@ -20477,6 +20477,9 @@
       },
       "ALIAS": {
         "creationTimestamp": 1797047384
+      },
+      "PVSYNTH": {
+        "creationTimestamp": 1797343205
       }
     }
   },

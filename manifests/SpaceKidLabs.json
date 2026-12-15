@@ -1,7 +1,7 @@
 {
   "slug": "SpaceKidLabs",
   "name": "SpaceKidLabs",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "license": "GPL-3.0-or-later",
   "brand": "SpaceKidLabs",
   "author": "SpaceKidLabs",
@@ -10,7 +10,7 @@
   "pluginUrl": "https://spacekidlabs.com",
   "manualUrl": "",
   "sourceUrl": "https://github.com/SpacekidLabs/spacekidlabs-vcv",
-  "donateUrl": "",
+  "donateUrl": "https://ko-fi.com/spacekidlabs",
   "changelogUrl": "https://github.com/SpacekidLabs/spacekidlabs-vcv/blob/main/CHANGELOG.md",
   "modules": [
     {
@@ -50,6 +50,17 @@
       "tags": [
         "Oscillator",
         "Polyphonic"
+      ]
+    },
+    {
+      "slug": "PVSYNTH",
+      "name": "PV SYNTH",
+      "description": "Phase vocoder sample voice: stretch, freeze, scrub and repitch a WAV, with formant shift and a morph into a second sample",
+      "tags": [
+        "Oscillator",
+        "Sampler",
+        "Polyphonic",
+        "Granular"
       ]
     }
   ]
