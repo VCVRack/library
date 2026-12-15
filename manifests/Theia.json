@@ -1,0 +1,385 @@
+{
+  "slug": "Theia",
+  "name": "Theia",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Theia",
+  "author": "Jay Hill",
+  "authorEmail": "jay@slabbedout.live",
+  "authorUrl": "https://hrvstmusic.com",
+  "pluginUrl": "https://github.com/jayhill90/Theia",
+  "manualUrl": "https://github.com/jayhill90/Theia#readme",
+  "sourceUrl": "https://github.com/jayhill90/Theia",
+  "donateUrl": "",
+  "changelogUrl": "https://github.com/jayhill90/Theia/commits/main",
+  "modules": [
+    {
+      "slug": "Sync",
+      "name": "Sync",
+      "description": "Video sync generator: sets resolution and frame rate, with frame-locked CV outputs",
+      "tags": [
+        "Visual",
+        "Clock generator"
+      ]
+    },
+    {
+      "slug": "Output",
+      "name": "Output",
+      "description": "RGB encoder and monitor with output window, fullscreen, Syphon and video recording",
+      "tags": [
+        "Visual",
+        "Recording"
+      ]
+    },
+    {
+      "slug": "Ramps",
+      "name": "Ramps",
+      "description": "Horizontal and vertical ramp generator with phase shift",
+      "tags": [
+        "Visual",
+        "Function generator"
+      ]
+    },
+    {
+      "slug": "VCO",
+      "name": "VCO",
+      "description": "Video-rate oscillator with line and frame sync",
+      "tags": [
+        "Visual",
+        "Oscillator"
+      ]
+    },
+    {
+      "slug": "Quad",
+      "name": "Quad",
+      "description": "Quadrature oscillator / LFO for video",
+      "tags": [
+        "Visual",
+        "Low-frequency oscillator"
+      ]
+    },
+    {
+      "slug": "Fader",
+      "name": "Fader",
+      "description": "Voltage-controlled crossfader / VCA for video",
+      "tags": [
+        "Visual",
+        "Voltage-controlled amplifier"
+      ]
+    },
+    {
+      "slug": "Proc",
+      "name": "Proc",
+      "description": "Gain, bias and invert processor",
+      "tags": [
+        "Visual",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "Key",
+      "name": "Key",
+      "description": "Hard / soft key generator",
+      "tags": [
+        "Visual",
+        "Logic"
+      ]
+    },
+    {
+      "slug": "Multiply",
+      "name": "Multiply",
+      "description": "Four-quadrant multiplier",
+      "tags": [
+        "Visual",
+        "Ring modulator"
+      ]
+    },
+    {
+      "slug": "Scale",
+      "name": "Scale",
+      "description": "Quad CV-to-video range converter",
+      "tags": [
+        "Visual",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "Matrix",
+      "name": "Matrix",
+      "description": "3x3 matrix mixer / colourizer",
+      "tags": [
+        "Visual",
+        "Mixer"
+      ]
+    },
+    {
+      "slug": "Combine",
+      "name": "Combine",
+      "description": "Analog combiner: min, max, sum, difference",
+      "tags": [
+        "Visual",
+        "Logic"
+      ]
+    },
+    {
+      "slug": "Folds",
+      "name": "Folds",
+      "description": "Triple wave shaper / folder",
+      "tags": [
+        "Visual",
+        "Waveshaper"
+      ]
+    },
+    {
+      "slug": "Curves",
+      "name": "Curves",
+      "description": "Triple exponential / logarithmic shaper",
+      "tags": [
+        "Visual",
+        "Waveshaper"
+      ]
+    },
+    {
+      "slug": "Compare",
+      "name": "Compare",
+      "description": "Triple comparator with boolean logic",
+      "tags": [
+        "Visual",
+        "Logic"
+      ]
+    },
+    {
+      "slug": "Poster",
+      "name": "Poster",
+      "description": "Triple posterizer",
+      "tags": [
+        "Visual",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "Rectify",
+      "name": "Rectify",
+      "description": "Triple full-wave rectifier / 2:1 mixer",
+      "tags": [
+        "Visual",
+        "Waveshaper"
+      ]
+    },
+    {
+      "slug": "ProcAmp",
+      "name": "Proc Amp",
+      "description": "RGB processing amplifier: brightness, contrast, saturation, hue",
+      "tags": [
+        "Visual",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "Component",
+      "name": "Component",
+      "description": "RGB to YPbPr and YPbPr to RGB converter",
+      "tags": [
+        "Visual",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "Soften",
+      "name": "Soften",
+      "description": "Triple horizontal softener / edge enhancer",
+      "tags": [
+        "Visual",
+        "Filter"
+      ]
+    },
+    {
+      "slug": "Bent",
+      "name": "Bent",
+      "description": "Overdriven, circuit-bent style video enhancer",
+      "tags": [
+        "Visual",
+        "Distortion"
+      ]
+    },
+    {
+      "slug": "Feedback",
+      "name": "Feedback",
+      "description": "Previous-frame feedback with zoom, rotation and shift",
+      "tags": [
+        "Visual",
+        "Delay"
+      ]
+    },
+    {
+      "slug": "Image",
+      "name": "Source",
+      "description": "Still image and video file source with RGB and luma outputs",
+      "tags": [
+        "Visual",
+        "Sampler"
+      ]
+    },
+    {
+      "slug": "Polar",
+      "name": "Polar",
+      "description": "Angle and radius ramp generator",
+      "tags": [
+        "Visual",
+        "Function generator"
+      ]
+    },
+    {
+      "slug": "Shapes",
+      "name": "Shapes",
+      "description": "Shape generator: diamond, circle, square with soft edges and gradient",
+      "tags": [
+        "Visual",
+        "Function generator"
+      ]
+    },
+    {
+      "slug": "Drift",
+      "name": "Drift",
+      "description": "Ramps that scroll at a set speed",
+      "tags": [
+        "Visual",
+        "Function generator"
+      ]
+    },
+    {
+      "slug": "Rotate",
+      "name": "Rotate",
+      "description": "Rotate, zoom and shift a pair of ramps",
+      "tags": [
+        "Visual",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "Edges",
+      "name": "Edges",
+      "description": "Triple high-pass filter / edge extractor",
+      "tags": [
+        "Visual",
+        "Filter"
+      ]
+    },
+    {
+      "slug": "Color",
+      "name": "Color",
+      "description": "Flat colour source with RGB or HSB controls",
+      "tags": [
+        "Visual",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "Keyer",
+      "name": "Keyer",
+      "description": "Luma, chroma or external keyer for RGB over RGB",
+      "tags": [
+        "Visual",
+        "Mixer"
+      ]
+    },
+    {
+      "slug": "Noise",
+      "name": "Noise",
+      "description": "Voltage-controlled video static",
+      "tags": [
+        "Visual",
+        "Noise"
+      ]
+    },
+    {
+      "slug": "Bits",
+      "name": "Bits",
+      "description": "3-bit digitizer and bits-to-signal converter",
+      "tags": [
+        "Visual",
+        "Digital"
+      ]
+    },
+    {
+      "slug": "Trace",
+      "name": "Trace",
+      "description": "Draws audio, CV or video as a waveform",
+      "tags": [
+        "Visual"
+      ]
+    },
+    {
+      "slug": "Slices",
+      "name": "Slices",
+      "description": "Five adjacent soft keys from one signal",
+      "tags": [
+        "Visual",
+        "Logic"
+      ]
+    },
+    {
+      "slug": "Spectrum",
+      "name": "Spectrum",
+      "description": "Five-band audio envelope follower for driving video",
+      "tags": [
+        "Visual",
+        "Envelope follower"
+      ]
+    },
+    {
+      "slug": "Logic",
+      "name": "Logic",
+      "description": "Two-input logic gates: AND, OR, XOR and their inverses",
+      "tags": [
+        "Visual",
+        "Logic"
+      ]
+    },
+    {
+      "slug": "Counter",
+      "name": "Counter",
+      "description": "4-bit up/down counter clocked along the line or column",
+      "tags": [
+        "Visual",
+        "Digital"
+      ]
+    },
+    {
+      "slug": "Shift",
+      "name": "Shift",
+      "description": "4-bit shift register clocked along the line or column",
+      "tags": [
+        "Visual",
+        "Digital"
+      ]
+    },
+    {
+      "slug": "Latch",
+      "name": "Latch",
+      "description": "Triple D flip-flop with shared clock",
+      "tags": [
+        "Visual",
+        "Digital"
+      ]
+    },
+    {
+      "slug": "Grid",
+      "name": "Grid",
+      "description": "Low-resolution bit-pattern instrument with stepped ramps",
+      "tags": [
+        "Visual",
+        "Digital"
+      ]
+    },
+    {
+      "slug": "Store",
+      "name": "Store",
+      "description": "Frame buffer: hold, keyed painting, trails, scroll and mosaic",
+      "tags": [
+        "Visual",
+        "Delay"
+      ]
+    }
+  ]
+}

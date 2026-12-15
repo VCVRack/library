@@ -1350,3 +1350,6 @@
 [submodule "repos/PeteMidi"]
 	path = repos/PeteMidi
 	url = https://github.com/PeteMidi/Arpegizer-VCV
+[submodule "repos/Theia"]
+	path = repos/Theia
+	url = https://github.com/jayhill90/Theia
