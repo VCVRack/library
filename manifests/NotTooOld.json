@@ -1,0 +1,183 @@
+{
+  "slug": "NotTooOld",
+  "name": "NotTooOld",
+  "version": "2.4.2",
+  "license": "GPL-3.0-or-later",
+  "brand": "NotTooOld",
+  "author": "Cyrille",
+  "authorEmail": "",
+  "authorUrl": "",
+  "pluginUrl": "https://github.com/Old-But-Not-Too-Old/NotTooOld",
+  "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/",
+  "sourceUrl": "https://github.com/Old-But-Not-Too-Old/NotTooOld",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "MixMatrix8x4",
+      "name": "Mix Matrix 8x4",
+      "description": "8 in (4 stereo + 4 mono) to master + 3 stereo pre-fader sends",
+      "tags": [
+        "Mixer"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/MixMatrix8x4/"
+    },
+    {
+      "slug": "GrooveDrums",
+      "name": "Groove Drums",
+      "description": "Classic house / techno drum patterns (kick, snare, clap, closed+open hats) with styles, variations, fills and humanize",
+      "tags": [
+        "Sequencer",
+        "Drum"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/GrooveDrums/"
+    },
+    {
+      "slug": "OctoLooper",
+      "name": "OctoLooper",
+      "description": "8 simple Looper, CV or Audio, max 30 Sec, speed -2X to +2X. Overdub in mode punch-in/punch-out. First record gives the total length.",
+      "tags": [
+        "Utility"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/OctoLooper/"
+    },
+    {
+      "slug": "OctoLooper_ST",
+      "name": "OctoLooper_ST",
+      "description": "8 simple Looper (4-ST, 4-Mono), CV or Audio, max 30 Sec, speed -2X to +2X. Overdub in mode punch-in/punch-out. First record gives the total length.",
+      "tags": [
+        "Utility"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/OctoLooper_ST/"
+    },
+    {
+      "slug": "Acid303",
+      "name": "Acid303",
+      "description": "Adapted clone of Famous Machine",
+      "tags": [
+        "Synth voice"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/Acid303/"
+    },
+    {
+      "slug": "Kick4",
+      "name": "Kick 4 models",
+      "description": "Kick with lots of param.",
+      "tags": [
+        "Drum"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/Kick4/"
+    },
+    {
+      "slug": "GrainLite",
+      "name": "GrainLite",
+      "description": "A try on Granular synthesis",
+      "tags": [
+        "Utility"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/GrainLite/"
+    },
+    {
+      "slug": "LfoFriends",
+      "name": "8 LFO Friends",
+      "description": "8 LFO with morphing waveforms, clock sync, global curve and phase spread",
+      "tags": [
+        "LFO"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/LfoFriends/"
+    },
+    {
+      "slug": "Phrase",
+      "name": "Phrase",
+      "description": "Musical melody and rhythm phrase generator",
+      "tags": [
+        "Sequencer",
+        "Random",
+        "Quantizer"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/Phrase/"
+    },
+    {
+      "slug": "Twine",
+      "name": "Twine",
+      "description": "Macro oscillator based on the open-source Plaits and Plaits Palette code, with a 6-operator FM engine and 12 DX7 banks",
+      "tags": [
+        "Oscillator"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/Twine/"
+    },
+    {
+      "slug": "Clap",
+      "name": "Clap",
+      "description": "Analog-style hand clap, classic 80s drum machine character",
+      "tags": [
+        "Drum",
+        "Synth voice"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/Clap/"
+    },
+    {
+      "slug": "HiHat",
+      "name": "Hi-Hat",
+      "description": "Closed + open hi-hat, classic 80s drum machine character, with choke",
+      "tags": [
+        "Drum",
+        "Synth voice"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/HiHat/"
+    },
+    {
+      "slug": "AulaLive",
+      "name": "AULA Live",
+      "description": "Real-time algorithmic reverb: rooms, halls, plates; freeze, clock sync, CV on every control",
+      "tags": [
+        "Reverb",
+        "Effect"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/AulaLive/"
+    },
+    {
+      "slug": "Recorder",
+      "name": "Recorder",
+      "description": "Stereo WAV recorder with limiter and level meter; plays back the last recording or any WAV file",
+      "tags": [
+        "Recording",
+        "Sampler",
+        "Utility"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/Recorder/"
+    },
+    {
+      "slug": "Dyad",
+      "name": "Dyad",
+      "description": "Two analog-style oscillators: sine to saw and sine to square waveshaping, exponential or linear FM, processing CV",
+      "tags": [
+        "Oscillator",
+        "Dual"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/Dyad/"
+    },
+    {
+      "slug": "TriLogic",
+      "name": "TriLogic",
+      "description": "Three morphing LFOs (sine to smooth random, 0.01 Hz to 2 kHz) with analog logic AND / OR / XOR / MIX on LFO 1-2 and 2-3",
+      "tags": [
+        "LFO",
+        "Logic",
+        "Random"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/TriLogic/"
+    },
+    {
+      "slug": "Pan",
+      "name": "PAN",
+      "description": "Four-channel mixer: A/B crossfade and constant-power panning per channel, each with CV, summed to a stereo output",
+      "tags": [
+        "Mixer",
+        "Panning",
+        "Quad"
+      ],
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/Pan/"
+    }
+  ]
+}

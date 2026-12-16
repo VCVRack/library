@@ -1356,3 +1356,6 @@
 [submodule "repos/WAAAH-DAWAAAH"]
 	path = repos/WAAAH-DAWAAAH
 	url = https://github.com/WAAAH-modular/DAWAAAH-Tools
+[submodule "repos/NotTooOld"]
+	path = repos/NotTooOld
+	url = https://github.com/Old-But-Not-Too-Old/NotTooOld
