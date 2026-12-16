@@ -1,6 +1,6 @@
 {
   "slug": "computerscare",
-  "version": "2.3.11",
+  "version": "2.4.3",
   "name": "computerscare",
   "brand": "computerscare",
   "author": "computerscare",
@@ -19,11 +19,11 @@
         "Polyphonic",
         "Utility"
       ],
-      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/poly-utilities.md#knoly-pobs"
+      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/knoly-pobs.md"
     },
     {
       "slug": "computerscare-volypector",
-      "name": "VolyPector",
+      "name": "Voly Pector",
       "description": "16 polyphonic CV bands with compact UI, edit by Band or by Channel",
       "tags": [
         "Polyphonic",
@@ -40,7 +40,7 @@
         "Polyphonic",
         "Utility"
       ],
-      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/poly-utilities.md#boly-puttons"
+      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/boly-puttons.md"
     },
     {
       "slug": "computerscare-debug",
@@ -111,7 +111,7 @@
         "Polyphonic",
         "Utility"
       ],
-      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/poly-utilities.md#roly-pouter"
+      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/roly-pouter.md"
     },
     {
       "slug": "computerscare-toly-pools",
@@ -122,7 +122,7 @@
         "Utility",
         "Attenuator"
       ],
-      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/poly-utilities.md#toly-pools",
+      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/toly-pools.md",
       "hidden": true
     },
     {
@@ -134,7 +134,7 @@
         "Utility",
         "Attenuator"
       ],
-      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/poly-utilities.md#toly-pools"
+      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/toly-pools-v2.md"
     },
     {
       "slug": "computerscare-soly-pequencer",
@@ -144,7 +144,7 @@
         "Polyphonic",
         "Sequencer"
       ],
-      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/poly-utilities.md#soly-pequencer"
+      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/soly-pequencer.md"
     },
     {
       "slug": "computerscare-foly-pace",
@@ -231,12 +231,24 @@
     {
       "slug": "computerscare-sloly-pit",
       "name": "Sloly Pit",
-      "description": "Split a polyphonic input into 16 monophonic outputs",
+      "description": "Polyphonic signal router and splitter with 16 configurable outputs",
       "tags": [
         "Polyphonic",
         "Utility"
       ],
       "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/sloly-pit.md"
+    },
+    {
+      "slug": "computerscare-blunch",
+      "name": "Blunch",
+      "description": "Text-based polyphonic trigger sequencer with programmable patterns",
+      "tags": [
+        "Sequencer",
+        "Clock generator",
+        "Clock modulator",
+        "Polyphonic"
+      ],
+      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/blunch.md"
     },
     {
       "slug": "computerscare-mely-porge",
@@ -249,7 +261,29 @@
         "Attenuator",
         "VCA"
       ],
-      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/poly-utilities.md#mely-porge"
+      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/mely-porge.md"
+    },
+    {
+      "slug": "computerscare-phlooper",
+      "name": "Phlooper",
+      "description": "Sixteen independent stereo loops with gradual time and speed phasing",
+      "tags": [
+        "Looper",
+        "Sampler",
+        "Polyphonic"
+      ],
+      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/phlooper.md"
+    },
+    {
+      "slug": "computerscare-beekapoo",
+      "name": "Beekapoo",
+      "description": "Turn a section of a patch into a module",
+      "tags": [
+        "Utility",
+        "Sequencer",
+        "Random"
+      ],
+      "manualUrl": "https://github.com/freddyz/computerscare-vcv-modules/blob/master/doc/beekapoo.md"
     }
   ]
 }
