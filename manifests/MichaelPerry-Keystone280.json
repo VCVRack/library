@@ -1,0 +1,142 @@
+{
+  "slug": "MichaelPerry-Keystone280",
+  "name": "Keystone 280",
+  "brand": "Keystone 280",
+  "license": "GPL-3.0-or-later",
+  "author": "Michael Perry",
+  "authorEmail": "",
+  "sourceUrl": "https://github.com/MichaelAPerry/keystone280-vcv",
+  "version": "2.1.0",
+  "minRackVersion": "2.4.0",
+  "pluginUrl": "https://github.com/MichaelAPerry/keystone280-vcv",
+  "manualUrl": "https://github.com/MichaelAPerry/keystone280-vcv/blob/main/docs/MANUAL.md",
+  "changelogUrl": "https://github.com/MichaelAPerry/keystone280-vcv/blob/main/CHANGELOG.md",
+  "modules": [
+    {
+      "slug": "Susquehanna",
+      "name": "Susquehanna Oscillator",
+      "description": "Pitch-controlled oscillator with six ranges, sub-audio operation and clamp sync.",
+      "tags": [
+        "Oscillator",
+        "Low-frequency oscillator"
+      ]
+    },
+    {
+      "slug": "Schuylkill",
+      "name": "Schuylkill VCA",
+      "description": "Linear or exponential amplifier with summed control inputs, differential signal input and inverted output.",
+      "tags": [
+        "Voltage-controlled amplifier"
+      ]
+    },
+    {
+      "slug": "Lehigh",
+      "name": "Lehigh Envelope",
+      "description": "Attack, decay, sustain and release envelope driven by an active-low gate.",
+      "tags": [
+        "Envelope generator"
+      ]
+    },
+    {
+      "slug": "Allegheny",
+      "name": "Allegheny Low-Pass",
+      "description": "Four-pole low-pass filter with three cutoff ranges and self-oscillating resonance.",
+      "tags": [
+        "Filter"
+      ]
+    },
+    {
+      "slug": "Monongahela",
+      "name": "Monongahela High-Pass",
+      "description": "Four-pole high-pass filter with two cutoff ranges and summed cutoff modulation.",
+      "tags": [
+        "Filter"
+      ]
+    },
+    {
+      "slug": "Lackawanna",
+      "name": "Lackawanna Filters & Noise",
+      "description": "Independent low-pass and high-pass filters plus white and pink noise.",
+      "tags": [
+        "Filter",
+        "Noise"
+      ]
+    },
+    {
+      "slug": "Brandywine",
+      "name": "Brandywine Filter Bank",
+      "description": "Twelve fixed band-pass bands with independent levels and low-pass and high-pass branches.",
+      "tags": [
+        "Filter",
+        "Equalizer"
+      ]
+    },
+    {
+      "slug": "Juniata",
+      "name": "Juniata Sequencer",
+      "description": "Three rows of eight stages with an internal clock, stage modes and optional third-row timing.",
+      "tags": [
+        "Sequencer",
+        "Clock generator"
+      ]
+    },
+    {
+      "slug": "Conestoga",
+      "name": "Conestoga Interface",
+      "description": "Converts audio to gates and translates between positive gates and active-low triggers, with two timed banks.",
+      "tags": [
+        "Logic"
+      ]
+    },
+    {
+      "slug": "Tioga",
+      "name": "Tioga Sequential Switch",
+      "description": "Two- or three-stage signal switch with advance, direct stage selection and stage gates.",
+      "tags": [
+        "Switch",
+        "Sequencer"
+      ]
+    },
+    {
+      "slug": "Clarion",
+      "name": "Clarion Mixer",
+      "description": "Four-channel mixer with master gain, complementary outputs and two signal multiples.",
+      "tags": [
+        "Mixer",
+        "Multiple"
+      ]
+    },
+    {
+      "slug": "Kiski",
+      "name": "Kiski Attenuators",
+      "description": "Four cascaded attenuators, two signal multiples and bipolar reference voltages.",
+      "tags": [
+        "Attenuator",
+        "Multiple",
+        "Quad"
+      ]
+    },
+    {
+      "slug": "Loyalsock",
+      "name": "Loyalsock Function Generator",
+      "description": "Two rise/fall generators and four attenuverters with sum, inversion and maximum outputs.",
+      "tags": [
+        "Function generator",
+        "Envelope generator",
+        "Slew limiter",
+        "Dual",
+        "Low-frequency oscillator",
+        "Attenuator"
+      ]
+    },
+    {
+      "slug": "Swatara",
+      "name": "Swatara Quantizer",
+      "description": "Scale and chord quantizer with three outputs, a shift register and a hold loop.",
+      "tags": [
+        "Quantizer",
+        "Sample and hold"
+      ]
+    }
+  ]
+}
