@@ -686,7 +686,7 @@
 	url = https://github.com/abluenautilus/SeasideModularVCV.git
 [submodule "repos/BlushAudio"]
 	path = repos/BlushAudio
-	url = https://github.com/BlushAudioLab/BlushAudioVCVFreeModules.git
+	url = https://github.com/BlushAudioLab/BlushAudioVCVFreeModules
 [submodule "repos/Sparkette"]
 	path = repos/Sparkette
 	url = https://github.com/flarn2006/SparketteVCV.git

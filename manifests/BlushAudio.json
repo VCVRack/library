@@ -1,7 +1,7 @@
 {
   "slug": "BlushAudio",
   "name": "Blush Audio",
-  "version": "2.2.0",
+  "version": "2.3.2",
   "license": "GPL-3.0-or-later",
   "brand": "Blush Audio",
   "author": "Blush Audio",
@@ -18,8 +18,7 @@
       "name": "Buff Mult",
       "description": "A Mult",
       "tags": [
-        "Multiple",
-        "Hardware clone"
+        "Multiple"
       ]
     },
     {
@@ -27,8 +26,7 @@
       "name": "Buff Mix",
       "description": "A Mixer",
       "tags": [
-        "Mixer",
-        "Hardware clone"
+        "Mixer"
       ]
     },
     {
@@ -46,6 +44,16 @@
       "tags": [
         "Sample and hold",
         "Random"
+      ]
+    },
+    {
+      "slug": "APC555",
+      "name": "APC555",
+      "description": "Stepped tone generator after Forrest Mims's two-555 circuit, with 1V/oct, held or edge triggering and a divide readout",
+      "tags": [
+        "Oscillator",
+        "Synth voice",
+        "Polyphonic"
       ]
     }
   ]
