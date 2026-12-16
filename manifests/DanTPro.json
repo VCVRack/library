@@ -1,7 +1,7 @@
 {
   "slug": "DanTPro",
   "name": "DanTPro",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "minRackVersion": "2.6.6",
   "license": "proprietary",
   "brand": "DanT",
@@ -20,6 +20,19 @@
       ],
       "keywords": "ultra moar cowbell percussion metal metallic bell bells tine clank",
       "manualUrl": "https://dantpro.dan-tilley.workers.dev/UltraCowbell.html"
+    },
+    {
+      "slug": "Physicow",
+      "name": "Physicow",
+      "description": "[24HP] Physical-modelling expander for Ultra Cowbell: a modelled bell attached, a wood block on its own.",
+      "tags": [
+        "Drum",
+        "Expander",
+        "Physical modeling",
+        "Polyphonic"
+      ],
+      "keywords": "ultra cowbell expander physicow physical modelling modal bell wood block woodblock",
+      "manualUrl": "https://dantpro.dan-tilley.workers.dev/UltraCowbell.html#physicow"
     }
   ]
 }
