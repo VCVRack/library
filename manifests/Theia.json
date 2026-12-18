@@ -1,17 +1,17 @@
 {
   "slug": "Theia",
   "name": "Theia",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "license": "GPL-3.0-or-later",
   "brand": "Theia",
   "author": "Jay Hill",
   "authorEmail": "jay@slabbedout.live",
   "authorUrl": "https://hrvstmusic.com",
   "pluginUrl": "https://github.com/jayhill90/Theia",
-  "manualUrl": "https://github.com/jayhill90/Theia#readme",
+  "manualUrl": "https://github.com/jayhill90/Theia/blob/main/docs/manual.md",
   "sourceUrl": "https://github.com/jayhill90/Theia",
   "donateUrl": "",
-  "changelogUrl": "https://github.com/jayhill90/Theia/commits/main",
+  "changelogUrl": "https://github.com/jayhill90/Theia/blob/main/CHANGELOG.md",
   "modules": [
     {
       "slug": "Sync",
