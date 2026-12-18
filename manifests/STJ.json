@@ -1,7 +1,7 @@
 {
   "slug": "STJ",
   "name": "STJ",
-  "version": "2.16.1",
+  "version": "2.17.0",
   "license": "GPL-3.0-or-later",
   "brand": "STJ",
   "author": "Santi Jay",
@@ -44,7 +44,7 @@
     {
       "slug": "SampleGate",
       "name": "SampleGate",
-      "description": "Sampler/recorder and audio-to-CV converter: load or record WAV audio, quantize recordings to bars, sync tempo with varispeed, pitch-preserving WSOLA or transient Slice, play in reverse, transpose via V/Oct, extract Melody/Harmony/Groove CV, and edit frozen CV or Slice+Groove templates with undo/redo.",
+      "description": "Sampler/recorder and audio-to-CV converter: load or record WAV audio, quantize recordings to bars, normalize non-destructively, sync tempo with varispeed, pitch-preserving WSOLA or transient Slice, play in reverse, apply audio fades, transpose via V/Oct, extract Melody/Harmony/Groove CV, and edit frozen CV or Slice+Groove templates up to 16 bars with undo/redo.",
       "tags": [
         "Sampler",
         "Recording",
