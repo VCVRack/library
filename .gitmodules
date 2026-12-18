@@ -719,7 +719,7 @@
 	url = https://github.com/loparcog/SillySounds.git
 [submodule "repos/Venom"]
 	path = repos/Venom
-	url = https://github.com/DaveBenham/VenomModules.git
+	url = https://github.com/DaveBenham/VenomModules
 [submodule "repos/Noise86"]
 	path = repos/Noise86
 	url = https://github.com/spacejoey86/Noise86.git
