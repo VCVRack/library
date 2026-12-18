@@ -1,7 +1,7 @@
 {
   "slug": "TeknoLogical",
   "name": "TeknoLogical",
-  "version": "2.0.6",
+  "version": "2.2.0",
   "license": "GPL-3.0-or-later",
   "brand": "TeknoLogical",
   "author": "AgostoSound",
@@ -11,106 +11,129 @@
   "manualUrl": "https://github.com/augustopampaluna/TeknoLogical",
   "sourceUrl": "https://github.com/augustopampaluna/TeknoLogical",
   "donateUrl": "",
-  "changelogUrl": "",
+  "changelogUrl": "https://github.com/augustopampaluna/TeknoLogical/blob/main/CHANGELOG.md",
   "modules": [
     {
       "slug": "TL-Drum5",
       "name": "TL-Drum5",
-      "description": "Compact 5-voice rhythm engine.",
+      "description": "Compact 5-voice drum sample player.",
       "tags": [
         "Drum"
       ]
     },
     {
       "slug": "TL_Seq4",
-      "name": "TL_Seq4",
-      "description": "Double even-step sequencer.",
+      "name": "TL-Seq4",
+      "description": "Dual trigger sequencer with 4/8 and 8/16 steps.",
       "tags": [
-        "Sequencer"
+        "Sequencer",
+        "Dual"
       ]
     },
     {
       "slug": "TL_Reseter",
-      "name": "TL_Reseter",
-      "description": "Extension to reset sequenced modules.",
+      "name": "TL-Reseter",
+      "description": "Expander that sends reset pulses to TL-Seq4.",
       "tags": [
-        "Sequencer",
-        "Utility",
-        "Controller"
+        "Expander",
+        "Utility"
       ]
     },
     {
       "slug": "TL_Bass",
-      "name": "TL_Bass",
-      "description": "Automatic bass trigger.",
+      "name": "TL-Bass",
+      "description": "Trigger-driven bass voice.",
       "tags": [
-        "Sampler"
+        "Synth voice",
+        "Oscillator"
       ]
     },
     {
       "slug": "TL_Mixes",
-      "name": "TL_Mixes",
-      "description": "7 channel stereo mixer.",
+      "name": "TL-Mixes",
+      "description": "7-channel stereo mixer with mute, solo and low cut.",
       "tags": [
-        "Filter",
         "Mixer",
         "Panning"
       ]
     },
     {
       "slug": "TL_Odd5",
-      "name": "TL_Odd5",
-      "description": "Odd sequencer.",
+      "name": "TL-Odd5",
+      "description": "Triple CV sequencer with 3, 5 and 7 steps.",
       "tags": [
         "Sequencer"
       ]
     },
     {
       "slug": "TL_Bool",
-      "name": "TL_Bool",
-      "description": "Dual-input logic with probability-driven variation",
+      "name": "TL-Bool",
+      "description": "Dual-input logic gates with probability.",
       "tags": [
         "Logic"
       ]
     },
     {
       "slug": "TL_Pump",
-      "name": "TL_Pump",
+      "name": "TL-Pump",
       "description": "Sidechain-style stereo ducker with selectable pump curves.",
       "tags": [
-        "Waveshaper",
         "Dynamics",
         "Compressor"
       ]
     },
     {
       "slug": "TL_VULR",
-      "name": "TL_VULR",
-      "description": "Stereo VU Meter.",
+      "name": "TL-VuLR",
+      "description": "Stereo VU meter.",
       "tags": [
         "Visual"
       ]
     },
     {
       "slug": "TL_LowF",
-      "name": "TL_LowF",
+      "name": "TL-LowF",
       "description": "Quad-phase control LFO with waves and multipliers.",
       "tags": [
-        "Controller",
         "Low-frequency oscillator",
-        "Oscillator",
         "Quad"
       ]
     },
     {
       "slug": "TL_Shape",
-      "name": "TL_Shape",
-      "description": "ADSR + VCA",
+      "name": "TL-Shape",
+      "description": "ADSR envelope generator with stereo VCA.",
       "tags": [
-        "Dual",
-        "Dynamics",
         "Envelope generator",
-        "Voltage-controlled amplifier"
+        "Voltage-controlled amplifier",
+        "Dynamics"
+      ]
+    },
+    {
+      "slug": "TL_Deck",
+      "name": "TL-Deck",
+      "description": "Stereo WAV player with waveform display.",
+      "tags": [
+        "Sampler",
+        "Visual"
+      ]
+    },
+    {
+      "slug": "TL_Treex",
+      "name": "TL-Treex",
+      "description": "3-channel stereo mixer with mute, solo and low cut.",
+      "tags": [
+        "Mixer",
+        "Panning"
+      ]
+    },
+    {
+      "slug": "TL_Static",
+      "name": "TL-Static",
+      "description": "Four-color noise source with XY mix and low-pass filter.",
+      "tags": [
+        "Noise",
+        "Filter"
       ]
     }
   ]
