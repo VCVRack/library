@@ -1,7 +1,7 @@
 {
   "slug": "soccocore",
   "name": "soccocore",
-  "version": "2.0.15",
+  "version": "2.1.1",
   "license": "GPL-3.0-or-later",
   "brand": "soccocore",
   "author": "soccocore",
@@ -15,6 +15,33 @@
       "tags": [
         "Sequencer",
         "Random"
+      ]
+    },
+    {
+      "slug": "OtonalQuantizer",
+      "name": "Otonal Quantizer",
+      "description": "Quantizes to the 8-15 otonal pitches smoothest against a cantus firmus",
+      "tags": [
+        "Quantizer",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "OtonalRegisters",
+      "name": "Otonal Registers",
+      "description": "Coordinated harmonic quantizers in four fixed registers",
+      "tags": [
+        "Quantizer",
+        "Polyphonic"
+      ],
+      "hidden": true
+    },
+    {
+      "slug": "OtonalHarmony",
+      "name": "Otonal Generator",
+      "description": "Generates a polyphonic chord from the harmonic series",
+      "tags": [
+        "Polyphonic"
       ]
     }
   ]

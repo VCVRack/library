@@ -20547,11 +20547,20 @@
     }
   },
   "soccocore": {
-    "buildTimestamp": 1796769103,
+    "buildTimestamp": 1797627617,
     "creationTimestamp": 1796769103,
     "modules": {
       "OtonalCantus": {
         "creationTimestamp": 1796769103
+      },
+      "OtonalQuantizer": {
+        "creationTimestamp": 1797627617
+      },
+      "OtonalRegisters": {
+        "creationTimestamp": 1797627617
+      },
+      "OtonalHarmony": {
+        "creationTimestamp": 1797627617
       }
     }
   },

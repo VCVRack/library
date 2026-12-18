@@ -1334,7 +1334,7 @@
 	url = https://github.com/adamhruby/squeegee
 [submodule "repos/soccocore"]
 	path = repos/soccocore
-	url = https://github.com/soccocore/rack.git
+	url = https://github.com/soccocore/rack
 [submodule "repos/SpaceKidLabs"]
 	path = repos/SpaceKidLabs
 	url = https://github.com/SpacekidLabs/spacekidlabs-vcv
