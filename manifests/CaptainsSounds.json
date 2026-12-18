@@ -1,7 +1,7 @@
 {
   "slug": "CaptainsSounds",
   "name": "Captain's Sounds",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "license": "GPL-3.0-only",
   "brand": "Captain's Sounds",
   "author": "Mike Allison",
@@ -105,6 +105,16 @@
       "description": "Parallel High-pass & Low-pass filter. Like a notch filter on sterioids.",
       "tags": [
         "Filter"
+      ]
+    },
+    {
+      "slug": "DBug",
+      "name": "DBug",
+      "description": "Debug display expander: shows text sent by the module to its left, from any plugin that uses the DBug protocol",
+      "tags": [
+        "Expander",
+        "Utility",
+        "Visual"
       ]
     }
   ]
