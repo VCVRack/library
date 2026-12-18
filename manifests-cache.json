@@ -20520,7 +20520,7 @@
     }
   },
   "Squeegee": {
-    "buildTimestamp": 1796724877,
+    "buildTimestamp": 1797625760,
     "creationTimestamp": 1796724877,
     "modules": {
       "Typo": {
@@ -20531,6 +20531,18 @@
       },
       "Backdrop": {
         "creationTimestamp": 1796724877
+      },
+      "Gamepad": {
+        "creationTimestamp": 1797625760
+      },
+      "GamepadGates": {
+        "creationTimestamp": 1797625760
+      },
+      "GamepadFeedback": {
+        "creationTimestamp": 1797625760
+      },
+      "GamepadGyro": {
+        "creationTimestamp": 1797625760
       }
     }
   },

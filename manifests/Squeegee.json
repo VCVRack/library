@@ -1,6 +1,6 @@
 {
   "slug": "Squeegee",
-  "version": "2.3.1",
+  "version": "2.4.0",
   "name": "Squeegee Design",
   "brand": "Squeegee",
   "license": "MIT",
@@ -11,7 +11,7 @@
   "manualUrl": "https://github.com/adamhruby/squeegee#readme",
   "sourceUrl": "https://github.com/adamhruby/squeegee",
   "changelogUrl": "https://github.com/adamhruby/squeegee/blob/main/CHANGELOG.md",
-  "description": "Typographic labels, blank panels and a patterned rack backdrop for VCV Rack",
+  "description": "Typographic labels, blank panels, a patterned rack backdrop, and a game controller as a mapping and CV source",
   "modules": [
     {
       "slug": "Typo",
@@ -25,7 +25,7 @@
     {
       "slug": "Blank",
       "name": "Blank",
-      "description": "Blank panel in any crayon colour, freely resizable from 1 HP to 100 HP.",
+      "description": "Blank panel in any crayon colour, solid or split diagonally, freely resizable from 1 HP to 300 HP.",
       "tags": [
         "Blank",
         "Utility"
@@ -41,6 +41,46 @@
         "Utility"
       ],
       "manualUrl": "https://github.com/adamhruby/squeegee/blob/main/README.md"
+    },
+    {
+      "slug": "Gamepad",
+      "name": "Gamepad",
+      "description": "Maps sticks, triggers, touchpad and every button of a USB or Bluetooth game controller to any parameter, with CV outputs for the axes. Supported controllers are listed in the manual.",
+      "tags": [
+        "Controller",
+        "Utility"
+      ],
+      "manualUrl": "https://github.com/adamhruby/squeegee/blob/main/docs/Gamepad.md"
+    },
+    {
+      "slug": "GamepadGates",
+      "name": "Gamepad Gates",
+      "description": "Expander for Gamepad: one gate/trigger output per button and per touchpad finger. Place it right next to the Gamepad module.",
+      "tags": [
+        "Expander",
+        "Controller"
+      ],
+      "manualUrl": "https://github.com/adamhruby/squeegee/blob/main/docs/Gamepad.md"
+    },
+    {
+      "slug": "GamepadFeedback",
+      "name": "Gamepad Feedback",
+      "description": "Expander for Gamepad: rumble, adaptive trigger effects, lightbar colour, player LEDs and Mute LED, all with CV. Place it in the row of Gamepad panels.",
+      "tags": [
+        "Expander",
+        "Controller"
+      ],
+      "manualUrl": "https://github.com/adamhruby/squeegee/blob/main/docs/Gamepad.md"
+    },
+    {
+      "slug": "GamepadGyro",
+      "name": "Gamepad Gyro",
+      "description": "Expander for Gamepad: the controller's motion as CV. Tilt and twist with a clutch, shake trigger and energy, angular velocity and acceleration. Place it in the row of Gamepad panels.",
+      "tags": [
+        "Expander",
+        "Controller"
+      ],
+      "manualUrl": "https://github.com/adamhruby/squeegee/blob/main/docs/Gamepad.md"
     }
   ]
 }
