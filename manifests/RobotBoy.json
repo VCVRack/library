@@ -1,8 +1,8 @@
 {
   "slug": "RobotBoy",
   "name": "Robot Boy",
-  "version": "2.6.0",
-  "license": "MIT",
+  "version": "2.7.0",
+  "license": "GPL-3.0-or-later",
   "sourceUrl": "https://github.com/gabriel-roth/RobotBoy",
   "manualUrl": "https://github.com/gabriel-roth/RobotBoy#readme",
   "brand": "Robot Boy",
@@ -137,6 +137,16 @@
       ]
     },
     {
+      "slug": "Cuckoo",
+      "name": "Cuckoo",
+      "description": "Mockingbird expander: a new random sequence on a press or trigger.",
+      "tags": [
+        "Sequencer",
+        "Expander",
+        "Random"
+      ]
+    },
+    {
       "slug": "Tune",
       "name": "Tune",
       "description": "Tuner and scope with a V/oct output and an audio thru.",
@@ -144,6 +154,25 @@
         "Tuner",
         "Visual",
         "Utility"
+      ]
+    },
+    {
+      "slug": "Descartes",
+      "name": "Descartes",
+      "description": "Topographic drum sequencer based on Grids, with four learned percussion parts and fills.",
+      "tags": [
+        "Drum",
+        "Sequencer",
+        "Random"
+      ]
+    },
+    {
+      "slug": "Comte",
+      "name": "Comte",
+      "description": "Pattern display with per-channel freeze and mute for Descartes.",
+      "tags": [
+        "Visual",
+        "Expander"
       ]
     }
   ]
