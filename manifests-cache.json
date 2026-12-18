@@ -19383,7 +19383,7 @@
     }
   },
   "Nun4tak-SP4T": {
-    "buildTimestamp": 1793528910,
+    "buildTimestamp": 1797595657,
     "creationTimestamp": 1793528910,
     "modules": {
       "SP4T-Stereo-In": {
@@ -19424,6 +19424,45 @@
       },
       "SP4T-Blur-Sharp": {
         "creationTimestamp": 1793528910
+      },
+      "SP4T-XY-MS-Out": {
+        "creationTimestamp": 1797595657
+      },
+      "SP4T-Uhj-Out": {
+        "creationTimestamp": 1797595657
+      },
+      "SP4T-Channels-In": {
+        "creationTimestamp": 1797595657
+      },
+      "SP4T-Channels-Out": {
+        "creationTimestamp": 1797595657
+      },
+      "SP4T-Beams-Out": {
+        "creationTimestamp": 1797595657
+      },
+      "SP4T-Mix3": {
+        "creationTimestamp": 1797595657
+      },
+      "SP4T-Power-Map": {
+        "creationTimestamp": 1797595657
+      },
+      "SP4T-Follow": {
+        "creationTimestamp": 1797595657
+      },
+      "SP4T-Probe": {
+        "creationTimestamp": 1797595657
+      },
+      "SP4T-Focus": {
+        "creationTimestamp": 1797595657
+      },
+      "SP4T-XFade": {
+        "creationTimestamp": 1797595657
+      },
+      "SP4T-Spin": {
+        "creationTimestamp": 1797595657
+      },
+      "SP4T-Blank": {
+        "creationTimestamp": 1797595657
       }
     }
   },
