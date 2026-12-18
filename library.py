@@ -336,12 +336,13 @@ def review(paths=None, commit=None, repo_url=None):
 	info("Committing library repo")
 	run("git", "add", "--", *commit_paths, stderr=True)
 	run("git", "commit", "--only", "-m", commit_message, "--", *commit_paths, stderr=True)
+	library_commit = run("git", "rev-parse", "HEAD", stdout=True).strip()
 	info("Pushing library repo")
 	run_retry("git", "push", stderr=True)
 
 	for plugin in reviewed_plugins:
 		slug = plugin.get_slug()
-		publication_message = f"Published {slug} {plugin.get_version()} at https://library.vcvrack.com/{slug}"
+		publication_message = f"Published [{slug}](https://library.vcvrack.com/{slug}) {plugin.get_version()} at https://github.com/VCVRack/library/commit/{library_commit}"
 		print(publication_message)
 		if not plugin.is_source_in_library():
 			continue
