@@ -1362,3 +1362,6 @@
 [submodule "repos/MichaelPerry-Keystone280"]
 	path = repos/MichaelPerry-Keystone280
 	url = https://github.com/MichaelAPerry/keystone280-vcv
+[submodule "repos/Metcha"]
+	path = repos/Metcha
+	url = https://github.com/inforlk/Metcha-Gemina

@@ -1,0 +1,29 @@
+{
+  "slug": "Metcha",
+  "name": "Metcha",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Metcha",
+  "author": "Pablo",
+  "authorEmail": "",
+  "authorUrl": "",
+  "pluginUrl": "https://github.com/inforlk/Metcha-Gemina",
+  "manualUrl": "https://github.com/inforlk/Metcha-Gemina/blob/main/docs/MANUAL.md",
+  "sourceUrl": "https://github.com/inforlk/Metcha-Gemina",
+  "donateUrl": "",
+  "changelogUrl": "https://github.com/inforlk/Metcha-Gemina/blob/main/CHANGELOG.md",
+  "modules": [
+    {
+      "slug": "Gemina",
+      "name": "Gemina",
+      "description": "Dual digital wavetable oscillator with display, join modes, chords, percussion, echo, vocoder, wavefolder and presets",
+      "tags": [
+        "Oscillator",
+        "Digital",
+        "Waveshaper",
+        "LFO",
+        "Dual"
+      ]
+    }
+  ]
+}
