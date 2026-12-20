@@ -1,7 +1,7 @@
 {
   "slug": "CosineKitty-Sapphire",
   "name": "Sapphire",
-  "version": "2.6.007",
+  "version": "2.6.008",
   "license": "GPL-3.0-or-later",
   "brand": "Sapphire",
   "author": "Don Cross",
@@ -13,6 +13,16 @@
   "donateUrl": "",
   "changelogUrl": "https://github.com/cosinekitty/sapphire/blob/main/CHANGELOG.md",
   "modules": [
+    {
+      "slug": "Belle",
+      "name": "Belle",
+      "description": "Complex oscillator with a variety of voice models.",
+      "manualUrl": "https://github.com/cosinekitty/sapphire/blob/main/doc/Belle.md",
+      "tags": [
+        "Oscillator",
+        "Polyphonic"
+      ]
+    },
     {
       "slug": "Chaops",
       "name": "Chaops",
