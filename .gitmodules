@@ -1365,3 +1365,6 @@
 [submodule "repos/Metcha"]
 	path = repos/Metcha
 	url = https://github.com/inforlk/Metcha-Gemina
+[submodule "repos/Symbiant"]
+	path = repos/Symbiant
+	url = https://github.com/LeeAllenAF/symbiant-vcv

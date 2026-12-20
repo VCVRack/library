@@ -1,0 +1,29 @@
+{
+  "slug": "Symbiant",
+  "name": "Symbiant",
+  "version": "2.0.0",
+  "license": "AGPL-3.0-only",
+  "brand": "Symbiant",
+  "author": "Symbiant",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/LeeAllenAF",
+  "pluginUrl": "https://github.com/LeeAllenAF/symbiant-vcv",
+  "manualUrl": "https://github.com/LeeAllenAF/symbiant-vcv#readme",
+  "sourceUrl": "https://github.com/LeeAllenAF/symbiant-vcv",
+  "donateUrl": "",
+  "changelogUrl": "https://github.com/LeeAllenAF/symbiant-vcv/blob/main/CHANGELOG.md",
+  "modules": [
+    {
+      "slug": "Vagary",
+      "name": "Vagary",
+      "description": "A pitch that never sits quite still: strays at random like worn tape, never repeats, and answers to how you play",
+      "tags": [
+        "Effect",
+        "Chorus",
+        "Random",
+        "Polyphonic"
+      ],
+      "keywords": "vibrato tape wow flutter lofi lo-fi warble detune drift pitch stereo"
+    }
+  ]
+}
