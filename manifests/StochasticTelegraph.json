@@ -1,7 +1,7 @@
 {
   "slug": "StochasticTelegraph",
   "name": "Stochastic Telegraph",
-  "version": "2.0.32",
+  "version": "2.0.33",
   "minRackVersion": "2.6.1",
   "license": "GPL-3.0-or-later",
   "brand": "Stochastic Telegraph",
@@ -27,6 +27,16 @@
         "Sequencer",
         "Sample and hold",
         "Utility"
+      ]
+    },
+    {
+      "slug": "Blinkenlights",
+      "name": "Blinkenlights",
+      "description": "Placed in a patch, it makes moving light patterns reminiscent of classic physical movie props to the beat of any clock signals or triggers it finds in your patch.",
+      "manualUrl": "https://github.com/mahlenmorris/VCVRack/blob/main/README.md#blinkenlights",
+      "tags": [
+        "Blank",
+        "Visual"
       ]
     },
     {
