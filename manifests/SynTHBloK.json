@@ -1,7 +1,7 @@
 {
   "slug": "SynTHBloK",
   "name": "SynTHBloK",
-  "version": "2.3.2",
+  "version": "2.4.1",
   "license": "GPL-3.0-or-later",
   "brand": "NoiZee ToyZ",
   "author": "Nicholas Kollmann",
@@ -13,6 +13,24 @@
   "changelogUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/releases",
   "donateUrl": "",
   "modules": [
+    {
+      "slug": "Backdrop",
+      "name": "BACKDROP",
+      "description": "Dresses the whole rack: a background (colour, SynTHBloK looks or your image), a case around the modules from a library of case styles, and the patch title",
+      "tags": [
+        "Visual",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "DreamLab",
+      "name": "DREAM LAB",
+      "description": "BACKDROP expander: draws new backgrounds from your own pictures (or at random) with 28 art styles, sacred geometry, fractals, nature, depth and your BACKDROP art",
+      "tags": [
+        "Visual",
+        "Expander"
+      ]
+    },
     {
       "slug": "Blank",
       "name": "BLANK",
@@ -43,6 +61,16 @@
       ]
     },
     {
+      "slug": "Clokworx",
+      "name": "CLOKWORX",
+      "description": "Clock utility for up to 8 devices: each lane runs an MTX module (found with no cables) or any module by its CLK jack at its own rate (1/4 to x4, dotted, triplets), swing, polymeter length and true rolls (the step repeats 2-4 times, by step, chance or FILL)",
+      "tags": [
+        "Clock modulator",
+        "Clock generator",
+        "Sequencer"
+      ]
+    },
+    {
       "slug": "DualFilter",
       "name": "Dual Filter",
       "description": "Two stereo multimode filters (LP / BP / notch / HP sweep, 12 / 24 / 48 dB) with drive, run in series, parallel or stereo, linked cutoffs, a four-shape LFO, an ADSR or envelope follower, a stereo phaser and a three-band EQ",
@@ -58,6 +86,17 @@
       ]
     },
     {
+      "slug": "Echo",
+      "name": "MTX-ECHO",
+      "description": "Stereo delay and looper: 12 delay types (MTX ping-pong, clean digital, chorused, analog, tape, lo-fi, ducking, reverse, ping-pong, slap, octave shimmer, multi-head space echo), tap tempo and clock with 11 subdivisions incl. dual, freeze, kill dry, trails, reverb, 6 presets, 60 s stereo looper with overdub, play once and undo",
+      "tags": [
+        "Effect",
+        "Delay",
+        "Reverb",
+        "Sampler"
+      ]
+    },
+    {
       "slug": "Euclid",
       "name": "Euclid",
       "description": "Four-channel Euclidean rhythm generator: steps, hits and rotate per channel, clock/reset/run inputs, 10 ms trigger outputs for drums and gates",
@@ -65,6 +104,16 @@
         "Sequencer",
         "Clock modulator",
         "Utility"
+      ]
+    },
+    {
+      "slug": "GlitchEcho",
+      "name": "GLITCH-ECHO",
+      "description": "Tempo-locked glitch and echo: hold a pad to stutter (1/16, 1/32, 1/64), reverse, pitch down, tape stop or chop the sound, with crush and filter sweep on top, then an echo with freeze; AUTO glitches by itself at the genre's rate",
+      "tags": [
+        "Effect",
+        "Delay",
+        "Digital"
       ]
     },
     {
@@ -77,6 +126,16 @@
         "Filter",
         "Vocoder",
         "Clock modulator"
+      ]
+    },
+    {
+      "slug": "Grit",
+      "name": "GRIT",
+      "description": "3-band saturator for the mids: STYLE goes from warm tape to hard clip, DRIVE pushes 200 Hz - 2 kHz while the sub stays clean, tape wobble, tone, mix and auto gain; presets from warm tape to gabber",
+      "tags": [
+        "Effect",
+        "Distortion",
+        "Equalizer"
       ]
     },
     {
@@ -95,6 +154,16 @@
       "tags": [
         "Drum",
         "Synth voice"
+      ]
+    },
+    {
+      "slug": "Loop",
+      "name": "MTX-LOOP",
+      "description": "8-track loop sampler built on the MTX-ECHO looper: record / replace, play / stop, play once, undo / redo and clear per track, tempo-locked lengths with count-in, clock or tempo knob, mono or stereo (poly) tracks, 8 inputs with gain and monitor, 8 outputs and a stereo mix, scenes, a JAM-style grid and an OLED showing all 8 loops",
+      "tags": [
+        "Sampler",
+        "Recording",
+        "Mixer"
       ]
     },
     {
@@ -143,6 +212,16 @@
       "tags": [
         "Mixer",
         "Utility"
+      ]
+    },
+    {
+      "slug": "Morph",
+      "name": "MORPH",
+      "description": "One knob for the whole rig: 8 snapshots of every NoiZee knob in the rack, a MORPH knob that blends two of them, timed glides to a snapshot on a section change, and RAND B for a bounded variation; locked and hand-held knobs stay put",
+      "tags": [
+        "Utility",
+        "Controller",
+        "Sequencer"
       ]
     },
     {
@@ -233,6 +312,16 @@
         "Effect",
         "Dynamics",
         "Expander"
+      ]
+    },
+    {
+      "slug": "Symphonics",
+      "name": "SYMPHONICS",
+      "description": "Four-voice orchestral layer (contrabass, cello, viola, violin) that follows the song's chords with real voice leading and plays them legato, as driving pulses or as stabs; poly pitch, gate and expression CV",
+      "tags": [
+        "Polyphonic",
+        "Sequencer",
+        "Utility"
       ]
     }
   ]

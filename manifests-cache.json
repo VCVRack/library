@@ -20307,7 +20307,7 @@
     }
   },
   "SynTHBloK": {
-    "buildTimestamp": 1796857512,
+    "buildTimestamp": 1797772445,
     "creationTimestamp": 1795970515,
     "modules": {
       "Blank": {
@@ -20375,6 +20375,33 @@
       },
       "Stereo": {
         "creationTimestamp": 1795970515
+      },
+      "Backdrop": {
+        "creationTimestamp": 1797772445
+      },
+      "DreamLab": {
+        "creationTimestamp": 1797772445
+      },
+      "Clokworx": {
+        "creationTimestamp": 1797772445
+      },
+      "Echo": {
+        "creationTimestamp": 1797772445
+      },
+      "GlitchEcho": {
+        "creationTimestamp": 1797772445
+      },
+      "Grit": {
+        "creationTimestamp": 1797772445
+      },
+      "Loop": {
+        "creationTimestamp": 1797772445
+      },
+      "Morph": {
+        "creationTimestamp": 1797772445
+      },
+      "Symphonics": {
+        "creationTimestamp": 1797772445
       }
     }
   },
