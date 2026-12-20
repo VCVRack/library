@@ -1,0 +1,141 @@
+{
+  "slug": "reminiscence-of-the-unattained",
+  "name": "reminiscence of the unattained",
+  "version": "2.1.0",
+  "license": "GPL-3.0-or-later",
+  "author": "Kinovice",
+  "authorEmail": "karlderletzte@holnishaus.de",
+  "authorUrl": "",
+  "pluginUrl": "",
+  "sourceUrl": "https://github.com/poulpoulsen/reminiscence-of-the-unattained",
+  "changelogUrl": "https://github.com/poulpoulsen/reminiscence-of-the-unattained/blob/main/CHANGELOG.md",
+  "modules": [
+    {
+      "slug": "Marf248",
+      "name": "Sofonisba",
+      "description": "Dual-section multiple arbitrary function generator with per-stage voltage, time, and modifier control",
+      "tags": [
+        "Sequencer",
+        "Function generator",
+        "Dual"
+      ]
+    },
+    {
+      "slug": "Marf248Compact",
+      "name": "Lucia",
+      "description": "Compact single-stage-slot variant of Sofonisba: same dual-section engine, one visible stage slot instead of 16 parallel columns",
+      "tags": [
+        "Sequencer",
+        "Function generator",
+        "Dual"
+      ]
+    },
+    {
+      "slug": "Marf248TriggerExpander",
+      "name": "Amilcare",
+      "description": "Trigger/CV expander for Sofonisba: Clear, Reset Values, 12 preset loads, Scale/Key select, Start/End of Cycle outputs",
+      "tags": [
+        "Expander",
+        "Sequencer",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "Marf248CvExpander",
+      "name": "Bianca",
+      "description": "Poly CV expander for Sofonisba: additive Stage Time/Curve/Warp CV and per-stage Gate A/B outputs",
+      "tags": [
+        "Expander",
+        "Sequencer",
+        "Utility",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Europa",
+      "name": "Europa",
+      "description": "Quad function generator with VCA: four independent Delay/Attack/Hold/Release envelope generators with audio-rate capable times, One-Shot/Sustain modes, internal loop and poly time CV",
+      "tags": [
+        "Envelope generator",
+        "Function generator",
+        "Voltage-controlled amplifier",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Minerva",
+      "name": "Minerva",
+      "description": "Dual voltage processor: per section attenuverter, crossfader between two inputs with CV and offset, polyphonic with individual settings for all 16 channels",
+      "tags": [
+        "Attenuator",
+        "Mixer",
+        "Utility",
+        "Dual",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Elena",
+      "name": "Elena",
+      "description": "Control voltage processor: two transfer-curve sections with input select, breakpoint and individual settings for all 16 channels, plus six slew limiters with rate/time mode and auto-pulse",
+      "tags": [
+        "Slew limiter",
+        "Attenuator",
+        "Utility",
+        "Dual",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "AnnaMaria",
+      "name": "Anna-Maria",
+      "description": "Quad low-pass gate with VCA mode, vactrol-style response and optional resonance",
+      "tags": [
+        "Low-pass gate",
+        "Filter",
+        "Voltage-controlled amplifier"
+      ]
+    },
+    {
+      "slug": "Marf248LoopExpander",
+      "name": "Ritornello",
+      "description": "Loop expander for Sofonisba and Lucia: per-stage loop begin/end markers with pass counter, nested loops, exit and overall-done triggers, remaining-pass CV and display per section",
+      "tags": [
+        "Expander",
+        "Sequencer",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "Asdrubale",
+      "name": "Asdrubale",
+      "description": "Frequency shifter and balanced modulator: analog-style phase network, up- and down-shifted outputs, ring modulation with signal/ring crossfade, polyphonic with individual settings for all 16 channels",
+      "tags": [
+        "Ring modulator",
+        "Effect",
+        "Dual",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Partita",
+      "name": "Partita",
+      "description": "Fixed 10-band filter bank: lowpass, eight bandpasses and highpass with level knob and level CV per band, individual band outputs plus odd, even and sum outputs, polyphonic with individual settings for all 16 channels",
+      "tags": [
+        "Filter",
+        "Equalizer",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Campi",
+      "name": "Campi",
+      "description": "Expander for Partita: envelope follower per band with common attack and release, logarithmic outputs matching Partita's level CV inputs, plus Q knob and Q CV per bandpass (bandwidth, per channel), polyphonic",
+      "tags": [
+        "Expander",
+        "Envelope follower",
+        "Polyphonic"
+      ]
+    }
+  ]
+}

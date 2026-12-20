@@ -1368,3 +1368,6 @@
 [submodule "repos/Symbiant"]
 	path = repos/Symbiant
 	url = https://github.com/LeeAllenAF/symbiant-vcv
+[submodule "repos/reminiscence-of-the-unattained"]
+	path = repos/reminiscence-of-the-unattained
+	url = https://github.com/poulpoulsen/reminiscence-of-the-unattained
