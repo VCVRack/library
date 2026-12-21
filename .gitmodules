@@ -1371,3 +1371,6 @@
 [submodule "repos/reminiscence-of-the-unattained"]
 	path = repos/reminiscence-of-the-unattained
 	url = https://github.com/poulpoulsen/reminiscence-of-the-unattained
+[submodule "repos/d0pelabs"]
+	path = repos/d0pelabs
+	url = https://github.com/d0pe1/d0pelabs

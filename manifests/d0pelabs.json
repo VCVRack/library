@@ -1,0 +1,99 @@
+{
+  "slug": "d0pelabs",
+  "name": "d0pe.labs",
+  "version": "2.1.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "d0pe.labs",
+  "author": "Nico (d0pe1)",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/d0pe1",
+  "pluginUrl": "https://github.com/d0pe1/d0pelabs",
+  "manualUrl": "https://github.com/d0pe1/d0pelabs/blob/main/README.md",
+  "sourceUrl": "https://github.com/d0pe1/d0pelabs",
+  "donateUrl": "",
+  "changelogUrl": "https://github.com/d0pe1/d0pelabs/blob/main/CHANGELOG.md",
+  "modules": [
+    {
+      "slug": "FDAM",
+      "name": "FDAM",
+      "description": "Analog-style drum voice: two oscillators (four models including wavetables from WAV files), six cross-modulation modes, multimode filter (ladder, SVF, diode; LP/BP/HP), analog character, three envelopes, ABUSE destruction stage, and a 16-step sequencer with probability, ratchets and parameter locks",
+      "tags": [
+        "Drum",
+        "Synth voice",
+        "Sequencer",
+        "Oscillator",
+        "Filter",
+        "Waveshaper"
+      ],
+      "manualUrl": "https://github.com/d0pe1/d0pelabs/blob/main/fdam/docs/MANUAL.md"
+    },
+    {
+      "slug": "MINOTAUR",
+      "name": "MINOTAUR",
+      "description": "Dual-register generative instrument: two mutating gate+voltage sequencers with play and write heads, CORRUPT, chaining into shared memory, 16 or 32 steps; thru-zero FM pair, ring, noise, wavefolder and state-variable filter in three orders, analog character",
+      "tags": [
+        "Synth voice",
+        "Sequencer",
+        "Random",
+        "Oscillator",
+        "Filter",
+        "Waveshaper",
+        "Quantizer"
+      ],
+      "manualUrl": "https://github.com/d0pe1/d0pelabs/blob/main/minotaur/README.md"
+    },
+    {
+      "slug": "Send",
+      "name": "SEND",
+      "description": "Sends up to 16 channels to a DAW on the same computer (rackbridge Receive plug-in) through shared memory",
+      "tags": [
+        "External",
+        "Utility",
+        "Polyphonic"
+      ],
+      "manualUrl": "https://github.com/d0pe1/d0pelabs/blob/main/rackbridge/docs/MANUAL.md"
+    },
+    {
+      "slug": "Recv",
+      "name": "RECV",
+      "description": "Receives up to 16 channels from a DAW on the same computer (rackbridge Send plug-in) through shared memory, drift-compensated",
+      "tags": [
+        "External",
+        "Utility",
+        "Polyphonic"
+      ],
+      "manualUrl": "https://github.com/d0pe1/d0pelabs/blob/main/rackbridge/docs/MANUAL.md"
+    },
+    {
+      "slug": "Link",
+      "name": "LINK",
+      "description": "Ableton Link clock: tempo, beat and bar phase, start/stop",
+      "tags": [
+        "Clock generator",
+        "External"
+      ],
+      "manualUrl": "https://github.com/d0pe1/d0pelabs/blob/main/rackbridge/docs/MANUAL.md"
+    },
+    {
+      "slug": "Clocks",
+      "name": "CLOCKS",
+      "description": "LINK expander: eight clock outputs at any rate (/16 to x96 per beat), phase-locked to the Link timeline",
+      "tags": [
+        "Clock generator",
+        "Clock modulator",
+        "Expander"
+      ],
+      "manualUrl": "https://github.com/d0pe1/d0pelabs/blob/main/rackbridge/docs/MANUAL.md"
+    },
+    {
+      "slug": "Voice",
+      "name": "VOICE",
+      "description": "One MIDI channel from the DAW (rackbridge MIDI plug-in) as V/OCT, gate, velocity, aftertouch, pitch bend and CCs, sample-accurate",
+      "tags": [
+        "MIDI",
+        "External"
+      ],
+      "manualUrl": "https://github.com/d0pe1/d0pelabs/blob/main/rackbridge/docs/MANUAL.md"
+    }
+  ]
+}
