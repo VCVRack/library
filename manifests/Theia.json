@@ -1,7 +1,7 @@
 {
   "slug": "Theia",
   "name": "Theia",
-  "version": "2.1.0",
+  "version": "2.3.0",
   "license": "GPL-3.0-or-later",
   "brand": "Theia",
   "author": "Jay Hill",
@@ -25,7 +25,7 @@
     {
       "slug": "Output",
       "name": "Output",
-      "description": "RGB encoder and monitor with output window, fullscreen, Syphon and video recording",
+      "description": "RGB encoder and monitor with output window, fullscreen, recording, Spout / Syphon sharing and thru outputs",
       "tags": [
         "Visual",
         "Recording"
@@ -214,7 +214,7 @@
     {
       "slug": "Image",
       "name": "Source",
-      "description": "Still image and video file source with RGB and luma outputs",
+      "description": "Still image and video file source with playback rate, RGB and luma outputs",
       "tags": [
         "Visual",
         "Sampler"
@@ -379,6 +379,119 @@
       "tags": [
         "Visual",
         "Delay"
+      ]
+    },
+    {
+      "slug": "DualVCO",
+      "name": "Dual VCO",
+      "description": "Two wide-range video oscillators with eight range and sync modes, clock inputs and five wave shapes each",
+      "tags": [
+        "Visual",
+        "Oscillator",
+        "Low-frequency oscillator",
+        "Dual"
+      ]
+    },
+    {
+      "slug": "Sum",
+      "name": "Sum",
+      "description": "Dual summing and distribution amplifier: three adding inputs, one subtracting input and three outputs per section",
+      "tags": [
+        "Visual",
+        "Mixer",
+        "Multiple",
+        "Dual"
+      ]
+    },
+    {
+      "slug": "Nonlinear",
+      "name": "Nonlinear",
+      "description": "Nonlinear functions: analog logic on grey levels, rectifier (mirror, darks, lights) and gamma (square and log)",
+      "tags": [
+        "Visual",
+        "Logic",
+        "Waveshaper"
+      ]
+    },
+    {
+      "slug": "Warp",
+      "name": "Warp",
+      "description": "Moves any picture sideways and up or down under the control of two signals: ripples, scan-line displacement, melting",
+      "tags": [
+        "Visual",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "Mirror",
+      "name": "Mirror",
+      "description": "Mirrors any picture left-right, top-bottom or four ways, or folds it into a kaleidoscope",
+      "tags": [
+        "Visual",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "Palette",
+      "name": "Palette",
+      "description": "Gradient colourizer: maps one signal through four colour stops, with shift and hard or smooth steps",
+      "tags": [
+        "Visual",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "Switcher",
+      "name": "Switcher",
+      "description": "Four-scene RGB switcher stepped by a clock or CV, with crossfade",
+      "tags": [
+        "Visual",
+        "Switch",
+        "Sequencer"
+      ]
+    },
+    {
+      "slug": "Vector",
+      "name": "Vector",
+      "description": "Draws two audio, CV or video signals against each other (Lissajous figures)",
+      "tags": [
+        "Visual"
+      ]
+    },
+    {
+      "slug": "Pattern",
+      "name": "Pattern",
+      "description": "Test patterns: colour bars, grey steps, grid, checkerboard and ramps",
+      "tags": [
+        "Visual",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "Scanner",
+      "name": "Scanner",
+      "description": "Reads the picture along a line or circle and plays it as a pitched audio wave",
+      "tags": [
+        "Visual",
+        "Oscillator"
+      ]
+    },
+    {
+      "slug": "Delay",
+      "name": "Delay",
+      "description": "Frame delay and slit-scan: shows the picture from up to 31 frames ago, with a different delay at every point if you like",
+      "tags": [
+        "Visual",
+        "Delay"
+      ]
+    },
+    {
+      "slug": "Titles",
+      "name": "Titles",
+      "description": "Text as a key signal, with position and size control",
+      "tags": [
+        "Visual",
+        "Utility"
       ]
     }
   ]
