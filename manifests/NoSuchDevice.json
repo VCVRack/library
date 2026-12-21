@@ -1,7 +1,7 @@
 {
   "slug": "NoSuchDevice",
   "name": "No Such Device",
-  "version": "2.1.4",
+  "version": "2.2.0",
   "license": "MIT",
   "brand": "No Such Device",
   "author": "Thorinside",
@@ -45,6 +45,28 @@
         "Delay",
         "Granular",
         "Digital"
+      ]
+    },
+    {
+      "slug": "BEAU",
+      "name": "BEAU",
+      "description": "16-voice polyphonic physical-modeling bowed cello with expressive bow controls, resonant body, and Squee",
+      "manualUrl": "",
+      "keywords": "cello bowed string physical modeling polyphonic squee",
+      "tags": [
+        "Synth voice",
+        "Physical modeling",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Hyperplane",
+      "name": "Hyperplane",
+      "description": "Revision D stereo circuit-derived waveshaper",
+      "tags": [
+        "Effect",
+        "Waveshaper",
+        "Distortion"
       ]
     }
   ]

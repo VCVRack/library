@@ -18132,7 +18132,7 @@
     }
   },
   "NoSuchDevice": {
-    "buildTimestamp": 1783188267.5779006,
+    "buildTimestamp": 1797890836,
     "creationTimestamp": 1783190401.2915945,
     "modules": {
       "TrigGate": {
@@ -18143,6 +18143,12 @@
       },
       "Corrupter": {
         "creationTimestamp": 1783190401.4569292
+      },
+      "BEAU": {
+        "creationTimestamp": 1797890836
+      },
+      "Hyperplane": {
+        "creationTimestamp": 1797890836
       }
     }
   },
