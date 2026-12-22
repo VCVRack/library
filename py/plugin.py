@@ -62,7 +62,10 @@ class Plugin:
 			return
 
 		if os.path.isdir(self.source_dir):
-			changes = run("git", "status", "--porcelain", cwd=self.source_dir)
+			try:
+				changes = run("git", "status", "--porcelain", cwd=self.source_dir)
+			except subprocess.CalledProcessError as exception:
+				raise RuntimeError(f"{exception}\n{exception.stderr.rstrip()}") from exception
 			if changes:
 				raise RuntimeError(f"Repository {self.source_dir!r} has uncommitted changes.\n\n{changes}")
 
@@ -101,14 +104,17 @@ class Plugin:
 					run("git", "clone", "--", self.repo_url, self.source_dir)
 					self.created_repo = True
 
-		# Check out requested commit hash
-		if self.repo_commit:
-			info(f"Checking out {self.source_dir} at {self.repo_commit}")
-			run("git", "fetch", "--tags", "--", "origin", cwd=self.source_dir)
-			run("git", "checkout", "--detach", self.repo_commit, "--", cwd=self.source_dir)
+		try:
+			# Check out requested commit hash
+			if self.repo_commit:
+				info(f"Checking out {self.source_dir} at {self.repo_commit}")
+				run("git", "fetch", "--tags", "--", "origin", cwd=self.source_dir)
+				run("git", "checkout", "--detach", self.repo_commit, "--", cwd=self.source_dir)
 
-		# Initialize submodules
-		run("git", "submodule", "update", "--init", "--recursive", cwd=self.source_dir)
+			# Initialize submodules
+			run("git", "submodule", "update", "--init", "--recursive", cwd=self.source_dir)
+		except subprocess.CalledProcessError as exception:
+			raise RuntimeError(f"{exception}\n{exception.stderr.rstrip()}") from exception
 
 	def accept_repo(self):
 		"""Discards saved information for undoing repository changes."""
