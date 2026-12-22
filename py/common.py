@@ -107,16 +107,15 @@ def choose(prompt, choices):
 		termios.tcsetattr(fd, termios.TCSADRAIN, settings)
 
 
-def run(command, *args, stdout=False, stderr=False, stdin=None, raise_on_error=True, cwd=None, env=None):
+def run(command, *args, stdin=None, cwd=None, env=None):
+	"""Returns stdout or raises subprocess.CalledProcessError with stdout and stderr on a nonzero exit code."""
 	environ = os.environ.copy()
 	if env:
 		environ.update(env)
 	if cwd is not None:
 		environ["PWD"] = os.path.abspath(cwd)
-	stdout_pipe = subprocess.PIPE if stdout else subprocess.DEVNULL
-	stderr_pipe = subprocess.PIPE if stderr else subprocess.DEVNULL
-	result = subprocess.run([command, *args], stdout=stdout_pipe, stderr=stderr_pipe, input=stdin, check=raise_on_error, cwd=cwd, env=environ, text=True)
-	return result.stdout if stdout else result.stderr
+	result = subprocess.run([command, *args], capture_output=True, input=stdin, check=True, cwd=cwd, env=environ, text=True)
+	return result.stdout
 
 
 def run_retry(*args, **kwargs):

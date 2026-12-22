@@ -132,13 +132,13 @@ def review(paths=None, commit=None, repo_url=None):
 		return
 
 	info("Pulling library repo")
-	run_retry("git", "pull", stderr=True)
+	run_retry("git", "pull")
 
 	info("Synchronizing submodule URLs")
-	run("git", "submodule", "sync", "--recursive", stderr=True)
+	run("git", "submodule", "sync", "--recursive")
 
 	info("Updating library submodules")
-	run("git", "submodule", "update", "--init", "--recursive", stderr=True)
+	run("git", "submodule", "update", "--init", "--recursive")
 
 	plugins = create_plugins(paths, commit, repo_url)
 	try:
@@ -188,7 +188,7 @@ def review(paths=None, commit=None, repo_url=None):
 
 		# If source plugins need building, clear the toolchain build directory.
 		if any(plugin.source_dir for plugin in reviewed_plugins):
-			run("make", "plugin-build-clean", cwd=config.TOOLCHAIN_DIR, stderr=True)
+			run("make", "plugin-build-clean", cwd=config.TOOLCHAIN_DIR)
 
 		# Build source plugins.
 		built_plugins = []
@@ -232,14 +232,19 @@ def review(paths=None, commit=None, repo_url=None):
 			while True:
 				warnings = []
 				try:
-					run("./Rack", cwd=config.RACK_SYSTEM_DIR, stderr=True)
+					run("./Rack", cwd=config.RACK_SYSTEM_DIR)
 				except subprocess.CalledProcessError as exception:
 					warnings.append(f"{exception}\n{exception.stderr.rstrip()}")
 
 				# Read warnings and debug messages from Rack log.
 				log_path = os.path.join(config.RACK_USER_DIR, "log.txt")
-				output = run("grep", "-E", r"\b(warn|debug)\b", log_path, stdout=True, raise_on_error=False)
-				if output:
+				try:
+					output = run("grep", "-E", r"\b(warn|debug)\b", log_path)
+				except subprocess.CalledProcessError as exception:
+					# grep returns exit code 1 if no lines match.
+					if exception.returncode != 1:
+						raise
+				else:
 					warnings.append(output.rstrip("\n"))
 				if not warnings:
 					break
@@ -300,23 +305,23 @@ def review(paths=None, commit=None, repo_url=None):
 		except FileNotFoundError:
 			pass
 	info("Generating screenshots with Rack")
-	run_retry("./Rack", "-t", "4", cwd=config.RACK_SYSTEM_DIR, stderr=True)
+	run_retry("./Rack", "-t", "4", cwd=config.RACK_SYSTEM_DIR)
 
 	# Resize screenshots
 	info("Resizing screenshots")
-	run_retry("make", f"-j{os.cpu_count() or 1}", cwd=config.SCREENSHOTS_DIR, stderr=True)
+	run_retry("make", f"-j{os.cpu_count() or 1}", cwd=config.SCREENSHOTS_DIR)
 
 	# Upload packages
 	info("Uploading packages")
-	run_retry("make", "upload", cwd=config.PACKAGES_DIR, stderr=True)
+	run_retry("make", "upload", cwd=config.PACKAGES_DIR)
 
 	# Upload screenshots
 	info("Uploading screenshots")
-	run_retry("make", "upload", cwd=config.SCREENSHOTS_DIR, stderr=True)
+	run_retry("make", "upload", cwd=config.SCREENSHOTS_DIR)
 
 	# Upload manuals
 	info("Uploading manuals")
-	run_retry("make", "upload", cwd=config.MANUALS_DIR, stderr=True)
+	run_retry("make", "upload", cwd=config.MANUALS_DIR)
 
 	# Copy manifests to library
 	for plugin in reviewed_plugins:
@@ -334,11 +339,11 @@ def review(paths=None, commit=None, repo_url=None):
 		return
 
 	info("Committing library repo")
-	run("git", "add", "--", *commit_paths, stderr=True)
-	run("git", "commit", "--only", "-m", commit_message, "--", *commit_paths, stderr=True)
-	library_commit = run("git", "rev-parse", "HEAD", stdout=True).strip()
+	run("git", "add", "--", *commit_paths)
+	run("git", "commit", "--only", "-m", commit_message, "--", *commit_paths)
+	library_commit = run("git", "rev-parse", "HEAD").strip()
 	info("Pushing library repo")
-	run_retry("git", "push", stderr=True)
+	run_retry("git", "push")
 
 	for plugin in reviewed_plugins:
 		slug = plugin.get_slug()
@@ -347,7 +352,7 @@ def review(paths=None, commit=None, repo_url=None):
 		if not plugin.is_source_in_library():
 			continue
 		# Close the plugin's issue with a publication comment.
-		issues_json = run_retry("gh", "issue", "list", "--repo", "VCVRack/library", "--state", "all", "--search", f'in:title "{slug}"', "--limit", "1000", "--json", "title,url", stdout=True, stderr=True)
+		issues_json = run_retry("gh", "issue", "list", "--repo", "VCVRack/library", "--state", "all", "--search", f'in:title "{slug}"', "--limit", "1000", "--json", "title,url")
 		if issues_json is None:
 			continue
 		issues = [issue for issue in json.loads(issues_json) if issue["title"] == slug]
@@ -355,10 +360,10 @@ def review(paths=None, commit=None, repo_url=None):
 			warn(f'Expected one issue titled "{slug}", found {len(issues)}.')
 			continue
 		issue_url = issues[0]["url"]
-		comment_url = run_retry("gh", "issue", "comment", issue_url, "--body", publication_message, stdout=True, stderr=True)
+		comment_url = run_retry("gh", "issue", "comment", issue_url, "--body", publication_message)
 		if comment_url is None:
 			continue
-		run_retry("gh", "issue", "close", issue_url, stderr=True)
+		run_retry("gh", "issue", "close", issue_url)
 		webbrowser.open(comment_url.strip())
 
 
