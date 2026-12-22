@@ -1,7 +1,7 @@
 {
   "slug": "reminiscence-of-the-unattained",
   "name": "reminiscence of the unattained",
-  "version": "2.1.0",
+  "version": "2.3.0",
   "license": "GPL-3.0-or-later",
   "author": "Kinovice",
   "authorEmail": "karlderletzte@holnishaus.de",
@@ -135,6 +135,16 @@
         "Expander",
         "Envelope follower",
         "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Scacchi",
+      "name": "Scacchi",
+      "description": "Shows all 16 stages of Lucia at once: place it directly above or below Lucia, all controls act on her stages",
+      "tags": [
+        "Expander",
+        "Sequencer",
+        "Function generator"
       ]
     }
   ]
