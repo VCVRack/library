@@ -1,7 +1,7 @@
 {
   "slug": "SpaceKidLabs",
   "name": "SpaceKidLabs",
-  "version": "2.5.0",
+  "version": "2.7.0",
   "license": "GPL-3.0-or-later",
   "brand": "SpaceKidLabs",
   "author": "SpaceKidLabs",
@@ -83,6 +83,27 @@
         "Effect",
         "Polyphonic",
         "Stereo"
+      ]
+    },
+    {
+      "slug": "ALIAS-FILTER",
+      "name": "ALIAS FILTER",
+      "description": "A digital ceiling you move: highs above it are not cut, they fold back down below it, like a converter running too slow but without the extra copies a bitcrusher leaves. FLOOR folds the lows up. V/OCT and audio-rate FM on the ceiling, Reso, Wide, Mix. Stereo",
+      "tags": [
+        "Filter",
+        "Distortion",
+        "Effect",
+        "Polyphonic",
+        "Stereo"
+      ]
+    },
+    {
+      "slug": "COIL",
+      "name": "COIL",
+      "description": "Twisted harmonics: harmonic n turned by \u2212\u03c4\u00b7log n, so moving the twist makes the harmonics chirp apart; Spin, Bright, Stretch, Ripple and three series",
+      "tags": [
+        "Oscillator",
+        "Polyphonic"
       ]
     }
   ]
