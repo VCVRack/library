@@ -1,7 +1,7 @@
 {
   "slug": "d0pelabs",
   "name": "d0pe.labs",
-  "version": "2.1.0",
+  "version": "2.3.0",
   "license": "GPL-3.0-or-later",
   "brand": "d0pe.labs",
   "author": "Nico (d0pe1)",
@@ -41,6 +41,29 @@
         "Quantizer"
       ],
       "manualUrl": "https://github.com/d0pe1/d0pelabs/blob/main/minotaur/README.md"
+    },
+    {
+      "slug": "RACKTRAVOX",
+      "name": "RACKTRAVOX",
+      "description": "Ten-band vocoder and filter bank: fixed analysis, movable synthesis bank with shift, LFO and resonance, HISS, hold; per-band control delays synced to a clock, two morphing routing matrices, sixteen captured envelope shapes, stereo placement and poly band buses",
+      "tags": [
+        "Vocoder",
+        "Filter",
+        "Effect"
+      ],
+      "manualUrl": "https://github.com/d0pe1/d0pelabs/blob/main/racktravox/README.md"
+    },
+    {
+      "slug": "MAMA64",
+      "name": "MAMA64",
+      "description": "Monophonic bass synth and 64-step sequencer: one oscillator with saw and pulse, ladder filter, accent and glide; four independent read positions (pitch, articulation, accent, colour) that can borrow from 64 patterns, step locks, swing, and PRINT 64 that keeps the last phrase as an editable pattern",
+      "tags": [
+        "Synth voice",
+        "Sequencer",
+        "Oscillator",
+        "Filter"
+      ],
+      "manualUrl": "https://github.com/d0pe1/d0pelabs/blob/main/mama64/README.md"
     },
     {
       "slug": "Send",
