@@ -138,7 +138,7 @@ def review(paths=None, commit=None, repo_url=None):
 	run("git", "submodule", "sync", "--recursive")
 
 	info("Updating library submodules")
-	run("git", "submodule", "update", "--init", "--recursive")
+	run_retry("git", "submodule", "update", "--init", "--recursive", allow_ignore=False)
 
 	plugins = create_plugins(paths, commit, repo_url)
 	try:

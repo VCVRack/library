@@ -118,16 +118,30 @@ def run(command, *args, stdin=None, cwd=None, env=None):
 	return result.stdout
 
 
-def run_retry(*args, **kwargs):
-	"""Calls run() and prompts to retry if the command fails.
-	Returns captured output on success, or an empty string if outputs are disabled, or None if the user ignores a failure.
+def retry(func, allow_ignore=True):
+	"""Calls func() and prompts to retry if it raises an exception.
+	Returns its result on success or None if the user ignores a failure.
 	"""
 	while True:
 		try:
-			return run(*args, **kwargs) or ""
-		except subprocess.CalledProcessError as exception:
+			return func()
+		except Exception as exception:
 			warn(exception)
-			if exception.stderr:
-				warn(exception.stderr.rstrip())
-			if choose("[r]etry, [i]gnore: ", "ri") == "i":
-				return None
+			if allow_ignore:
+				if choose("[r]etry, [i]gnore, Ctrl+C to exit: ", "ri") == "i":
+					return None
+			else:
+				choose("[r]etry, Ctrl+C to exit: ", "r")
+
+
+def run_retry(*args, allow_ignore=True, **kwargs):
+	"""Calls run() and prompts to retry if the command fails.
+	Returns stdout on success or None if the user ignores a failure.
+	"""
+	def f():
+		try:
+			return run(*args, **kwargs)
+		except subprocess.CalledProcessError as exception:
+			raise RuntimeError(f"{exception}\n{exception.stderr.rstrip()}") from exception
+
+	return retry(f, allow_ignore)
