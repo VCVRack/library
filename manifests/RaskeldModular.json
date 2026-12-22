@@ -1,7 +1,7 @@
 {
   "slug": "RaskeldModular",
   "name": "Raskeld Modular",
-  "version": "2.1.0",
+  "version": "2.3.0",
   "license": "GPL-3.0-or-later",
   "brand": "Raskeld Modular",
   "author": "Jonathan Davies",
@@ -34,6 +34,27 @@
         "Sequencer",
         "Controller",
         "Utility"
+      ]
+    },
+    {
+      "slug": "Guthan",
+      "name": "Guthan",
+      "description": "A self-contained synth voice for driven, dirty and percussive sounds with built in hard-synced wavetable oscillator, seven colours of noise, a driven low-pass filter, AD envelope, three LFOs that can sync to a clock, a scale quantiser, polyphony and optional stereo spread.",
+      "tags": [
+        "Synth voice",
+        "Oscillator",
+        "Low-pass gate",
+        "Quantizer",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Endebyrdnes",
+      "name": "Endebyrdnes",
+      "description": "A sixteen-step note sequencer drawn as a grid: one note per step, with per-step velocity, gate length, probability, ratchets and accumulator notes, five playback modes, clock division and multiplication, and a scale and root that the notes are held to",
+      "tags": [
+        "Sequencer",
+        "Clock modulator"
       ]
     }
   ]
