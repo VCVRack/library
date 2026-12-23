@@ -1,0 +1,46 @@
+{
+  "slug": "MetaheuristicLabs",
+  "name": "Metaheuristic Labs",
+  "version": "2.1.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Metaheuristic Labs",
+  "author": "Juan",
+  "pluginUrl": "https://github.com/metaheuristiclabs/Cymatix-VCV-Plugin",
+  "manualUrl": "https://github.com/metaheuristiclabs/Cymatix-VCV-Plugin#readme",
+  "sourceUrl": "https://github.com/metaheuristiclabs/Cymatix-VCV-Plugin",
+  "changelogUrl": "https://github.com/metaheuristiclabs/Cymatix-VCV-Plugin/blob/main/CHANGELOG.md",
+  "minRackVersion": "2.4.0",
+  "modules": [
+    {
+      "slug": "Cymatix",
+      "name": "Cymatix",
+      "description": "Live-coded video synth that plays Hydra patches, drawn in the module, with CV in and out and a resizable screen",
+      "tags": [
+        "Visual",
+        "External"
+      ],
+      "keywords": "hydra hydra-synth live coding video synth visuals shader glsl cymatics"
+    },
+    {
+      "slug": "CymatixScenes",
+      "name": "Cymatix Scenes",
+      "description": "Expander for Cymatix: a 4 by 4 grid of saved patches, switched by pads, triggers or CV",
+      "tags": [
+        "Visual",
+        "Expander",
+        "Controller"
+      ],
+      "keywords": "scenes presets pads patches randomize hydra"
+    },
+    {
+      "slug": "CymatixEditor",
+      "name": "Cymatix Editor",
+      "description": "Expander for Cymatix: edit and run the patch as text inside Rack, with errors shown on the panel",
+      "tags": [
+        "Visual",
+        "Expander"
+      ],
+      "keywords": "code editor text live coding hydra"
+    }
+  ]
+}

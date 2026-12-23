@@ -1377,3 +1377,6 @@
 [submodule "repos/RaskeldModular"]
 	path = repos/RaskeldModular
 	url = https://github.com/jono-davies/bevegelser
+[submodule "repos/MetaheuristicLabs"]
+	path = repos/MetaheuristicLabs
+	url = https://github.com/metaheuristiclabs/Cymatix-VCV-Plugin
