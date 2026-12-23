@@ -20706,7 +20706,7 @@
     }
   },
   "Theia": {
-    "buildTimestamp": 1797886131,
+    "buildTimestamp": 1798032438,
     "creationTimestamp": 1797347012,
     "modules": {
       "Sync": {
@@ -20867,6 +20867,9 @@
       },
       "Titles": {
         "creationTimestamp": 1797886131
+      },
+      "Power": {
+        "creationTimestamp": 1798032438
       }
     }
   },
