@@ -1,0 +1,44 @@
+{
+  "slug": "ALAP",
+  "name": "ALAP",
+  "version": "2.0.0",
+  "license": "proprietary",
+  "brand": "ALAP",
+  "author": "Al Learned",
+  "authorEmail": "",
+  "authorUrl": "https://alapaudio.com",
+  "pluginUrl": "https://alapaudio.com",
+  "manualUrl": "",
+  "sourceUrl": "",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "VCO",
+      "name": "VCO",
+      "description": "Analog-style VCO: continuous shape from sine to tone mod, sub-oscillator with four shapes, hard sync",
+      "tags": [
+        "Oscillator",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "VCF",
+      "name": "VCF",
+      "description": "12 dB/oct multimode filter with saturating resonance, self-oscillation and soft mode",
+      "tags": [
+        "Filter",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Wavefolder",
+      "name": "Wavefolder",
+      "description": "Wavefolder modelled on hardware recordings: AM, one fold and three folds, with symmetry",
+      "tags": [
+        "Waveshaper",
+        "Polyphonic"
+      ]
+    }
+  ]
+}
