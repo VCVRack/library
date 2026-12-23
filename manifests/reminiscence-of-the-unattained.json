@@ -1,7 +1,7 @@
 {
   "slug": "reminiscence-of-the-unattained",
   "name": "reminiscence of the unattained",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "license": "GPL-3.0-or-later",
   "author": "Kinovice",
   "authorEmail": "karlderletzte@holnishaus.de",
@@ -43,7 +43,7 @@
     {
       "slug": "Marf248CvExpander",
       "name": "Bianca",
-      "description": "Poly CV expander for Sofonisba: additive Stage Time/Curve/Warp CV and per-stage Gate A/B outputs",
+      "description": "Poly CV expander for Sofonisba: additive Stage Time/Curve/Warp CV, per-stage Gate A/B outputs and a phasor output per section",
       "tags": [
         "Expander",
         "Sequencer",
