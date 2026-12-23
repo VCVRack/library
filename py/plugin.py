@@ -108,7 +108,7 @@ class Plugin:
 			# Check out requested commit hash
 			if self.repo_commit:
 				info(f"Checking out {self.source_dir} at {self.repo_commit}")
-				run("git", "fetch", "--tags", "--", "origin", cwd=self.source_dir)
+				run("git", "fetch", "--force", "--tags", "--", "origin", cwd=self.source_dir)
 				run("git", "checkout", "--detach", self.repo_commit, "--", cwd=self.source_dir)
 
 			# Initialize submodules
