@@ -16502,7 +16502,7 @@
     }
   },
   "voxglitch-devices": {
-    "buildTimestamp": 1794056555,
+    "buildTimestamp": 1798053905,
     "creationTimestamp": 1752849878.5160182,
     "modules": {
       "spores": {
@@ -16537,6 +16537,12 @@
       },
       "sample_tracker": {
         "creationTimestamp": 1794056555
+      },
+      "spectral_granulator": {
+        "creationTimestamp": 1798053905
+      },
+      "nori": {
+        "creationTimestamp": 1798053905
       }
     }
   },

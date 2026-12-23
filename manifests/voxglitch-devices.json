@@ -1,15 +1,13 @@
 {
   "slug": "voxglitch-devices",
   "name": "Voxglitch Devices",
-  "version": "2.19.0",
+  "version": "2.23.2",
   "license": "proprietary",
   "brand": "Voxglitch",
   "author": "Bret Truchan",
   "authorEmail": "clone45@gmail.com",
   "authorUrl": "",
-  "pluginUrl": "https://github.com/clone45/voxglitch-devices",
   "manualUrl": "https://github.com/clone45/voxglitch/blob/master/README.md",
-  "sourceUrl": "https://github.com/clone45/voxglitch-devices",
   "donateUrl": "",
   "changelogUrl": "",
   "modules": [
@@ -122,6 +120,28 @@
         "Digital"
       ],
       "manualUrl": "https://github.com/clone45/voxglitch/blob/master/docs/modules/sample-tracker/user_manual.md"
+    },
+    {
+      "slug": "spectral_granulator",
+      "name": "Spectral Granulator",
+      "description": "A realtime granular effects module that uses the shape of the incoming audio to modulate the effect's parameters.",
+      "tags": [
+        "Granular",
+        "Effect",
+        "Envelope follower"
+      ],
+      "manualUrl": "https://github.com/clone45/voxglitch/blob/master/docs/modules/spectral-granulator/user_manual.md"
+    },
+    {
+      "slug": "nori",
+      "name": "Nori",
+      "description": "Preset synth: pick a sound with one knob and play it. Each sound draws its own controls on a retro LCD screen.",
+      "tags": [
+        "Synth voice",
+        "Polyphonic",
+        "Digital"
+      ],
+      "manualUrl": "https://github.com/clone45/voxglitch/blob/master/docs/modules/nori/user_manual.md"
     }
   ]
 }
