@@ -1,7 +1,7 @@
 {
   "slug": "Liminal_Intent",
   "name": "Liminal_Intent",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "license": "MIT",
   "brand": "Liminal_Intent",
   "author": "Liminal_Intent",
@@ -11,7 +11,7 @@
   "manualUrl": "https://github.com/DuckettccMixter/Liminal-Intent#readme",
   "sourceUrl": "https://github.com/DuckettccMixter/Liminal-Intent",
   "donateUrl": "",
-  "changelogUrl": "",
+  "changelogUrl": "https://github.com/DuckettccMixter/Liminal-Intent/blob/main/CHANGELOG.md",
   "modules": [
     {
       "slug": "PulsaretPD",
