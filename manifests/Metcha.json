@@ -1,17 +1,17 @@
 {
   "slug": "Metcha",
   "name": "Metcha",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "license": "GPL-3.0-or-later",
   "brand": "Metcha",
   "author": "Pablo",
   "authorEmail": "",
   "authorUrl": "",
-  "pluginUrl": "https://github.com/inforlk/Metcha-Gemina",
-  "manualUrl": "https://github.com/inforlk/Metcha-Gemina/blob/main/docs/MANUAL.md",
-  "sourceUrl": "https://github.com/inforlk/Metcha-Gemina",
+  "pluginUrl": "https://github.com/inforlk/Metcha",
+  "manualUrl": "https://github.com/inforlk/Metcha/blob/main/docs/INDEX.md",
+  "sourceUrl": "https://github.com/inforlk/Metcha",
   "donateUrl": "",
-  "changelogUrl": "https://github.com/inforlk/Metcha-Gemina/blob/main/CHANGELOG.md",
+  "changelogUrl": "https://github.com/inforlk/Metcha/blob/main/CHANGELOG.md",
   "modules": [
     {
       "slug": "Gemina",
@@ -22,6 +22,30 @@
         "Digital",
         "Waveshaper",
         "LFO",
+        "Dual"
+      ]
+    },
+    {
+      "slug": "Quaterna",
+      "name": "Quaterna",
+      "description": "Four graphical LFOs with drawable curves, shape presets, clock sync, trigger and one-shot modes",
+      "tags": [
+        "LFO",
+        "Envelope generator",
+        "Function generator",
+        "Clock modulator",
+        "Quad"
+      ]
+    },
+    {
+      "slug": "Bina",
+      "name": "Bina",
+      "description": "Two graphical LFOs with drawable curves, shape presets, clock sync, trigger and one-shot modes",
+      "tags": [
+        "LFO",
+        "Envelope generator",
+        "Function generator",
+        "Clock modulator",
         "Dual"
       ]
     }

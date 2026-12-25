@@ -1364,7 +1364,7 @@
 	url = https://github.com/MichaelAPerry/keystone280-vcv
 [submodule "repos/Metcha"]
 	path = repos/Metcha
-	url = https://github.com/inforlk/Metcha-Gemina
+	url = https://github.com/inforlk/Metcha
 [submodule "repos/Symbiant"]
 	path = repos/Symbiant
 	url = https://github.com/LeeAllenAF/symbiant-vcv
