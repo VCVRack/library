@@ -1,7 +1,7 @@
 {
   "slug": "AmbientModules",
   "name": "AmbientModules",
-  "version": "2.6.0",
+  "version": "2.7.0",
   "license": "GPL-3.0-or-later",
   "brand": "AmbientModules",
   "description": "A small collection of Rack modules inspired by Elta Music's SOLAR 42F ambient drone synthesizer.",
@@ -128,6 +128,28 @@
         "Filter",
         "Distortion",
         "Dual"
+      ]
+    },
+    {
+      "slug": "LunarSH",
+      "name": "LunarSH",
+      "description": "Polyphonic sample & hold with an external clock, sampling its internal white noise when no signal is patched",
+      "manualUrl": "https://github.com/neilbgr/AmbientModules/blob/main/README.md#lunarsh",
+      "tags": [
+        "Sample and hold",
+        "Random",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "LunarEG",
+      "name": "LunarEG",
+      "description": "Polyphonic ADSR envelope generator with Hold and a Self-generation mode that loops it as an LFO",
+      "manualUrl": "https://github.com/neilbgr/AmbientModules/blob/main/README.md#lunareg",
+      "tags": [
+        "Envelope generator",
+        "LFO",
+        "Polyphonic"
       ]
     }
   ]
