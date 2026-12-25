@@ -1,7 +1,7 @@
 {
   "slug": "Venom",
   "name": "Venom",
-  "version": "2.17.7",
+  "version": "2.17.9",
   "license": "GPL-3.0-or-later",
   "brand": "",
   "author": "David Benham",
@@ -27,8 +27,8 @@
     },
     {
       "slug": "AuxClone",
-      "name": "Auxilliary Clone Expander",
-      "description": "Adds additional cloned poly input/output pairs to Clone Merge, Poly Merge, or Poly Unison",
+      "name": "Auxiliary Clone Expander",
+      "description": "Adds additional cloned poly input/output pairs to Clone Merge, Poly Clone, or Poly Unison",
       "manualUrl": "https://library.vcvrack.com/Venom/AuxClone",
       "tags": [
         "Expander",
@@ -891,7 +891,7 @@
       "slug": "WinComp",
       "name": "WinComp",
       "description": "Windowed comparator, rectifier, and/or slope detector",
-      "manualURL": "https://library.vcvrack.com/Venom/WinComp",
+      "manualUrl": "https://library.vcvrack.com/Venom/WinComp",
       "tags": [
         "Distortion",
         "Limiter",
