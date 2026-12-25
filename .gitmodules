@@ -1380,3 +1380,6 @@
 [submodule "repos/MetaheuristicLabs"]
 	path = repos/MetaheuristicLabs
 	url = https://github.com/metaheuristiclabs/Cymatix-VCV-Plugin
+[submodule "repos/BasebandField"]
+	path = repos/BasebandField
+	url = https://github.com/uvoscillator/baseband-field

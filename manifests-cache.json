@@ -21208,5 +21208,71 @@
         "creationTimestamp": 1798032982
       }
     }
+  },
+  "BasebandField": {
+    "buildTimestamp": 1798212389,
+    "creationTimestamp": 1798212389,
+    "modules": {
+      "Ether": {
+        "creationTimestamp": 1798212389
+      },
+      "QLO": {
+        "creationTimestamp": 1798212389
+      },
+      "Shift": {
+        "creationTimestamp": 1798212389
+      },
+      "Det": {
+        "creationTimestamp": 1798212389
+      },
+      "TRS": {
+        "creationTimestamp": 1798212389
+      },
+      "Fall": {
+        "creationTimestamp": 1798212389
+      },
+      "Osc": {
+        "creationTimestamp": 1798212389
+      },
+      "TX": {
+        "creationTimestamp": 1798212389
+      },
+      "Mix": {
+        "creationTimestamp": 1798212389
+      },
+      "Spiral": {
+        "creationTimestamp": 1798212389
+      },
+      "Orbit": {
+        "creationTimestamp": 1798212389
+      },
+      "VCA": {
+        "creationTimestamp": 1798212389
+      },
+      "Glide": {
+        "creationTimestamp": 1798212389
+      },
+      "Env": {
+        "creationTimestamp": 1798212389
+      },
+      "Cal": {
+        "creationTimestamp": 1798212389
+      },
+      "Scan": {
+        "creationTimestamp": 1798212389
+      },
+      "Steps": {
+        "creationTimestamp": 1798212389
+      },
+      "Lock": {
+        "creationTimestamp": 1798212389
+      },
+      "Scope": {
+        "creationTimestamp": 1798212389
+      },
+      "Sink": {
+        "creationTimestamp": 1798212389
+      }
+    }
   }
 }

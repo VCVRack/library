@@ -1,0 +1,186 @@
+{
+  "slug": "BasebandField",
+  "name": "Baseband Field",
+  "version": "2.7.1",
+  "license": "GPL-3.0-or-later",
+  "brand": "Baseband",
+  "author": "Sergei Komarov",
+  "pluginUrl": "https://github.com/uvoscillator/baseband-field",
+  "manualUrl": "https://github.com/uvoscillator/baseband-field/blob/main/Baseband-Field-manual-EN.pdf",
+  "sourceUrl": "https://github.com/uvoscillator/baseband-field",
+  "changelogUrl": "https://github.com/uvoscillator/baseband-field/blob/main/CHANGELOG.md",
+  "description": "A modular for the radio spectrum. Spectrum here is a place, not a process: every cable carries a slice of radio band that you can tune, fill and transmit",
+  "modules": [
+    {
+      "slug": "Ether",
+      "name": "Ether",
+      "description": "Plays wideband IQ recordings; built-in test ether",
+      "tags": [
+        "Sampler"
+      ]
+    },
+    {
+      "slug": "QLO",
+      "name": "QLO",
+      "description": "Through-zero quadrature local oscillator",
+      "tags": [
+        "Oscillator"
+      ]
+    },
+    {
+      "slug": "Shift",
+      "name": "Shift",
+      "description": "Complex frequency shifter without mirror images",
+      "tags": [
+        "Ring modulator"
+      ]
+    },
+    {
+      "slug": "Det",
+      "name": "Det",
+      "description": "Window filter and AM/FM/USB/LSB detector",
+      "tags": [
+        "Filter"
+      ]
+    },
+    {
+      "slug": "TRS",
+      "name": "TRS",
+      "description": "Splits an IQ cable into I and Q and joins them back",
+      "tags": [
+        "Utility",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Fall",
+      "name": "Fall",
+      "description": "IQ waterfall with a cursor that tunes the oscillator",
+      "tags": [
+        "Visual"
+      ]
+    },
+    {
+      "slug": "Osc",
+      "name": "Field Osc",
+      "description": "Draws in the spectrum in eight ways: comb, swarm, chirp, endless glide, moire, complex FM, your own formula, noise",
+      "tags": [
+        "Oscillator",
+        "Additive"
+      ]
+    },
+    {
+      "slug": "TX",
+      "name": "TX",
+      "description": "Turns audio into AM/FM/USB/LSB stations, up to 16 with a poly cable",
+      "tags": [
+        "Ring modulator",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Mix",
+      "name": "Mix",
+      "description": "Four-channel ether mixer with a frequency shift on every input",
+      "tags": [
+        "Mixer"
+      ]
+    },
+    {
+      "slug": "Spiral",
+      "name": "Spiral",
+      "description": "Delay in which every repeat is shifted in frequency",
+      "tags": [
+        "Delay"
+      ]
+    },
+    {
+      "slug": "Orbit",
+      "name": "Orbit",
+      "description": "Slow quadrature oscillator with span in kilohertz",
+      "tags": [
+        "Low-frequency oscillator",
+        "Random"
+      ]
+    },
+    {
+      "slug": "VCA",
+      "name": "VCA",
+      "description": "Gain and phase rotation for IQ, plain VCA for audio",
+      "tags": [
+        "Voltage-controlled amplifier",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Glide",
+      "name": "Glide",
+      "description": "Slew limiter in kilohertz per second with oscillator drift",
+      "tags": [
+        "Slew limiter",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Env",
+      "name": "Envelope",
+      "description": "ADSR with a second output in kilohertz",
+      "tags": [
+        "Envelope generator"
+      ]
+    },
+    {
+      "slug": "Cal",
+      "name": "Cal",
+      "description": "Scale, offset and channel grid in kilohertz",
+      "tags": [
+        "Attenuator",
+        "Quantizer",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "Scan",
+      "name": "Scan",
+      "description": "Drives a receiver along the band and stops at stations",
+      "tags": [
+        "Random"
+      ]
+    },
+    {
+      "slug": "Steps",
+      "name": "Steps",
+      "description": "Eight remembered stations stepped by a clock",
+      "tags": [
+        "Sequencer"
+      ]
+    },
+    {
+      "slug": "Lock",
+      "name": "Lock",
+      "description": "Finds a carrier, follows it and holds it at zero",
+      "tags": [
+        "Filter",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "Scope",
+      "name": "IQ Scope",
+      "description": "Shows I against Q",
+      "tags": [
+        "Oscilloscope",
+        "Visual"
+      ]
+    },
+    {
+      "slug": "Sink",
+      "name": "Sink",
+      "description": "Sends the ether to a WAV file, an FL2000 adapter or a Red Pitaya",
+      "tags": [
+        "Recording",
+        "External"
+      ]
+    }
+  ]
+}
