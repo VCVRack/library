@@ -1,14 +1,14 @@
 {
   "slug": "VitaocyThings",
   "name": "VitaocyThings",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "license": "GPL-3.0-or-later",
   "brand": "VitaocyThings",
   "author": "Vitaocy",
   "authorEmail": "tionetwoki@gmail.com",
   "pluginUrl": "https://github.com/Vitaocy/VitaocyThings",
-  "manualUrl": "",
-  "sourceUrl": "",
+  "manualUrl": "https://github.com/Vitaocy/VitaocyThings#readme",
+  "sourceUrl": "https://github.com/Vitaocy/VitaocyThings",
   "minRackVersion": "2.4.0",
   "modules": [
     {
@@ -16,7 +16,7 @@
       "name": "EDO QNT",
       "description": "Microtonal quantizer with selectable equal division of the octave",
       "keywords": "EDO, microtonal",
-      "manualUrl": "",
+      "manualUrl": "https://github.com/Vitaocy/VitaocyThings#edo-qnt",
       "tags": [
         "Quantizer",
         "Utility",
@@ -28,7 +28,7 @@
       "name": "SCL QNT",
       "description": "Quantizer with randomly loaded Scala .scl scales",
       "keywords": "scl, scala, microtonal, quantizer",
-      "manualUrl": "",
+      "manualUrl": "https://github.com/Vitaocy/VitaocyThings#scl-qnt",
       "tags": [
         "Quantizer",
         "Utility",
@@ -40,9 +40,43 @@
       "name": "V/O GLI",
       "description": "Pitch glider with glide time, curve shape and glide chance",
       "keywords": "glide, portamento, pitch, slew",
-      "manualUrl": "",
+      "manualUrl": "https://github.com/Vitaocy/VitaocyThings#vo-gli",
       "tags": [
         "Slew limiter",
+        "Utility",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "PURCLK",
+      "name": "PUR CLK",
+      "description": "Master clock with time signatures, polymeter and polyrhythm",
+      "keywords": "clock, polymeter, polyrhythm, time signature",
+      "manualUrl": "https://github.com/Vitaocy/VitaocyThings#pur-clk",
+      "tags": [
+        "Clock",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "TRGMLT",
+      "name": "TRG MLT",
+      "description": "Trigger multiplier: subdivides a clock into evenly spaced triggers with individually enabled taps",
+      "keywords": "trigger, multiplier, clock, tap",
+      "manualUrl": "https://github.com/Vitaocy/VitaocyThings#trg-mlt",
+      "tags": [
+        "Clock",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "OCTQNT",
+      "name": "OCT QNT",
+      "description": "Octave quantizer: keeps the incoming pitch inside an adjustable octave range by transposing it in whole octaves",
+      "keywords": "octave, quantizer, pitch, range",
+      "manualUrl": "https://github.com/Vitaocy/VitaocyThings#oct-qnt",
+      "tags": [
+        "Quantizer",
         "Utility",
         "Polyphonic"
       ]
