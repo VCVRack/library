@@ -1,7 +1,7 @@
 {
   "slug": "WordGenerator",
   "name": "Word Generator",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "license": "MIT",
   "brand": "EucQuant",
   "author": "Brian Ng",
@@ -9,7 +9,7 @@
   "authorUrl": "",
   "pluginUrl": "",
   "manualUrl": "",
-  "sourceUrl": "",
+  "sourceUrl": "https://github.com/sindarknave/word-generator",
   "donateUrl": "",
   "changelogUrl": "",
   "modules": [

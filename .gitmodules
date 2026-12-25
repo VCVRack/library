@@ -923,7 +923,7 @@
 	url = https://github.com/JulioArgudo/JulioChaos-modules.git
 [submodule "repos/WordGenerator"]
 	path = repos/WordGenerator
-	url = https://github.com/sindarknave/word-generator.git
+	url = https://github.com/sindarknave/word-generator
 [submodule "repos/LogicalAudio"]
 	path = repos/LogicalAudio
 	url = https://github.com/AgostoSound/LogicalAudio.git
