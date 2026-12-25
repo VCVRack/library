@@ -1,7 +1,7 @@
 {
   "slug": "SignalFunctionSet",
   "name": "Signal Function Set",
-  "version": "2.28.1",
+  "version": "2.29.0",
   "_comment": "Build script will modify slug/name/version for dev builds to allow coexistence",
   "license": "GPL-3.0-or-later",
   "brand": "SignalFunctionSet",
@@ -746,6 +746,83 @@
         "Expander",
         "Sequencer",
         "Utility"
+      ]
+    },
+    {
+      "slug": "Mirror",
+      "name": "Mirror",
+      "description": "Six-channel attenuverter with four scaled outputs per input.",
+      "manualUrl": "https://signalfunctionset.com/projects/mirror/",
+      "tags": [
+        "Attenuator",
+        "Multiple",
+        "Polyphonic",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "Descant",
+      "name": "Descant",
+      "description": "Sequencer that adds up to three counterpoint voices to a melody.",
+      "manualUrl": "https://signalfunctionset.com/projects/descant/",
+      "tags": [
+        "Sequencer",
+        "Quantizer"
+      ]
+    },
+    {
+      "slug": "Shruti",
+      "name": "Shruti",
+      "description": "Physical model of a shruti box, an Indian drone instrument.",
+      "manualUrl": "https://signalfunctionset.com/projects/shruti/",
+      "tags": [
+        "Synth voice",
+        "Physical modeling",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Harmonium",
+      "name": "Harmonium",
+      "description": "Physical model of an Indian hand harmonium.",
+      "manualUrl": "https://signalfunctionset.com/projects/harmonium/",
+      "tags": [
+        "Synth voice",
+        "Physical modeling",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Squeezebox",
+      "name": "Squeezebox",
+      "description": "Physical model of an accordion, a bandoneon and a concertina.",
+      "manualUrl": "https://signalfunctionset.com/projects/squeezebox/",
+      "tags": [
+        "Synth voice",
+        "Physical modeling",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Shiver",
+      "name": "Shiver",
+      "description": "Physical model of a waterphone that is struck or bowed.",
+      "manualUrl": "https://signalfunctionset.com/projects/shiver/",
+      "tags": [
+        "Synth voice",
+        "Physical modeling",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Churn",
+      "name": "Churn",
+      "description": "Modulation source that simulates liquid in a moving cube.",
+      "manualUrl": "https://signalfunctionset.com/projects/churn/",
+      "tags": [
+        "Low-frequency oscillator",
+        "Physical modeling",
+        "Polyphonic"
       ]
     }
   ]
