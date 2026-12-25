@@ -2922,5 +2922,19 @@
     "vcvUrl": "https://library.vcvrack.com/scrapcode-modular/ORAND",
     "mgUrl": "https://modulargrid.net/e/scrapcode-modular-orand",
     "mgModuleId": 58649
+  },
+  {
+    "pluginSlug": "SynthesisTechnology",
+    "moduleSlug": "E340",
+    "vcvUrl": "https://library.vcvrack.com/SynthesisTechnology/E340",
+    "mgUrl": "https://www.modulargrid.net/e/synthesis-technology-e340-cloud-generator",
+    "mgModuleId": 304
+  },
+  {
+    "pluginSlug": "SynthesisTechnology",
+    "moduleSlug": "E520",
+    "vcvUrl": "https://library.vcvrack.com/SynthesisTechnology/E520",
+    "mgUrl": "https://modulargrid.net/e/synthesis-technology-e520-hyperion-processor",
+    "mgModuleId": 24199
   }
 ]

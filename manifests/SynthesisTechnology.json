@@ -1,7 +1,7 @@
 {
   "slug": "SynthesisTechnology",
   "name": "Synthesis Technology",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "license": "proprietary",
   "brand": "Synthesis Technology",
   "author": "VCV",
@@ -80,6 +80,17 @@
       "tags": [
         "Oscillator",
         "Polyphonic",
+        "Hardware clone"
+      ]
+    },
+    {
+      "slug": "E520",
+      "name": "E520 Hyperion Effects Processor",
+      "description": "",
+      "manualUrl": "https://vcvrack.com/SynthesisTechnology#E520",
+      "modularGridUrl": "https://modulargrid.net/e/synthesis-technology-e520-hyperion-processor",
+      "tags": [
+        "Effect",
         "Hardware clone"
       ]
     }
