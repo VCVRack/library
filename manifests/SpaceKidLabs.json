@@ -1,7 +1,7 @@
 {
   "slug": "SpaceKidLabs",
   "name": "SpaceKidLabs",
-  "version": "2.7.0",
+  "version": "2.8.0",
   "license": "GPL-3.0-or-later",
   "brand": "SpaceKidLabs",
   "author": "SpaceKidLabs",
@@ -104,6 +104,17 @@
       "tags": [
         "Oscillator",
         "Polyphonic"
+      ]
+    },
+    {
+      "slug": "WEIRD-FUZZ",
+      "name": "WEIRD FUZZ",
+      "description": "A fuzz that bends every cycle of the sound before it distorts it: wound tight round one spot, restarted, or played there and back, then a light diode crunch. x2 does both again, 1-BIT, ORDER, Mix. The words on the panel are the controls. Matched loudness, stereo. The sound comes out about 27 ms late, 55 ms with x2",
+      "tags": [
+        "Distortion",
+        "Effect",
+        "Polyphonic",
+        "Stereo"
       ]
     }
   ]
