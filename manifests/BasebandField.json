@@ -1,7 +1,7 @@
 {
   "slug": "BasebandField",
   "name": "Baseband Field",
-  "version": "2.7.1",
+  "version": "2.7.3",
   "license": "GPL-3.0-or-later",
   "brand": "Baseband",
   "author": "Sergei Komarov",
@@ -66,7 +66,7 @@
       "description": "Draws in the spectrum in eight ways: comb, swarm, chirp, endless glide, moire, complex FM, your own formula, noise",
       "tags": [
         "Oscillator",
-        "Additive"
+        "Noise"
       ]
     },
     {
@@ -169,7 +169,6 @@
       "name": "IQ Scope",
       "description": "Shows I against Q",
       "tags": [
-        "Oscilloscope",
         "Visual"
       ]
     },
