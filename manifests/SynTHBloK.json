@@ -1,7 +1,7 @@
 {
   "slug": "SynTHBloK",
   "name": "SynTHBloK",
-  "version": "2.4.1",
+  "version": "2.4.2",
   "license": "GPL-3.0-or-later",
   "brand": "NoiZee ToyZ",
   "author": "Nicholas Kollmann",
@@ -20,7 +20,8 @@
       "tags": [
         "Visual",
         "Utility"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Backdrop.md"
     },
     {
       "slug": "DreamLab",
@@ -29,7 +30,8 @@
       "tags": [
         "Visual",
         "Expander"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/DreamLab.md"
     },
     {
       "slug": "Blank",
@@ -37,7 +39,8 @@
       "description": "A NoiZee ToyZ blank panel for empty rack space: badge, backlit or circuit look, 1 to 32 HP",
       "tags": [
         "Blank"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Blank.md"
     },
     {
       "slug": "BlokMaster",
@@ -49,7 +52,8 @@
         "Compressor",
         "Equalizer",
         "Utility"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/BlokMaster.md"
     },
     {
       "slug": "FX",
@@ -58,7 +62,8 @@
       "tags": [
         "Effect",
         "Delay"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/FX.md"
     },
     {
       "slug": "Clokworx",
@@ -68,7 +73,8 @@
         "Clock modulator",
         "Clock generator",
         "Sequencer"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Clokworx.md"
     },
     {
       "slug": "DualFilter",
@@ -83,7 +89,8 @@
         "Envelope follower",
         "Phaser",
         "Equalizer"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/DualFilter.md"
     },
     {
       "slug": "Echo",
@@ -94,7 +101,8 @@
         "Delay",
         "Reverb",
         "Sampler"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Echo.md"
     },
     {
       "slug": "Euclid",
@@ -104,7 +112,8 @@
         "Sequencer",
         "Clock modulator",
         "Utility"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Euclid.md"
     },
     {
       "slug": "GlitchEcho",
@@ -114,7 +123,8 @@
         "Effect",
         "Delay",
         "Digital"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/GlitchEcho.md"
     },
     {
       "slug": "GrainForge",
@@ -126,7 +136,8 @@
         "Filter",
         "Vocoder",
         "Clock modulator"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/GrainForge.md"
     },
     {
       "slug": "Grit",
@@ -136,7 +147,8 @@
         "Effect",
         "Distortion",
         "Equalizer"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Grit.md"
     },
     {
       "slug": "JamProbe",
@@ -145,7 +157,8 @@
       "tags": [
         "Utility",
         "MIDI"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/JamProbe.md"
     },
     {
       "slug": "Kick",
@@ -154,7 +167,8 @@
       "tags": [
         "Drum",
         "Synth voice"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Kick.md"
     },
     {
       "slug": "Loop",
@@ -164,7 +178,8 @@
         "Sampler",
         "Recording",
         "Mixer"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Loop.md"
     },
     {
       "slug": "Jam",
@@ -174,7 +189,8 @@
         "Sequencer",
         "Controller",
         "MIDI"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Jam.md"
     },
     {
       "slug": "Matrix8",
@@ -185,7 +201,8 @@
         "Sequencer",
         "Controller",
         "MIDI"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Matrix8.md"
     },
     {
       "slug": "Mix24",
@@ -194,7 +211,8 @@
       "tags": [
         "Mixer",
         "Utility"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Mix24.md"
     },
     {
       "slug": "Mix8",
@@ -203,7 +221,8 @@
       "tags": [
         "Mixer",
         "Utility"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Mix24.md"
     },
     {
       "slug": "Mix12",
@@ -212,7 +231,8 @@
       "tags": [
         "Mixer",
         "Utility"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Mix24.md"
     },
     {
       "slug": "Morph",
@@ -222,7 +242,8 @@
         "Utility",
         "Controller",
         "Sequencer"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Morph.md"
     },
     {
       "slug": "NoizeeFlagshipFilter",
@@ -230,7 +251,8 @@
       "description": "Stereo drive into a state-variable filter that morphs LP to BP to HP, with audio-rate FM, 1V/oct keytrack, random chaos drift and cutoff spread",
       "tags": [
         "Filter"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/NoizeeFlagshipFilter.md"
     },
     {
       "slug": "Player",
@@ -240,7 +262,8 @@
         "Sequencer",
         "Utility",
         "External"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Player.md"
     },
     {
       "slug": "PlayerView",
@@ -250,7 +273,8 @@
         "Visual",
         "Utility",
         "Expander"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Player.md"
     },
     {
       "slug": "Poly",
@@ -260,7 +284,8 @@
         "Synth voice",
         "Polyphonic",
         "Expander"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Poly.md"
     },
     {
       "slug": "Pulse",
@@ -273,7 +298,8 @@
         "Voltage-controlled amplifier",
         "Drum",
         "Polyphonic"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Pulse.md"
     },
     {
       "slug": "Quad",
@@ -283,7 +309,8 @@
         "Synth voice",
         "Oscillator",
         "Low-frequency oscillator"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Quad.md"
     },
     {
       "slug": "Resonator",
@@ -293,7 +320,8 @@
         "Effect",
         "Physical modeling",
         "Filter"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Resonator.md"
     },
     {
       "slug": "SnareHat",
@@ -302,7 +330,8 @@
       "tags": [
         "Drum",
         "Synth voice"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/SnareHat.md"
     },
     {
       "slug": "Stereo",
@@ -312,7 +341,8 @@
         "Effect",
         "Dynamics",
         "Expander"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Stereo.md"
     },
     {
       "slug": "Symphonics",
@@ -322,7 +352,8 @@
         "Polyphonic",
         "Sequencer",
         "Utility"
-      ]
+      ],
+      "manualUrl": "https://github.com/NoiZeeToyZ/SynTHBloK/blob/master/docs/modules/Symphonics.md"
     }
   ]
 }
