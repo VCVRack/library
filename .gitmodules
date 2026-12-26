@@ -1386,3 +1386,6 @@
 [submodule "repos/dirkworks"]
 	path = repos/dirkworks
 	url = https://github.com/SrSombre/filterdirk
+[submodule "repos/MIYAMELO"]
+	path = repos/MIYAMELO
+	url = https://github.com/MIYAMELO/MELOMAP

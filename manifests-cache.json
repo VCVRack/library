@@ -21298,5 +21298,17 @@
         "creationTimestamp": 1798250700
       }
     }
+  },
+  "MIYAMELO": {
+    "buildTimestamp": 1798296390,
+    "creationTimestamp": 1798296390,
+    "modules": {
+      "OSCMap": {
+        "creationTimestamp": 1798296390
+      },
+      "OSCMapCV": {
+        "creationTimestamp": 1798296390
+      }
+    }
   }
 }
