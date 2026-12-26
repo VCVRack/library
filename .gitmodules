@@ -1383,3 +1383,6 @@
 [submodule "repos/BasebandField"]
 	path = repos/BasebandField
 	url = https://github.com/uvoscillator/baseband-field
+[submodule "repos/dirkworks"]
+	path = repos/dirkworks
+	url = https://github.com/SrSombre/filterdirk

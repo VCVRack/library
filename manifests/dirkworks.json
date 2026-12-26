@@ -1,0 +1,84 @@
+{
+  "slug": "dirkworks",
+  "name": "dirk.works",
+  "version": "2.2.1",
+  "license": "GPL-3.0-or-later",
+  "brand": "dirk.works",
+  "author": "Dirk Scholten",
+  "authorEmail": "hi@dirk.works",
+  "authorUrl": "https://dirk.works",
+  "pluginUrl": "https://dirk.works/filterdirk",
+  "manualUrl": "https://dirk.works/filterdirk",
+  "sourceUrl": "https://github.com/SrSombre/filterdirk",
+  "donateUrl": "",
+  "changelogUrl": "https://github.com/SrSombre/filterdirk/blob/main/CHANGELOG.md",
+  "modules": [
+    {
+      "slug": "Filterdirk",
+      "name": "Filterdirk",
+      "description": "16-band spectral filter bank and vocoder with a scanning window, four drawable shapes to morph between, freeze and an LFO that travels across the bands",
+      "tags": [
+        "Filter",
+        "Vocoder",
+        "Effect",
+        "Envelope follower",
+        "Low-frequency oscillator",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "FilterdirkBands",
+      "name": "Filterdirk Bands",
+      "description": "Satellite for Filterdirk: sixteen faders and mutes with level meters, polyphonic level and mute CV, and a polyphonic output with every band on its own channel",
+      "tags": [
+        "Expander",
+        "Attenuator",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "FilterdirkSeq",
+      "name": "Filterdirk Seq",
+      "description": "Satellite for Filterdirk: a sequencer that plucks the sixteen bands, each with its own envelope and decay, clocked by the core or by its own input, with polyphonic trigger in and envelope out",
+      "tags": [
+        "Expander",
+        "Sequencer",
+        "Envelope generator",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "FilterdirkPan",
+      "name": "Filterdirk Pan",
+      "description": "Satellite for Filterdirk: places each of the sixteen bands in the stereo field, with width, a rotate control that slides the picture along the bands, drift per band, polyphonic pan CV and a polyphonic position output",
+      "tags": [
+        "Expander",
+        "Panning",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "FilterdirkMod",
+      "name": "Filterdirk Mod",
+      "description": "Sixteen modulators, each an LFO or an attack/decay envelope with its own trigger input and output, that can run one after another as a chain and modulate each other's speed. Next to Filterdirk every channel moves one band, without cables; on its own it is sixteen LFOs and envelopes for anything",
+      "tags": [
+        "Low-frequency oscillator",
+        "Envelope generator",
+        "Function generator",
+        "Expander",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "FilterdirkIO",
+      "name": "Filterdirk I/O",
+      "description": "Every band of Filterdirk on its own jacks: sixteen sends, sixteen returns that take a band's place in the mix, and sixteen gates that go high while the input is loud in that band. Process single bands with other modules, or let a sound's spectrum trigger things",
+      "tags": [
+        "Expander",
+        "Utility",
+        "Envelope follower",
+        "Polyphonic"
+      ]
+    }
+  ]
+}

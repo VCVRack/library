@@ -21274,5 +21274,29 @@
         "creationTimestamp": 1798212389
       }
     }
+  },
+  "dirkworks": {
+    "buildTimestamp": 1798250700,
+    "creationTimestamp": 1798250700,
+    "modules": {
+      "Filterdirk": {
+        "creationTimestamp": 1798250700
+      },
+      "FilterdirkBands": {
+        "creationTimestamp": 1798250700
+      },
+      "FilterdirkSeq": {
+        "creationTimestamp": 1798250700
+      },
+      "FilterdirkPan": {
+        "creationTimestamp": 1798250700
+      },
+      "FilterdirkMod": {
+        "creationTimestamp": 1798250700
+      },
+      "FilterdirkIO": {
+        "creationTimestamp": 1798250700
+      }
+    }
   }
 }
