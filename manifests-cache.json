@@ -20754,7 +20754,7 @@
     }
   },
   "Theia": {
-    "buildTimestamp": 1798032438,
+    "buildTimestamp": 1798299670,
     "creationTimestamp": 1797347012,
     "modules": {
       "Sync": {
@@ -20918,6 +20918,24 @@
       },
       "Power": {
         "creationTimestamp": 1798032438
+      },
+      "Wipe": {
+        "creationTimestamp": 1798299670
+      },
+      "Layers": {
+        "creationTimestamp": 1798299670
+      },
+      "Perspective": {
+        "creationTimestamp": 1798299670
+      },
+      "Hits": {
+        "creationTimestamp": 1798299670
+      },
+      "Envelopes": {
+        "creationTimestamp": 1798299670
+      },
+      "Motion": {
+        "creationTimestamp": 1798299670
       }
     }
   },
