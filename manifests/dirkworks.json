@@ -1,7 +1,7 @@
 {
   "slug": "dirkworks",
   "name": "dirk.works",
-  "version": "2.2.1",
+  "version": "2.3.0",
   "license": "GPL-3.0-or-later",
   "brand": "dirk.works",
   "author": "Dirk Scholten",
@@ -78,6 +78,18 @@
         "Utility",
         "Envelope follower",
         "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Weft",
+      "name": "Weft",
+      "description": "Pattern generator: one count and a line of modulo arithmetic give sixteen gates and stepped voltages, as stripes, diagonals and weaves. Opens and closes the bands of Filterdirk without cables, or works on its own",
+      "tags": [
+        "Sequencer",
+        "Clock modulator",
+        "Logic",
+        "Polyphonic",
+        "Expander"
       ]
     }
   ]
