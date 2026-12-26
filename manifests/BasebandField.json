@@ -1,7 +1,7 @@
 {
   "slug": "BasebandField",
   "name": "Baseband Field",
-  "version": "2.7.3",
+  "version": "2.7.4",
   "license": "GPL-3.0-or-later",
   "brand": "Baseband",
   "author": "Sergei Komarov",
