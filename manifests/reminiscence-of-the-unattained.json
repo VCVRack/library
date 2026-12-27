@@ -1,7 +1,7 @@
 {
   "slug": "reminiscence-of-the-unattained",
   "name": "reminiscence of the unattained",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "license": "GPL-3.0-or-later",
   "author": "Kinovice",
   "authorEmail": "karlderletzte@holnishaus.de",
@@ -145,6 +145,18 @@
         "Expander",
         "Sequencer",
         "Function generator"
+      ]
+    },
+    {
+      "slug": "Azzardo",
+      "name": "Azzardo",
+      "description": "Random voltage source: stepped random voltages with selectable number of states and distribution, two fluctuating voltages from smooth to stepped with internal or external clock, clock division and multiplication, pulse and gate outputs with probability, alternating sample and hold, integrator and three noise colors, polyphonic",
+      "tags": [
+        "Random",
+        "Sample and hold",
+        "Noise",
+        "Slew limiter",
+        "Polyphonic"
       ]
     }
   ]
