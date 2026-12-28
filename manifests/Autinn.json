@@ -1,7 +1,7 @@
 {
   "slug": "Autinn",
   "name": "Autinn",
-  "version": "2.6.41",
+  "version": "2.6.42",
   "minRackVersion": "2.4.0",
   "license": "GPL-3.0-or-later",
   "brand": "Autinn",
@@ -19,6 +19,7 @@
       "slug": "Amp",
       "name": "Amp",
       "description": "Amplifier",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Amp#manual",
       "tags": [
         "Voltage-controlled amplifier",
         "Polyphonic",
@@ -29,6 +30,7 @@
       "slug": "Bass",
       "name": "Bass",
       "description": "Bass and Acid synth",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Bass#manual",
       "keywords": "acid 303",
       "tags": [
         "Filter",
@@ -39,6 +41,7 @@
       "slug": "Boomerang",
       "name": "Mera",
       "description": "Pre-post VCA",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Boomerang#manual",
       "tags": [
         "Voltage-controlled amplifier",
         "Attenuator"
@@ -48,6 +51,7 @@
       "slug": "CVConverter",
       "name": "Conv",
       "description": "Converts to and from uni/bi CV voltages",
+      "manualUrl": "https://library.vcvrack.com/Autinn/CVConverter#manual",
       "keywords": "convert",
       "tags": [
         "Utility",
@@ -58,6 +62,7 @@
       "slug": "Deadband",
       "name": "Deadband",
       "description": "Constrain low voltages to zero",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Deadband#manual",
       "tags": [
         "Voltage-controlled amplifier",
         "Attenuator",
@@ -68,6 +73,7 @@
       "slug": "Digi",
       "name": "Digi",
       "description": "Quantizes a signal into discrete steps",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Digi#manual",
       "keywords": "digital",
       "tags": [
         "Utility",
@@ -82,6 +88,7 @@
       "slug": "Disee",
       "name": "DC",
       "description": "Outputs DC component of signal",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Disee#manual",
       "tags": [
         "Utility",
         "Polyphonic"
@@ -91,6 +98,7 @@
       "slug": "Flopper",
       "name": "Flopper",
       "description": "Mix signals in uncommon way",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Flopper#manual",
       "tags": [
         "Waveshaper"
       ]
@@ -99,6 +107,7 @@
       "slug": "Jette",
       "name": "Jette",
       "description": "Oscillator with harmonics control",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Jette#manual",
       "tags": [
         "Oscillator",
         "Polyphonic"
@@ -108,6 +117,7 @@
       "slug": "Oxcart",
       "name": "Oxcart",
       "description": "Aggressive oscillator. Best for low/mid frequencies.",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Oxcart#manual",
       "tags": [
         "Oscillator",
         "Polyphonic"
@@ -117,6 +127,7 @@
       "slug": "Retri",
       "name": "Flora",
       "description": "A 24dB low-pass filter emulating a 4-pole transistor ladder.",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Retri#manual",
       "keywords": "24db ladder",
       "tags": [
         "Filter",
@@ -129,6 +140,7 @@
       "slug": "Fauna",
       "name": "Fauna",
       "description": "A 24dB low-pass filter emulating a 4-pole transistor ladder (ZDF)",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Fauna#manual",
       "keywords": "24db ladder",
       "tags": [
         "Filter",
@@ -141,6 +153,7 @@
       "slug": "Saw",
       "name": "Saw",
       "description": "Oscillator with a sawish sound. Deprecated in favor of Axe.",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Saw#manual",
       "hidden": true,
       "tags": [
         "Oscillator",
@@ -151,6 +164,7 @@
       "slug": "Saw2",
       "name": "Axe",
       "description": "Oscillator with an old analog sound",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Saw2#manual",
       "tags": [
         "Oscillator",
         "Polyphonic"
@@ -160,14 +174,17 @@
       "slug": "Sjip",
       "name": "Sjip",
       "description": "Oscillator with rounded waveform",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Sjip#manual",
       "tags": [
-        "Oscillator"
+        "Oscillator",
+        "Polyphonic"
       ]
     },
     {
       "slug": "Square",
       "name": "Square",
       "description": "Oscillator with a squarish sound. Deprecated in favor of Axe.",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Square#manual",
       "hidden": true,
       "tags": [
         "Oscillator",
@@ -178,8 +195,8 @@
       "slug": "Vector",
       "name": "Vxy",
       "description": "Random x-y generator",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Vector#manual",
       "keywords": "walk walker xy",
-      "deprecated": false,
       "tags": [
         "Controller",
         "Utility",
@@ -191,6 +208,7 @@
       "slug": "Vibrato",
       "name": "Vibrato",
       "description": "Vibrato effect with optional Flanger",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Vibrato#manual",
       "tags": [
         "Effect",
         "Delay",
@@ -202,6 +220,7 @@
       "slug": "Zod",
       "name": "Zod",
       "description": "Dynamic range manipulator with noisegate",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Zod#manual",
       "keywords": "noisegate noise-gate noise gate",
       "tags": [
         "Compressor",
@@ -215,6 +234,7 @@
       "slug": "TriBand",
       "name": "Imp",
       "description": "Simple Triple Band Equalizer",
+      "manualUrl": "https://library.vcvrack.com/Autinn/TriBand#manual",
       "tags": [
         "Equalizer",
         "Polyphonic"
@@ -224,6 +244,7 @@
       "slug": "Mixer6",
       "name": "6 Channel Mixer",
       "description": "6 channel mixer with no CV",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Mixer6#manual",
       "tags": [
         "Mixer",
         "Equalizer",
@@ -235,6 +256,7 @@
       "slug": "Non",
       "name": "Non",
       "description": "Limiter",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Non#manual",
       "tags": [
         "Limiter",
         "Dynamics",
@@ -245,6 +267,7 @@
       "slug": "Overdrive",
       "name": "Fil",
       "description": "Filing away at audio (Overdrive)",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Overdrive#manual",
       "keywords": "overdrive",
       "tags": [
         "Effect",
@@ -256,6 +279,7 @@
       "slug": "Distortion",
       "name": "Nap",
       "description": "Taking a nap (Distortion)",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Distortion#manual",
       "keywords": "distortion",
       "tags": [
         "Effect",
@@ -267,6 +291,7 @@
       "slug": "Melody",
       "name": "Fluencerator",
       "description": "Random melody sequencer with special constraints that make it sound more pleasant for the ear",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Melody#manual",
       "tags": [
         "Sequencer",
         "Random",
@@ -277,6 +302,7 @@
       "slug": "Chord",
       "name": "Rebel",
       "description": "Plays a random selected chord from a root note (does not have to be in tune). Polyphonic outputs.",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Chord#manual",
       "tags": [
         "Utility",
         "Polyphonic"
@@ -286,6 +312,7 @@
       "slug": "Kicker",
       "name": "Stomp",
       "description": "Kick drum",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Kicker#manual",
       "keywords": "bass drum",
       "tags": [
         "Drum",
@@ -296,6 +323,7 @@
       "slug": "Lurer",
       "name": "Punch",
       "description": "Snare drum",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Lurer#manual",
       "tags": [
         "Drum",
         "Polyphonic"
@@ -305,6 +333,7 @@
       "slug": "Coil",
       "name": "Coil",
       "description": "Spring reverb",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Coil#manual",
       "tags": [
         "Reverb",
         "Physical modeling",
@@ -315,6 +344,7 @@
       "slug": "Geiger",
       "name": "Rad",
       "description": "Geiger counter",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Geiger#manual",
       "keywords": "radiation radioactivity geiger",
       "tags": [
         "Physical modeling",
@@ -325,6 +355,7 @@
       "slug": "Scope40",
       "name": "Scope",
       "description": "Oscilloscope with auto-time",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Scope40#manual",
       "keywords": "measure monitor",
       "tags": [
         "Visual",
@@ -336,7 +367,8 @@
       "slug": "Excavi",
       "name": "Excavi",
       "description": "A polyphonic complex oscillator featuring morphing waveforms, Through-Zero FM, screaming hard sync, and vintage analog degradation and drift",
-      "keywords": "complex oscillator, through-zero fm, TZFM, hard sync, ring mod, analog drift, morphing",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Excavi#manual",
+      "keywords": "complex through-zero fm TZFM hard sync ring mod analog drift morphing",
       "tags": [
         "Oscillator",
         "Polyphonic",
@@ -348,6 +380,7 @@
       "slug": "Alias",
       "name": "Aliasmeter",
       "description": "Alias/noise to signal meter",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Alias#manual",
       "keywords": "measure monitor analyse",
       "hidden": false,
       "tags": [
@@ -359,6 +392,7 @@
       "slug": "Trace",
       "name": "Lissajous",
       "description": "Lissajous oscillator",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Trace#manual",
       "keywords": "oscilloscope scope",
       "tags": [
         "Oscillator",
@@ -372,6 +406,7 @@
       "slug": "Au",
       "name": "Au",
       "description": "Polyphonic chord converger",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Au#manual",
       "keywords": "",
       "hidden": false,
       "tags": [
@@ -382,6 +417,7 @@
       "slug": "Big",
       "name": "Myria",
       "description": "16 voice polyphonic chord generator",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Big#manual",
       "keywords": "",
       "hidden": false,
       "tags": [
@@ -392,7 +428,8 @@
       "slug": "Nissen",
       "name": "Nissen",
       "description": "Panel with a small person who lives in your rack.",
-      "keywords": "toy fun pet companion mascot animation dance dancer stickman gnome christmas",
+      "manualUrl": "https://library.vcvrack.com/Autinn/Nissen#manual",
+      "keywords": "toy fun pet companion mascot animation dance dancer stickman gnome christmas xmas x-mas",
       "hidden": false,
       "tags": [
         "Visual"
