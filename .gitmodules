@@ -671,7 +671,7 @@
 	url = https://github.com/sindarknave/EucQuant.git
 [submodule "repos/CosineKitty-Sapphire"]
 	path = repos/CosineKitty-Sapphire
-	url = https://github.com/cosinekitty/sapphire.git
+	url = https://github.com/cosinekitty/sapphire
 [submodule "repos/Chinenual-VCV"]
 	path = repos/Chinenual-VCV
 	url = https://github.com/chinenual/Chinenual-VCV.git
