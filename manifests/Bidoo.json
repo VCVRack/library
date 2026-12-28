@@ -1,6 +1,6 @@
 {
   "slug": "Bidoo",
-  "version": "2.7.19",
+  "version": "2.7.23",
   "license": "GPL-3.0-or-later",
   "name": "Bidoo",
   "brand": "Bidoo",
@@ -237,6 +237,16 @@
       "manualUrl": "https://github.com/sebastien-bouffier/Bidoo/wiki/ACnE",
       "tags": [
         "Mixer"
+      ]
+    },
+    {
+      "slug": "MIXETTE",
+      "name": "mIXeTTe",
+      "description": "DJ live mixer: 16 stereo tracks, 3 aux, a filter of 8 types on every track and on the main, crossfader and cue",
+      "manualUrl": "https://github.com/sebastien-bouffier/Bidoo/wiki/mIXeTTe",
+      "tags": [
+        "Mixer",
+        "Filter"
       ]
     },
     {
