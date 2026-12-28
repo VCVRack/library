@@ -1,7 +1,7 @@
 {
   "slug": "VsWorld",
   "name": "V's World",
-  "version": "2.1.4",
+  "version": "2.2.0",
   "license": "GPL-3.0-or-later",
   "brand": "V's World",
   "author": "Viktor Schiff",
@@ -14,18 +14,8 @@
   "changelogUrl": "",
   "modules": [
     {
-      "slug": "XLimitJIAutotuner",
-      "name": "X-Limit JI Autotuner",
-      "description": "Dynamic just intonation tuner",
-      "tags": [
-        "Polyphonic",
-        "Tuner",
-        "Quantizer"
-      ]
-    },
-    {
       "slug": "XLimitJIAutotuner2",
-      "name": "X-Limit JI Autotuner II",
+      "name": "X-Limit JI Autotuner",
       "description": "Complex dynamic just intonation tuner",
       "tags": [
         "Polyphonic",
@@ -34,13 +24,25 @@
       ]
     },
     {
+      "slug": "XLimitJIAutotuner",
+      "name": "X-Limit JI Autotuner (Legacy)",
+      "description": "Legacy version replaced by X-Limit JI Autotuner",
+      "tags": [
+        "Polyphonic",
+        "Quantizer",
+        "Tuner"
+      ],
+      "hidden": true
+    },
+    {
       "slug": "XLimitJIVCO",
-      "name": "X-Limit JI VCO",
-      "description": "Wavetable VCO for Autotuner modules",
+      "name": "X-Limit JI VCO (Legacy)",
+      "description": "Legacy wavetable VCO for Autotuner modules",
       "tags": [
         "Polyphonic",
         "VCO"
-      ]
+      ],
+      "hidden": true
     }
   ]
 }
