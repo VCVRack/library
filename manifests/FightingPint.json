@@ -2,11 +2,12 @@
   "slug": "FightingPint",
   "name": "Fighting Pint",
   "brand": "Fighting Pint",
-  "version": "2.0.2",
+  "version": "2.0.5",
   "license": "GPL-3.0-or-later",
   "author": "Fighting Pint",
   "authorEmail": "agentf64@gmail.com",
-  "authorUrl": "",
+  "authorUrl": "https://www.fightingpint.com",
+  "manualUrl": "https://github.com/agentf64/RackNavigator",
   "pluginUrl": "https://github.com/agentf64/RackNavigator",
   "sourceUrl": "https://github.com/agentf64/RackNavigator",
   "modules": [
@@ -17,6 +18,30 @@
       "tags": [
         "Utility",
         "Visual"
+      ]
+    },
+    {
+      "slug": "ABCSequencer",
+      "name": "ABC Sequencer",
+      "description": "Polyphonic ABC notation sequencer",
+      "tags": [
+        "Sequencer"
+      ]
+    },
+    {
+      "slug": "ABCVoice16",
+      "name": "ABC Voice 16 Expander",
+      "description": "16 independent ABC voices with polyphonic V/Oct and Gate outputs",
+      "tags": [
+        "Expander"
+      ]
+    },
+    {
+      "slug": "ABCVoice8",
+      "name": "ABC Voice 8 Expander",
+      "description": "8 independent ABC voices with polyphonic V/Oct and Gate outputs and optional chord symbols",
+      "tags": [
+        "Expander"
       ]
     }
   ]
