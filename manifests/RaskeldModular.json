@@ -1,14 +1,14 @@
 {
   "slug": "RaskeldModular",
   "name": "Raskeld Modular",
-  "version": "2.3.1",
+  "version": "2.4.0",
   "license": "GPL-3.0-or-later",
   "brand": "Raskeld Modular",
   "author": "Jonathan Davies",
   "authorEmail": "",
-  "authorUrl": "",
-  "pluginUrl": "",
-  "manualUrl": "https://github.com/jono-davies/bevegelser/blob/main/README.md",
+  "authorUrl": "https://raskeld.com/",
+  "pluginUrl": "https://raskeld.com/modules/",
+  "manualUrl": "https://raskeld.com/modules/",
   "sourceUrl": "https://github.com/jono-davies/bevegelser",
   "donateUrl": "",
   "changelogUrl": "",
@@ -16,6 +16,7 @@
     {
       "slug": "Bevegelser",
       "name": "Bevegelser",
+      "manualUrl": "https://raskeld.com/modules/bevegelser.html",
       "description": "Arrangement automation: a clocked timeline of gates, triggers and CV shapes across the parts of a song",
       "tags": [
         "Sequencer",
@@ -28,6 +29,7 @@
     {
       "slug": "BevegelserExpander",
       "name": "Bevegelser Expander",
+      "manualUrl": "https://raskeld.com/modules/bevegelser.html#expander-more-lanes",
       "description": "Eight more lanes for Bevegelser. Place it touching the right-hand side of Bevegelser (or of another expander); up to three",
       "tags": [
         "Expander",
@@ -39,6 +41,7 @@
     {
       "slug": "Guthan",
       "name": "Guthan",
+      "manualUrl": "https://raskeld.com/modules/guthan.html",
       "description": "A self-contained synth voice for driven, dirty and percussive sounds with built in hard-synced wavetable oscillator, seven colours of noise, a driven low-pass filter, AD envelope, three LFOs that can sync to a clock, a scale quantiser, polyphony and optional stereo spread.",
       "tags": [
         "Synth voice",
@@ -51,10 +54,132 @@
     {
       "slug": "Endebyrdnes",
       "name": "Endebyrdnes",
+      "manualUrl": "https://raskeld.com/modules/endebyrdnes.html",
       "description": "A sixteen-step note sequencer drawn as a grid: one note per step, with per-step velocity, gate length, probability, ratchets and accumulator notes, five playback modes, clock division and multiplication, and a scale and root that the notes are held to",
       "tags": [
         "Sequencer",
         "Clock modulator"
+      ]
+    },
+    {
+      "slug": "Hearm",
+      "name": "Hearm",
+      "manualUrl": "https://raskeld.com/modules/hearm.html",
+      "description": "Four industrial drum voices and a sequencer of four eight-step patterns, which can chain into one of 32 steps, with swing, to play them: a kick, a snare, a hat and a metal voice, each with its own overdrive and sample-rate reducer, accent, CV over tune, decay and character, a random loop that varies it from hit to hit and leaves hits out, an audio and a trigger output of its own, a solo button, and a place in a stereo mix with a band-pass filter, an overload and ducking from the kick. Three faults can be turned up: a sagging supply, misfiring triggers and bad contacts",
+      "tags": [
+        "Drum",
+        "Synth voice",
+        "Sequencer",
+        "Distortion"
+      ]
+    },
+    {
+      "slug": "Resonans",
+      "name": "Resonans",
+      "manualUrl": "https://raskeld.com/modules/resonans.html",
+      "description": "A resonator that plays in tune: three tuned strings that sound takes on the pitch of when it is played through them, following 1 V/oct to within a few cents over eight octaves, or one string for each note of a polyphonic pitch cable. A chord for the strings, detune, decay as a time up to for ever, damping, an overdrive inside the loop, a pitch-locked sample-rate and bit reducer, a built-in exciter to strike it as a voice, a bow that keeps the strings sounding, a bridge for them to buzz against or something loose to rattle on them, damping that can leave the overtones ringing instead of the note, hold, and a stereo spread",
+      "tags": [
+        "Physical modeling",
+        "Effect",
+        "Synth voice",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Blandan",
+      "name": "Blandan",
+      "manualUrl": "https://raskeld.com/modules/blandan.html",
+      "description": "A mixer of twenty-four strips, each stereo or mono as it is patched, on a worn desk. Every strip has a fader, mute and solo, a low and a high cut, two sends, a CV input for its level and one that can be pointed at any other control, and four knobs for how it is worn: levels that drift, tape that wobbles, heat, and dirt. The desk adds bleed between neighbouring strips, a supply that sags under a loud mix, ducking, overload, and eight scenes with a CV input that moves the whole desk from one mix to another",
+      "tags": [
+        "Mixer",
+        "Panning",
+        "Effect",
+        "Distortion"
+      ]
+    },
+    {
+      "slug": "Brecan",
+      "name": "Brecan",
+      "manualUrl": "https://raskeld.com/modules/brecan.html",
+      "description": "A distortion in three bands. Each band has its own circuit (warm, hard, fuzz or fold), its own drive with a CV input, level and solo, and a band with no drive comes through untouched, so the low end can be left clean under a wrecked top. Round them: a supply that can be starved and that sags under loud playing, a feedback loop that sounds a note and follows 1 V/oct, and an envelope follower with a sidechain that moves the drive",
+      "tags": [
+        "Distortion",
+        "Effect",
+        "Waveshaper",
+        "Dynamics"
+      ]
+    },
+    {
+      "slug": "Snaed",
+      "name": "Sn\u00e6d",
+      "manualUrl": "https://raskeld.com/modules/snaed.html",
+      "description": "A sample player and chopper for one sample. A trigger plays a stretch of it, set by START and LENGTH on a screen that shows the whole file, and that can snap to the hits found in it. The same stretch can be read as grains: their order is a random pattern that repeats until you ask for another, and their rate can be free, a division of a clock, or a note at 1 V/oct. Whatever is played wears the sample where it was played, until you restore it. Eight stretches can be kept under eight keys and chosen by voltage; QUALITY keeps the sample as an old sampler would, and a filter follows the mix",
+      "tags": [
+        "Sampler",
+        "Granular",
+        "Clock modulator",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "Swearm",
+      "name": "Swearm",
+      "manualUrl": "https://raskeld.com/modules/swearm.html",
+      "description": "A supersaw voice: seven saws round one pitch, with a filter, an ADSR and three LFOs. The saws' beating can be held to a clock so that it repeats once a beat or a bar; a gate can gather them into one saw and let them bloom apart; SPREAD goes on past detune into a chord in the chosen scale; and each saw wanders on a random pattern that repeats. With a mono sub, grit, a drive, a scale quantiser, polyphony and a screen that shows where each saw sits",
+      "tags": [
+        "Oscillator",
+        "Synth voice",
+        "Polyphonic",
+        "Quantizer",
+        "Clock modulator"
+      ]
+    },
+    {
+      "slug": "Stilk",
+      "name": "Stilk",
+      "manualUrl": "https://raskeld.com/modules/stilk.html",
+      "description": "A stem recorder that stands beside Blandan: every strip in use, the two effect returns and the mix, each to a WAV file of its own, all starting on the same sample, so a patch can be taken into a DAW later or never. Stems are recorded wet (as each strip goes into the mix, so that together they are the mix), dry (as each arrives), or both; at 16, 24 or 32 bits; started by the button, or by a trigger or a gate once ARM is lit, and stopped by a trigger of its own. MIX ONLY records the mix alone",
+      "tags": [
+        "Recording",
+        "Expander",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "Draen",
+      "name": "Dr\u00e6n",
+      "manualUrl": "https://raskeld.com/modules/draen.html",
+      "description": "A drone voice: five saws, each tuned on its own over a root that follows 1 V/oct, through a rough filter on each side, with three LFOs that can be sent to different places. Eight chords sit under eight buttons and move the knobs themselves, gliding, with a voltage to go between them; the saws can be tuned in equal or pure intervals, or freely, and kept in a scale so that one chord is right on every root. Their beating is set in Hz and can be held to a clock; they can push on each other in a ring, wander, and droop as a starved supply would. A polyphonic cable gives each saw a note of its own",
+      "tags": [
+        "Oscillator",
+        "Drone",
+        "Synth voice",
+        "Filter",
+        "Low-frequency oscillator",
+        "Quantizer"
+      ]
+    },
+    {
+      "slug": "Folm",
+      "name": "Folm",
+      "manualUrl": "https://raskeld.com/modules/folm.html",
+      "description": "A playing hand: it takes a chord on a polyphonic cable, or builds one over a single note, and plays it as a hand would for other modules to sound, with a pitch, a gate and a velocity for each note. The notes are rolled over a set span, in six orders, with the bass apart if wanted; soft notes speak late as a piano's do, one voice is brought out, each finger has its own small habits and the whole strays slowly from one chord to the next. A switch makes it a strum, with a lighter back stroke. Single lines get the same touch. It makes no sound of its own",
+      "tags": [
+        "Arpeggiator",
+        "Polyphonic",
+        "Quantizer",
+        "Random",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "Bede",
+      "name": "Bede",
+      "manualUrl": "https://raskeld.com/modules/bede.html",
+      "description": "The day's rhythms, reckoned from the calendar: four wheels of gates, one each for the day, the week, the moon and the year, played by a clock. Their hits are the hours of light, the day of the week, the fullness of the moon and the month of the old English year as Bede gives it, spread evenly and each turned by the cycle above it, so that today's four belong together and tomorrow's are different. Some months have a custom that changes the wheels from pass to pass. Nothing in it is random, and it has no knobs",
+      "tags": [
+        "Clock modulator",
+        "Sequencer"
       ]
     }
   ]
