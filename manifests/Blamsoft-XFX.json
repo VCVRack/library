@@ -2,7 +2,7 @@
   "brand": "Blamsoft",
   "slug": "Blamsoft-XFX",
   "name": "Blamsoft XFX",
-  "version": "2.0.6",
+  "version": "2.0.7",
   "license": "MIT",
   "author": "Blamsoft",
   "authorEmail": "info@blamsoft.com",
@@ -25,6 +25,19 @@
         "Distortion",
         "Delay",
         "Reverb"
+      ]
+    },
+    {
+      "slug": "Sampler",
+      "name": "XFX Sampler",
+      "description": "A sampler that plays one-shot or gated notes from a keyboard (GATE and V/OCT), with looping and granular modes.",
+      "manualUrl": "https://blamsoft.com/vcv-rack/xfx-sampler/manual/",
+      "tags": [
+        "Sampler",
+        "Granular",
+        "Delay",
+        "Effect",
+        "Recording"
       ]
     }
   ]
