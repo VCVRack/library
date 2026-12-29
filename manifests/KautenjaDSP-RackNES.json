@@ -1,24 +1,24 @@
 {
   "slug": "KautenjaDSP-RackNES",
-  "version": "2.2.1",
+  "version": "2.4.1",
   "minRackVersion": "2.4.0",
   "license": "GPL-3.0-or-later",
   "name": "RackNES",
   "brand": "ArhythmeticUnits",
-  "description": "A voltage-controlled Nintendo Entertainment System emulator and Game Genie expander",
+  "description": "A Nintendo Entertainment System emulator with keyboard and CV control, plus CV Genie input and output expanders",
   "author": "Christian Kauten",
   "authorEmail": "arhythmetic.units@gmail.com",
   "authorUrl": "https://github.com/Kautenja",
   "pluginUrl": "https://github.com/Arhythmetic-Units/RackNES",
   "manualUrl": "https://github.com/Arhythmetic-Units/RackNES/releases/latest/download/RackNES.pdf",
   "sourceUrl": "https://github.com/Arhythmetic-Units/RackNES",
-  "changelogUrl": "https://github.com/Arhythmetic-Units/RackNES/blob/master/CHANGELOG.md",
+  "changelogUrl": "https://github.com/Arhythmetic-Units/RackNES/blob/main/CHANGELOG.md",
   "modules": [
     {
       "slug": "RackNES",
       "name": "RackNES",
-      "description": "A Nintendo Entertainment System emulator with CV",
-      "keywords": "NES Nintendo Famicom chiptune video game emulator",
+      "description": "Play nine bundled cartridges or load your own NES ROM. Control both players with keys, buttons and gates, and change game speed with CV.",
+      "keywords": "NES Nintendo Famicom chiptune video game emulator keyboard WASD",
       "manualUrl": "https://github.com/Arhythmetic-Units/RackNES/releases/latest/download/RackNES.pdf",
       "hidden": false,
       "tags": [
@@ -30,8 +30,19 @@
     {
       "slug": "InputGenie",
       "name": "CV Genie (Input)",
-      "description": "Expander for RackNES",
+      "description": "Place left of RackNES to control game memory with eight assignable CV inputs. Selects maps automatically for recognized ROMs.",
       "keywords": "NES Nintendo Game Genie cheat code memory CV",
+      "manualUrl": "https://github.com/Arhythmetic-Units/RackNES/releases/latest/download/CVGenie.pdf",
+      "hidden": false,
+      "tags": [
+        "Expander"
+      ]
+    },
+    {
+      "slug": "OutputGenie",
+      "name": "CV Genie (Output)",
+      "description": "Place right of RackNES to read game memory as eight CV, gate or change-trigger outputs. Selects maps automatically for recognized ROMs.",
+      "keywords": "NES Nintendo Famicom game memory CV gate trigger",
       "manualUrl": "https://github.com/Arhythmetic-Units/RackNES/releases/latest/download/CVGenie.pdf",
       "hidden": false,
       "tags": [
