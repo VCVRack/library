@@ -1,0 +1,27 @@
+{
+  "slug": "Rupokupo",
+  "name": "Rupokupo",
+  "version": "2.5.1",
+  "license": "GPL-3.0-or-later",
+  "brand": "Rupokupo",
+  "author": "Rupokupo",
+  "authorEmail": "",
+  "authorUrl": "https://github.com",
+  "pluginUrl": "https://github.com",
+  "manualUrl": "https://github.com",
+  "sourceUrl": "https://github.com",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "EuroTRK16",
+      "name": "16-Track Eurorack Tracker",
+      "description": "16-Track Eurorack Tracker Sequencer with 51 Functions, 48 Mono Outputs, 14-Bit CVMOD & CV Modulation Inputs",
+      "tags": [
+        "Sequencer",
+        "Polyphonic",
+        "Clock modulator"
+      ]
+    }
+  ]
+}

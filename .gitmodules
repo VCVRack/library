@@ -1389,3 +1389,6 @@
 [submodule "repos/MIYAMELO"]
 	path = repos/MIYAMELO
 	url = https://github.com/MIYAMELO/MELOMAP
+[submodule "repos/Rupokupo"]
+	path = repos/Rupokupo
+	url = https://github.com/Rupokupo/EuroTRK-VCV
