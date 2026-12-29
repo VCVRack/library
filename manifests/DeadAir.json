@@ -1,7 +1,7 @@
 {
   "slug": "DeadAir",
   "name": "DeadAir",
-  "version": "2.0.2",
+  "version": "2.0.4",
   "license": "GPL-3.0-or-later",
   "brand": "Dead Air",
   "author": "Eik Amen / null4bl3",
@@ -55,6 +55,14 @@
         "Random",
         "Sequencer",
         "Synth voice"
+      ]
+    },
+    {
+      "slug": "MiniFM6",
+      "name": "MiniFM6",
+      "description": "6-op FM/ring-mod oscillator with Wave/Timbre/Shape macros, individual operator pitch, resonant filter, and CV control",
+      "tags": [
+        "Oscillator"
       ]
     }
   ]
