@@ -1392,3 +1392,6 @@
 [submodule "repos/Rupokupo"]
 	path = repos/Rupokupo
 	url = https://github.com/Rupokupo/EuroTRK-VCV
+[submodule "repos/ArhythmeticUnits-Basis"]
+	path = repos/ArhythmeticUnits-Basis
+	url = https://github.com/Arhythmetic-Units/Basis

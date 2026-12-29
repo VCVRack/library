@@ -21391,5 +21391,71 @@
         "creationTimestamp": 1798510731
       }
     }
+  },
+  "ArhythmeticUnits-Basis": {
+    "buildTimestamp": 1798586261,
+    "creationTimestamp": 1798586261,
+    "modules": {
+      "Pascal": {
+        "creationTimestamp": 1798586261
+      },
+      "Hertz": {
+        "creationTimestamp": 1798586261
+      },
+      "Weber": {
+        "creationTimestamp": 1798586261
+      },
+      "Kirchhoff": {
+        "creationTimestamp": 1798586261
+      },
+      "Ampere": {
+        "creationTimestamp": 1798586261
+      },
+      "Farad": {
+        "creationTimestamp": 1798586261
+      },
+      "Radian": {
+        "creationTimestamp": 1798586261
+      },
+      "Coulomb": {
+        "creationTimestamp": 1798586261
+      },
+      "Volt": {
+        "creationTimestamp": 1798586261
+      },
+      "Henry": {
+        "creationTimestamp": 1798586261
+      },
+      "PascalManual": {
+        "creationTimestamp": 1798586261
+      },
+      "HertzManual": {
+        "creationTimestamp": 1798586261
+      },
+      "WeberManual": {
+        "creationTimestamp": 1798586261
+      },
+      "KirchhoffManual": {
+        "creationTimestamp": 1798586261
+      },
+      "AmpereManual": {
+        "creationTimestamp": 1798586261
+      },
+      "FaradManual": {
+        "creationTimestamp": 1798586261
+      },
+      "RadianManual": {
+        "creationTimestamp": 1798586261
+      },
+      "CoulombManual": {
+        "creationTimestamp": 1798586261
+      },
+      "VoltManual": {
+        "creationTimestamp": 1798586261
+      },
+      "HenryManual": {
+        "creationTimestamp": 1798586261
+      }
+    }
   }
 }

@@ -1,0 +1,247 @@
+{
+  "slug": "ArhythmeticUnits-Basis",
+  "version": "2.0.1",
+  "license": "GPL-3.0-or-later",
+  "name": "Basis",
+  "brand": "ArhythmeticUnits",
+  "author": "Christian Kauten",
+  "authorEmail": "arhythmetic.units@gmail.com",
+  "sourceUrl": "https://github.com/Arhythmetic-Units/Basis",
+  "changelogUrl": "https://github.com/Arhythmetic-Units/Basis/blob/main/CHANGELOG.md",
+  "pluginUrl": "https://github.com/Arhythmetic-Units/Basis",
+  "description": "Modular synthesis tools for rhythm, envelopes, phase modulation, voltage processing, filtering, tape sampling, dynamics and stereo mixing",
+  "modules": [
+    {
+      "slug": "Pascal",
+      "name": "Pascal (Compressor & Expander)",
+      "description": "Full-band and three-band dynamics with sidechain filtering, wet drive, tone control and 12 CV inputs",
+      "tags": [
+        "Compressor",
+        "Distortion",
+        "Dynamics",
+        "Envelope follower"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Pascal.pdf",
+      "keywords": "sidechain ducking parallel compression multiband saturation"
+    },
+    {
+      "slug": "Hertz",
+      "name": "Hertz (Acid Filter)",
+      "description": "Polyphonic resonant ladder with rotating velocity-sensitive strikes, dynamic damping and simultaneous low-pass, band-pass and high-pass outputs",
+      "tags": [
+        "Filter",
+        "Polyphonic"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Hertz.pdf",
+      "keywords": "acid ladder squelch resonance distortion overdrive ping percussion"
+    },
+    {
+      "slug": "Weber",
+      "name": "Weber (Tape Machine)",
+      "description": "Stereo tape recorder and looper with rolling capture, overdubbing, clocked slices and voltage-controlled playback in either direction",
+      "tags": [
+        "Sampler",
+        "Recording"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Weber.pdf",
+      "keywords": "tape recorder sampler wav flac mp3 loop reverse varispeed through-zero"
+    },
+    {
+      "slug": "Kirchhoff",
+      "name": "Kirchhoff (Stereo Mixer)",
+      "description": "Four stereo channels with CV control of level, pan, width and effects send, plus a stereo return and mix bus compression, crosstalk and drive",
+      "tags": [
+        "Mixer",
+        "Panning",
+        "Quad"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Kirchhoff.pdf",
+      "keywords": "aux bus summing stereo mixer mute solo"
+    },
+    {
+      "slug": "Ampere",
+      "name": "Ampere (Coupled Function Generator)",
+      "description": "Two polyphonic function generators with slew limiting, spring dynamics, rate coupling, phase locking and an XY scope",
+      "tags": [
+        "Function generator",
+        "Slew limiter",
+        "Envelope generator",
+        "LFO",
+        "Polyphonic"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Ampere.pdf",
+      "keywords": "rise fall freeze relay lock gravity inertia elastic cross modulation"
+    },
+    {
+      "slug": "Farad",
+      "name": "Farad (Envelope Generator)",
+      "description": "Polyphonic ADSR envelope with charge memory, velocity response, free and gated loops, optical lag and a live display",
+      "tags": [
+        "Envelope generator",
+        "LFO",
+        "Polyphonic"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Farad.pdf",
+      "keywords": "attack decay sustain release retrigger bipolar modulation lag difference"
+    },
+    {
+      "slug": "Radian",
+      "name": "Radian (Phase LFO)",
+      "description": "Four polyphonic LFO outputs with adjustable phase, frequency ratios, repeatable random waves, clock sync and external phase control",
+      "tags": [
+        "LFO",
+        "Polyphonic",
+        "Clock modulator"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Radian.pdf",
+      "keywords": "quadrature modulation sync spread phase offset harmonic random sample hold orbit warp"
+    },
+    {
+      "slug": "Coulomb",
+      "name": "Coulomb (Rhythm Generator)",
+      "description": "Two coupled rhythm generators with audio and CV excitation, bursts, envelopes and 32-step phrase capture",
+      "tags": [
+        "Random",
+        "Sequencer",
+        "Envelope generator"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Coulomb.pdf",
+      "keywords": "generative rhythm percussion velocity ratchet excitation capture shuffle"
+    },
+    {
+      "slug": "Volt",
+      "name": "Volt (Dual Voltage Processor)",
+      "description": "Two polyphonic voltage processors with range learning, scale quantization, diatonic harmony and CV blending between eight operations",
+      "tags": [
+        "Utility",
+        "Polyphonic",
+        "Mixer",
+        "Quantizer"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Volt.pdf",
+      "keywords": "math offset attenuverter calibration curve fold quantizer ring modulator RMS"
+    },
+    {
+      "slug": "Henry",
+      "name": "Henry (Magnetic Oscillator)",
+      "description": "Two magnetic windings with induction pulses, ring modulation, frequency pulling and pitch-preserving randomization",
+      "tags": [
+        "Oscillator",
+        "Polyphonic",
+        "Dual"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Henry.pdf",
+      "keywords": "VCO FM PM magnetic feedback induction hysteresis ratio ring modulation"
+    },
+    {
+      "slug": "PascalManual",
+      "name": "Pascal Manual",
+      "description": "36 HP passive reference panel for Pascal dynamics curves, timing, band meters and CV scales",
+      "tags": [
+        "Blank",
+        "Visual"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Pascal.pdf",
+      "keywords": "panel guide reference dynamics curves, timing and band meters"
+    },
+    {
+      "slug": "HertzManual",
+      "name": "Hertz Manual",
+      "description": "36 HP passive reference panel for Hertz filter responses, accent, melt and CV scales",
+      "tags": [
+        "Blank",
+        "Visual"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Hertz.pdf",
+      "keywords": "panel guide reference filter responses, accent and melt"
+    },
+    {
+      "slug": "WeberManual",
+      "name": "Weber Manual",
+      "description": "36 HP passive reference panel for Weber loop editing, capture, tape speed and CV scales",
+      "tags": [
+        "Blank",
+        "Visual"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Weber.pdf",
+      "keywords": "panel guide reference loop editing, capture and tape speed"
+    },
+    {
+      "slug": "KirchhoffManual",
+      "name": "Kirchhoff Manual",
+      "description": "36 HP passive reference panel for Kirchhoff stereo placement, effects routing, meters and CV scales",
+      "tags": [
+        "Blank",
+        "Visual"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Kirchhoff.pdf",
+      "keywords": "panel guide reference stereo placement, effects routing and meters"
+    },
+    {
+      "slug": "AmpereManual",
+      "name": "Ampere Manual",
+      "description": "36 HP passive reference panel for Ampere coupling, spring response, derived outputs and CV scales",
+      "tags": [
+        "Blank",
+        "Visual"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Ampere.pdf",
+      "keywords": "panel guide reference coupling, spring response and derived outputs"
+    },
+    {
+      "slug": "FaradManual",
+      "name": "Farad Manual",
+      "description": "36 HP passive reference panel for Farad gate timing, charge memory, velocity and CV scales",
+      "tags": [
+        "Blank",
+        "Visual"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Farad.pdf",
+      "keywords": "panel guide reference gate timing, charge memory and velocity"
+    },
+    {
+      "slug": "RadianManual",
+      "name": "Radian Manual",
+      "description": "36 HP passive reference panel for Radian phase spacing, clock ratios, wave shaping and CV scales",
+      "tags": [
+        "Blank",
+        "Visual"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Radian.pdf",
+      "keywords": "panel guide reference phase spacing, clock ratios and wave shaping"
+    },
+    {
+      "slug": "CoulombManual",
+      "name": "Coulomb Manual",
+      "description": "36 HP passive reference panel for Coulomb charge, bursts, phrase capture and CV scales",
+      "tags": [
+        "Blank",
+        "Visual"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Coulomb.pdf",
+      "keywords": "panel guide reference charge, bursts and phrase capture"
+    },
+    {
+      "slug": "VoltManual",
+      "name": "Volt Manual",
+      "description": "36 HP passive reference panel for Volt range learning, transfer curves, arithmetic and CV scales",
+      "tags": [
+        "Blank",
+        "Visual"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Volt.pdf",
+      "keywords": "panel guide reference range learning, transfer curves and arithmetic"
+    },
+    {
+      "slug": "HenryManual",
+      "name": "Henry Manual",
+      "description": "36 HP passive reference panel for Henry oscillator ratios, magnetic coupling, outputs and CV scales",
+      "tags": [
+        "Blank",
+        "Visual"
+      ],
+      "manualUrl": "https://github.com/Arhythmetic-Units/Basis/releases/latest/download/Henry.pdf",
+      "keywords": "panel guide reference phase modulation magnetic coupling"
+    }
+  ]
+}
