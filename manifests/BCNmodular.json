@@ -1,7 +1,7 @@
 {
   "slug": "BCNmodular",
   "name": "BCNmodular",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "license": "GPL-3.0-or-later",
   "brand": "BCNmodular",
   "description": "Probabilistic voice router, arrangement structure generator and micro-timing humanizer",
@@ -9,7 +9,7 @@
   "authorEmail": "santi@bcnmodular.com",
   "authorUrl": "https://github.com/santifort-commits/BCNmodular",
   "pluginUrl": "https://github.com/santifort-commits/BCNmodular",
-  "manualUrl": "https://github.com/santifort-commits/BCNmodular/raw/main/doc/BCNmodular_Manual_v2.2.pdf",
+  "manualUrl": "https://github.com/santifort-commits/BCNmodular/raw/main/doc/BCNmodular_Manual.pdf",
   "sourceUrl": "https://github.com/santifort-commits/BCNmodular",
   "donateUrl": "",
   "changelogUrl": "https://github.com/santifort-commits/BCNmodular#changelog",

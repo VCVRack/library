@@ -1049,7 +1049,7 @@
 	url = https://github.com/jackarkydev/Astravox.git
 [submodule "repos/BCNmodular"]
 	path = repos/BCNmodular
-	url = https://github.com/santifort-commits/BCNmodular.git
+	url = https://github.com/santifort-commits/BCNmodular
 [submodule "repos/WaveOfHormuz"]
 	path = repos/WaveOfHormuz
 	url = https://github.com/quaternionmedia/waveofhormuz.git
