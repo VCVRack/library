@@ -1,0 +1,135 @@
+{
+  "slug": "Grotto",
+  "name": "Grotto",
+  "version": "2.1.5",
+  "license": "GPL-3.0-or-later",
+  "brand": "Grotto",
+  "author": "Forrest Baer",
+  "authorEmail": "vcv@frrst.xyz",
+  "pluginUrl": "https://github.com/forrestbaer/grotto-vcv",
+  "authorUrl": "https://frrst.xyz/",
+  "manualUrl": "https://library.vcvrack.com/grotto",
+  "sourceUrl": "https://github.com/forrestbaer/grotto-vcv",
+  "changelogUrl": "",
+  "minRackVersion": "2.4.0",
+  "modules": [
+    {
+      "slug": "FALLS",
+      "name": "FALLS",
+      "description": "Three modal percussion voices",
+      "tags": [
+        "Physical modeling",
+        "Drum",
+        "Oscillator"
+      ]
+    },
+    {
+      "slug": "DRIPS",
+      "name": "DRIPS",
+      "description": "Probabilistic clock divider",
+      "tags": [
+        "Clock generator",
+        "Clock modulator",
+        "Random"
+      ]
+    },
+    {
+      "slug": "SKITTER",
+      "name": "SKITTER",
+      "description": "Dual semi-random envelope generator",
+      "tags": [
+        "Envelope generator",
+        "Function generator",
+        "Random",
+        "Dual",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "LICHEN",
+      "name": "LICHEN",
+      "description": "Macro waveshaper and logic",
+      "tags": [
+        "Waveshaper",
+        "Logic",
+        "Utility",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "BASIN",
+      "name": "BASIN",
+      "description": "Quad triangle VCO/LFO with wavefolder",
+      "tags": [
+        "Oscillator",
+        "Low-frequency oscillator",
+        "Ring modulator",
+        "Waveshaper",
+        "Mixer",
+        "Quad"
+      ]
+    },
+    {
+      "slug": "SMOKE",
+      "name": "SMOKE",
+      "description": "Three multi-tap delays",
+      "tags": [
+        "Delay",
+        "Effect",
+        "Filter"
+      ]
+    },
+    {
+      "slug": "SOLEMN",
+      "name": "SOLEMN",
+      "description": "Two-channel distortion and bitcrusher",
+      "tags": [
+        "Distortion",
+        "Waveshaper",
+        "Effect",
+        "Dual",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "CRICKET",
+      "name": "CRICKET",
+      "description": "Dual low-pass gate",
+      "tags": [
+        "Low-pass gate",
+        "Dual",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "CAIRN",
+      "name": "CAIRN",
+      "description": "8-stage shift register",
+      "tags": [
+        "Sequencer",
+        "Utility",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "GLYPH",
+      "name": "GLYPH",
+      "description": "Three 1-to-2 switches",
+      "tags": [
+        "Switch",
+        "Utility",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "RIPPLE",
+      "name": "RIPPLE",
+      "description": "Tap-tempo quad sine LFO",
+      "tags": [
+        "Low-frequency oscillator",
+        "Clock modulator",
+        "Quad"
+      ]
+    }
+  ]
+}

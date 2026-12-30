@@ -1395,3 +1395,6 @@
 [submodule "repos/ArhythmeticUnits-Basis"]
 	path = repos/ArhythmeticUnits-Basis
 	url = https://github.com/Arhythmetic-Units/Basis
+[submodule "repos/Grotto"]
+	path = repos/Grotto
+	url = https://github.com/forrestbaer/grotto-vcv
