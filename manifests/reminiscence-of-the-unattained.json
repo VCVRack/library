@@ -1,7 +1,7 @@
 {
   "slug": "reminiscence-of-the-unattained",
   "name": "reminiscence of the unattained",
-  "version": "2.5.1",
+  "version": "2.6.1",
   "license": "GPL-3.0-or-later",
   "author": "Kinovice",
   "authorEmail": "karlderletzte@holnishaus.de",
@@ -156,6 +156,16 @@
         "Sample and hold",
         "Noise",
         "Slew limiter",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Panneggio",
+      "name": "Panneggio",
+      "description": "Wavefolder with five folding stages and a second shaper for triangle waves, crossfaded by order; timbre, symmetry and order with CV, oversampling, polyphonic with individual settings for all 16 channels",
+      "tags": [
+        "Waveshaper",
+        "Distortion",
         "Polyphonic"
       ]
     }
