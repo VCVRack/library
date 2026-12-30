@@ -1,0 +1,78 @@
+{
+  "slug": "RubatoAudio",
+  "name": "Rubato Audio",
+  "version": "2.2.0",
+  "license": "https://vcvrack.com/eula",
+  "brand": "Rubato Audio",
+  "author": "Lyle Mills",
+  "modules": [
+    {
+      "slug": "Swatches",
+      "name": "Swatches",
+      "description": "95 synthesis engines with per-note Unison, stereo, LPG, oscillator sync and optional Variation expander",
+      "tags": [
+        "Oscillator",
+        "Synth voice",
+        "Polyphonic"
+      ],
+      "manualUrl": "https://rubato.audio/palette-vcv/manual/#start"
+    },
+    {
+      "slug": "SwatchesVariation",
+      "name": "Swatches Variation",
+      "description": "Triggered Step and smooth Drift for eight destinations, with independent amount CV and fine detune. Works beside Swatches or any of its other expanders.",
+      "tags": [
+        "Expander",
+        "Random",
+        "Polyphonic"
+      ],
+      "manualUrl": "https://rubato.audio/palette-vcv/manual/#variation"
+    },
+    {
+      "slug": "SwatchesUnison",
+      "name": "Swatches Unison",
+      "description": "Per-note voice stacks with Detune, Width and four macro spreads; mono/poly CV and independent depths. Works beside Swatches or any of its other expanders.",
+      "tags": [
+        "Expander",
+        "Polyphonic"
+      ],
+      "manualUrl": "https://rubato.audio/palette-vcv/manual/#unison"
+    },
+    {
+      "slug": "SwatchesFidelity",
+      "name": "Swatches Fidelity",
+      "description": "Bit-depth and sample-rate reduction on each voice, with presets modelled on old computers, samplers and telephones (the presets alone are also in Swatches' Settings). Works beside Swatches or its other expanders.",
+      "tags": [
+        "Expander",
+        "Distortion",
+        "Polyphonic"
+      ],
+      "manualUrl": "https://rubato.audio/palette-vcv/manual/#fidelity"
+    },
+    {
+      "slug": "SwatchesEngine",
+      "name": "Swatches Engine",
+      "description": "Knobs and CV for the loaded engine's own controls, such as Chiptune's arpeggio rate, step decay and bass, or Speech's contour and speed. Works beside Swatches or its other expanders.",
+      "tags": [
+        "Expander",
+        "Polyphonic"
+      ],
+      "manualUrl": "https://rubato.audio/palette-vcv/manual/#engine-expander"
+    },
+    {
+      "slug": "SwatchesTouch",
+      "name": "Swatches Touch",
+      "description": "MIDI and MPE notes for Swatches, with per-note velocity, pressure and slide (or aftertouch and mod wheel) routed to its macros, envelope and level. Presets for common MPE controllers. Works beside Swatches or its other expanders.",
+      "tags": [
+        "Expander",
+        "Polyphonic",
+        "Controller"
+      ],
+      "manualUrl": "https://rubato.audio/palette-vcv/manual/#touch"
+    }
+  ],
+  "authorEmail": "support@rubato.audio",
+  "authorUrl": "https://rubato.audio",
+  "pluginUrl": "https://rubato.audio/palette-vcv/manual/",
+  "manualUrl": "https://rubato.audio/palette-vcv/manual/"
+}

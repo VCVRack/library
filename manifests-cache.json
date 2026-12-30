@@ -21514,5 +21514,29 @@
         "creationTimestamp": 1798649989
       }
     }
+  },
+  "RubatoAudio": {
+    "buildTimestamp": 1798659015,
+    "creationTimestamp": 1798659015,
+    "modules": {
+      "Swatches": {
+        "creationTimestamp": 1798659015
+      },
+      "SwatchesVariation": {
+        "creationTimestamp": 1798659015
+      },
+      "SwatchesUnison": {
+        "creationTimestamp": 1798659015
+      },
+      "SwatchesFidelity": {
+        "creationTimestamp": 1798659015
+      },
+      "SwatchesEngine": {
+        "creationTimestamp": 1798659015
+      },
+      "SwatchesTouch": {
+        "creationTimestamp": 1798659015
+      }
+    }
   }
 }
