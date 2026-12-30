@@ -2,8 +2,8 @@
   "slug": "CardamomTools",
   "name": "Cardamom Tools",
   "description": "Oscillators, filters and stereo effects",
-  "version": "2.0.0",
-  "license": "proprietary",
+  "version": "2.0.1",
+  "license": "https://vcvrack.com/eula",
   "brand": "Cardamom Tools",
   "author": "Cardamom Flower",
   "authorEmail": "fazzaricostantino@gmail.com",
@@ -12,7 +12,7 @@
   "manualUrl": "https://cardamomflower.dev/cardamomtools/",
   "sourceUrl": "",
   "donateUrl": "",
-  "changelogUrl": "",
+  "changelogUrl": "https://library.vcvrack.com/CardamomTools/changelog",
   "modules": [
     {
       "slug": "Ionio",
