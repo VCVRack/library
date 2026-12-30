@@ -10002,7 +10002,7 @@
     }
   },
   "KautenjaDSP-PotatoChips": {
-    "buildTimestamp": 1646088442.7333226,
+    "buildTimestamp": 1798651147,
     "creationTimestamp": 1594395479.9564288,
     "modules": {
       "2A03": {
@@ -10085,6 +10085,18 @@
       },
       "MiniBoss": {
         "creationTimestamp": 1628937471.353227
+      },
+      "YM2151": {
+        "creationTimestamp": 1798651147
+      },
+      "YMF262": {
+        "creationTimestamp": 1798651147
+      },
+      "YMF262Operator": {
+        "creationTimestamp": 1798651147
+      },
+      "YM2151Operator": {
+        "creationTimestamp": 1798651147
       }
     }
   },
