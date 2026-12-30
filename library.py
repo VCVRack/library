@@ -7,12 +7,11 @@ import json
 import shutil
 import subprocess
 import webbrowser
-from concurrent.futures import ThreadPoolExecutor, as_completed
 from urllib.parse import urlsplit
 
 import requests
 
-from py.common import choose, error, format_bullets, format_items, info, is_valid_slug, run, run_retry, warn
+from py.common import choose, error, format_bullets, format_items, info, is_valid_slug, retry, run, run_retry, warn
 from py import config, manifest_cache, modulargrid
 from py.plugin import Plugin
 
@@ -88,30 +87,6 @@ def create_plugins(paths=None, commit=None, repo_url=None):
 	return plugins
 
 
-def review_plugins_concurrently(plugins, func):
-	if not plugins:
-		return []
-
-	with ThreadPoolExecutor(max_workers=len(plugins)) as executor:
-		futures = {executor.submit(func, plugin): plugin for plugin in plugins}
-
-		reviewed_plugins = []
-		for future in as_completed(futures):
-			plugin = futures[future]
-			try:
-				warnings = future.result()
-				if warnings:
-					info(f"Agent reported issues with {plugin.get_slug()}.")
-			except Exception as exception:
-				warnings = [f"Agent review of {plugin.get_slug()} failed.\n{exception}"]
-			if warnings:
-				warn(format_bullets(warnings))
-				if choose("[a]pprove, [r]eject: ", "ar") == "r":
-					continue
-			reviewed_plugins.append(plugin)
-	return reviewed_plugins
-
-
 def get_repo_commit_paths(plugins):
 	"""Returns paths to commit to update the plugins."""
 	commit_paths = set()
@@ -176,15 +151,14 @@ def review(paths=None, commit=None, repo_url=None):
 					print(json.dumps(plugin.manifest, indent="  "))
 					if choose("[a]pprove, [r]eject: ", "ar") == "r":
 						continue
+				elif agent:
+					info("Reviewing source code with agent")
+					retry(lambda: agent.review_source(plugin))
 
 				reviewed_plugins.append(plugin)
 			except Exception as exception:
 				error(f"{plugin.get_slug()}: {exception}")
 				choose("[r]eject: ", "r")
-
-		if agent and any(plugin.source_dir for plugin in reviewed_plugins):
-			info("Reviewing source code with agent")
-			reviewed_plugins = review_plugins_concurrently(reviewed_plugins, agent.review_source)
 
 		# If source plugins need building, clear the toolchain build directory.
 		if any(plugin.source_dir for plugin in reviewed_plugins):
@@ -211,14 +185,13 @@ def review(paths=None, commit=None, repo_url=None):
 					warn(format_bullets(warnings))
 					if choose("[a]pprove, [r]eject: ", "ar") == "r":
 						continue
+				if agent:
+					info("Reviewing binaries with agent")
+					retry(lambda: agent.review_dist(plugin))
 				reviewed_plugins.append(plugin)
 			except Exception as exception:
 				error(f"{plugin.get_slug()}: {exception}")
 				choose("[r]eject: ", "r")
-
-		if agent and reviewed_plugins:
-			info("Reviewing binaries with agent")
-			reviewed_plugins = review_plugins_concurrently(reviewed_plugins, agent.review_dist)
 
 		# Install packages to Rack plugin directory.
 		installed_plugins = []
