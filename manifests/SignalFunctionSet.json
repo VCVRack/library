@@ -1,7 +1,7 @@
 {
   "slug": "SignalFunctionSet",
   "name": "Signal Function Set",
-  "version": "2.29.0",
+  "version": "2.30.0",
   "_comment": "Build script will modify slug/name/version for dev builds to allow coexistence",
   "license": "GPL-3.0-or-later",
   "brand": "SignalFunctionSet",
@@ -665,12 +665,12 @@
     {
       "slug": "Pole",
       "name": "Pole",
-      "description": "Stereo filter of four pole pairs, placed together or spread into four peaks.",
+      "description": "Stereo multimode filter with four movable pole pairs.",
+      "manualUrl": "https://signalfunctionset.com/projects/pole/",
       "tags": [
         "Filter",
         "Effect"
-      ],
-      "hidden": true
+      ]
     },
     {
       "slug": "Stray",
@@ -823,6 +823,60 @@
         "Low-frequency oscillator",
         "Physical modeling",
         "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Stagger",
+      "name": "Stagger",
+      "description": "Stereo delay with separate time and feedback for each of 16 harmonics.",
+      "manualUrl": "https://signalfunctionset.com/projects/stagger/",
+      "tags": [
+        "Delay",
+        "Effect",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Stem",
+      "name": "Stem",
+      "description": "Part of the Signal Function Set Mixing System. Channel strip that links to Desk without cables.",
+      "manualUrl": "https://signalfunctionset.com/projects/stem/",
+      "tags": [
+        "Mixer",
+        "Panning",
+        "Voltage-controlled amplifier"
+      ]
+    },
+    {
+      "slug": "Desk",
+      "name": "Desk",
+      "description": "Part of the Signal Function Set Mixing System. Master and submix, with a recorder.",
+      "manualUrl": "https://signalfunctionset.com/projects/desk/",
+      "tags": [
+        "Mixer",
+        "Recording"
+      ]
+    },
+    {
+      "slug": "Return",
+      "name": "Return",
+      "description": "Part of the Signal Function Set Mixing System. Effect send and return for Desk.",
+      "manualUrl": "https://signalfunctionset.com/projects/return/",
+      "tags": [
+        "Mixer",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "Booth",
+      "name": "Booth",
+      "description": "Part of the Signal Function Set Mixing System. Filter, compressor and limiter for Desk.",
+      "manualUrl": "https://signalfunctionset.com/projects/booth/",
+      "tags": [
+        "Mixer",
+        "Compressor",
+        "Filter",
+        "Limiter"
       ]
     }
   ]
