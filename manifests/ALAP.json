@@ -1,14 +1,14 @@
 {
   "slug": "ALAP",
   "name": "ALAP",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "license": "proprietary",
   "brand": "ALAP",
   "author": "Al Learned",
   "authorEmail": "",
   "authorUrl": "https://alapaudio.com",
   "pluginUrl": "https://alapaudio.com",
-  "manualUrl": "",
+  "manualUrl": "https://www.alapaudio.com/vcv-rack/",
   "sourceUrl": "",
   "donateUrl": "",
   "changelogUrl": "",
@@ -37,6 +37,17 @@
       "description": "Wavefolder modelled on hardware recordings: AM, one fold and three folds, with symmetry",
       "tags": [
         "Waveshaper",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Noise",
+      "name": "Noise",
+      "description": "Noise source with six types, continuous color, pitched digital noise, crackle and a random sample and hold",
+      "tags": [
+        "Noise",
+        "Random",
+        "Sample and hold",
         "Polyphonic"
       ]
     }
