@@ -1,7 +1,7 @@
 {
   "slug": "SpaceKidLabs",
   "name": "SpaceKidLabs",
-  "version": "2.8.0",
+  "version": "2.9.0",
   "license": "GPL-3.0-or-later",
   "brand": "SpaceKidLabs",
   "author": "SpaceKidLabs",
@@ -115,6 +115,28 @@
         "Effect",
         "Polyphonic",
         "Stereo"
+      ]
+    },
+    {
+      "slug": "RASTER",
+      "name": "RASTER",
+      "description": "Image effects for sound: the sound becomes a picture (a live spectrogram), one of 15 effects edits it (blur, shift, shear, rotate, pixel sort, swirl, datamosh, a mask in time with the clock and more), and the picture is played again. The panel shows the picture before and after. CV on everything, stereo",
+      "tags": [
+        "Effect",
+        "Filter",
+        "Stereo",
+        "Visual"
+      ]
+    },
+    {
+      "slug": "RASTER-X4",
+      "name": "RASTER X4",
+      "description": "RASTER with four effects one after the other, as the plugin has them: the sound becomes a picture, each of the four edits it (15 effects), and the picture is played again. The panel shows the picture after every step. CV on everything, Mix all, Output with a limiter, stereo",
+      "tags": [
+        "Effect",
+        "Filter",
+        "Stereo",
+        "Visual"
       ]
     }
   ]
