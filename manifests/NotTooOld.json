@@ -1,7 +1,7 @@
 {
   "slug": "NotTooOld",
   "name": "NotTooOld",
-  "version": "2.4.2",
+  "version": "2.4.3",
   "license": "GPL-3.0-or-later",
   "brand": "NotTooOld",
   "author": "Cyrille",
@@ -135,6 +135,66 @@
         "Effect"
       ],
       "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/AulaLive/"
+    },
+    {
+      "slug": "Tape8",
+      "name": "Tape 8",
+      "description": "Multitrack recorder with a timeline: 8 stereo tracks, or up to 29 with groups that record 8 tracks from one cable; mixer, automation, loop, master clock",
+      "tags": [
+        "Recording",
+        "Mixer",
+        "Clock generator"
+      ],
+      "keywords": "multitrack multi-track DAW stems arranger tape looper timeline automation",
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/Tape8/"
+    },
+    {
+      "slug": "SeqSampler",
+      "name": "SeqSampler",
+      "description": "8-track sample groovebox: built-in sampling, parameter locks, 64-step patterns; played with the mouse or MIDI controllers",
+      "tags": [
+        "Sampler",
+        "Sequencer",
+        "Drum",
+        "MIDI"
+      ],
+      "keywords": "groovebox sampler parameter locks p-locks step sequencer launchpad drum machine",
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/SeqSampler/"
+    },
+    {
+      "slug": "SeqFM",
+      "name": "SeqFM",
+      "description": "8-track FM groovebox: 4-operator voices, 64-step patterns, parameter locks, 128 sounds; played with the mouse or MIDI controllers",
+      "tags": [
+        "Synth voice",
+        "Sequencer",
+        "MIDI"
+      ],
+      "keywords": "groovebox FM parameter locks p-locks step sequencer launchpad",
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/SeqFM/"
+    },
+    {
+      "slug": "SeqTracker",
+      "name": "SeqTracker",
+      "description": "8-track CV / gate tracker: two commands per line, independent patterns, note, drum or modulation tracks; played with the mouse or MIDI controllers",
+      "tags": [
+        "Sequencer",
+        "MIDI"
+      ],
+      "keywords": "tracker pattern sequencer CV gate launchpad",
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/SeqTracker/"
+    },
+    {
+      "slug": "SeqTwine",
+      "name": "SeqTwine",
+      "description": "8-track groovebox on the Twine engines: filter, 4 LFOs per track, parameter locks, 128 sounds; played with the mouse or MIDI controllers",
+      "tags": [
+        "Synth voice",
+        "Sequencer",
+        "MIDI"
+      ],
+      "keywords": "groovebox macro oscillator parameter locks p-locks step sequencer launchpad",
+      "manualUrl": "https://old-but-not-too-old.github.io/NotTooOld/SeqTwine/"
     },
     {
       "slug": "Recorder",
