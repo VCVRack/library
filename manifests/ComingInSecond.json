@@ -1,7 +1,7 @@
 {
   "slug": "ComingInSecond",
   "name": "Coming in Second",
-  "version": "2.5.1",
+  "version": "2.8.0",
   "license": "GPL-3.0-or-later",
   "brand": "Coming in Second",
   "author": "Jeremy Jensen",
@@ -84,6 +84,27 @@
         "Noise",
         "Mixer",
         "Sequencer"
+      ]
+    },
+    {
+      "slug": "Longhand",
+      "name": "Longhand",
+      "description": "Four LFOs you draw freehand on a wide screen or record with a knob, free-running or synced to a clock",
+      "manualUrl": "https://github.com/cominginsecond/ComingInSecond#longhand",
+      "tags": [
+        "LFO",
+        "Recording",
+        "Quad"
+      ]
+    },
+    {
+      "slug": "Shorthand",
+      "name": "Shorthand",
+      "description": "A knob recorder: turn a knob to record an LFO, and play it back free-running or synced to a clock",
+      "manualUrl": "https://github.com/cominginsecond/ComingInSecond#shorthand",
+      "tags": [
+        "LFO",
+        "Recording"
       ]
     }
   ]
