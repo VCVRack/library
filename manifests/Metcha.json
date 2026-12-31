@@ -1,7 +1,7 @@
 {
   "slug": "Metcha",
   "name": "Metcha",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "license": "GPL-3.0-or-later",
   "brand": "Metcha",
   "author": "Pablo",
@@ -16,7 +16,7 @@
     {
       "slug": "Gemina",
       "name": "Gemina",
-      "description": "Dual digital wavetable oscillator with display, join modes, chords, percussion, echo, vocoder, wavefolder and presets",
+      "description": "Dual digital wavetable oscillator with display, join modes, chords, percussion, delay and reverb, vocoder, wavefolder and presets",
       "tags": [
         "Oscillator",
         "Digital",
@@ -47,6 +47,19 @@
         "Function generator",
         "Clock modulator",
         "Dual"
+      ]
+    },
+    {
+      "slug": "Plexa",
+      "name": "Plexa",
+      "description": "Stereo multi-effect: six slots on two interwoven paths, with drawable curves, a 32-step sequencer and an external insert",
+      "tags": [
+        "Effect",
+        "Distortion",
+        "Delay",
+        "Reverb",
+        "Filter",
+        "Sequencer"
       ]
     }
   ]
