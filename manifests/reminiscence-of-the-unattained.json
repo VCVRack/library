@@ -1,7 +1,7 @@
 {
   "slug": "reminiscence-of-the-unattained",
   "name": "reminiscence of the unattained",
-  "version": "2.6.1",
+  "version": "2.7.0",
   "license": "GPL-3.0-or-later",
   "author": "Kinovice",
   "authorEmail": "karlderletzte@holnishaus.de",
@@ -43,7 +43,7 @@
     {
       "slug": "Marf248CvExpander",
       "name": "Bianca",
-      "description": "Poly CV expander for Sofonisba: additive Stage Time/Curve/Warp CV, per-stage Gate A/B outputs and a phasor output per section",
+      "description": "Poly CV expander for Sofonisba: additive Stage Time/Curve/Warp CV, per-stage Gate A/B outputs with adjustable length and a phasor output per section",
       "tags": [
         "Expander",
         "Sequencer",
@@ -150,7 +150,7 @@
     {
       "slug": "Azzardo",
       "name": "Azzardo",
-      "description": "Random voltage source: stepped random voltages with selectable number of states and distribution, two fluctuating voltages from smooth to stepped with internal or external clock, clock division and multiplication, pulse and gate outputs with probability, alternating sample and hold, integrator and three noise colors, polyphonic",
+      "description": "Random voltage source: stepped random voltages with selectable number of states and distribution, two fluctuating voltages from smooth to stepped with internal or external clock, clock division and multiplication, pulse and gate outputs with probability, alternating sample and hold, integrator and three noise colors with an equal-power mix, polyphonic",
       "tags": [
         "Random",
         "Sample and hold",
@@ -166,6 +166,16 @@
       "tags": [
         "Waveshaper",
         "Distortion",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Pieghe",
+      "name": "Pieghe",
+      "description": "Expander for Panneggio: position and amount of each of the five folds, each with attenuverter and CV up to audio rate, polyphonic with individual settings for all 16 channels",
+      "tags": [
+        "Expander",
+        "Waveshaper",
         "Polyphonic"
       ]
     }
