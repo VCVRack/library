@@ -1,0 +1,142 @@
+{
+  "slug": "WaveStackPhosphor",
+  "name": "WaveStack Phosphor",
+  "version": "2.1.0",
+  "license": "https://vcvrack.com/eula",
+  "brand": "SignalFunctionSet",
+  "author": "Stuart Frederich-Smith",
+  "authorEmail": "hello@signalfunctionset.com",
+  "authorUrl": "https://wavestack.app/",
+  "pluginUrl": "https://wavestack.app/",
+  "manualUrl": "https://wavestack.app/",
+  "sourceUrl": "",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "minRackVersion": "2.4.0",
+  "modules": [
+    {
+      "slug": "PhosphorStage",
+      "name": "Phosphor Stage",
+      "description": "Phosphor's expander for its left: background color, position, camera, glow, and level for the whole picture.",
+      "manualUrl": "https://wavestack.app/phosphor/",
+      "tags": [
+        "Expander",
+        "Visual"
+      ]
+    },
+    {
+      "slug": "Phosphor",
+      "name": "Phosphor",
+      "description": "3D oscilloscope with four views, trails up to a minute long, and CV over color, brightness, and camera, for up to 16 channels.",
+      "manualUrl": "https://wavestack.app/phosphor/",
+      "tags": [
+        "Visual",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "PhosphorShapes",
+      "name": "Phosphor Shapes",
+      "description": "A layer for Phosphor's right: over 100 shapes in seven families, dropped by gates or animated on a grid.",
+      "manualUrl": "https://wavestack.app/phosphor/",
+      "tags": [
+        "Expander",
+        "Visual",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "PhosphorSolids",
+      "name": "Phosphor Solids",
+      "description": "A layer for Phosphor's right: rectangles, ellipses, polygons, and stars filled with a color, a gradient, or an image, placed and turned in the 3D space.",
+      "manualUrl": "https://wavestack.app/phosphor/",
+      "tags": [
+        "Expander",
+        "Visual",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "PhosphorParticles",
+      "name": "Phosphor Particles",
+      "description": "A layer for Phosphor's right: up to 32,768 particles thrown from a point, a ring, a ball, or the beam, and moved by gravity, turbulence, swirl, and pull.",
+      "manualUrl": "https://wavestack.app/phosphor/",
+      "tags": [
+        "Expander",
+        "Visual",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "PhosphorEffects",
+      "name": "Phosphor Effects",
+      "description": "A layer for Phosphor's right: 35 shader effects in seven kinds on everything below it.",
+      "manualUrl": "https://wavestack.app/phosphor/",
+      "tags": [
+        "Expander",
+        "Visual"
+      ]
+    },
+    {
+      "slug": "PhosphorDelay",
+      "name": "Phosphor Delay",
+      "description": "A layer for Phosphor's right: a frame delay that repeats every layer to its left, fading, growing, and turning, with the time set by a knob or a clock.",
+      "manualUrl": "https://wavestack.app/phosphor/",
+      "tags": [
+        "Expander",
+        "Visual",
+        "Delay"
+      ]
+    },
+    {
+      "slug": "PhosphorLandscape",
+      "name": "Phosphor Landscape",
+      "description": "A layer for Phosphor's right: endless generated terrain to fly over, with CV over height, speed, heading, altitude, and fog.",
+      "manualUrl": "https://wavestack.app/phosphor/",
+      "tags": [
+        "Expander",
+        "Visual"
+      ]
+    },
+    {
+      "slug": "PhosphorTunnel",
+      "name": "Phosphor Tunnel",
+      "description": "A layer for Phosphor's right: a tunnel to fly through in six shapes and six wall patterns, with CV over width, twist, bend, and speed.",
+      "manualUrl": "https://wavestack.app/phosphor/",
+      "tags": [
+        "Expander",
+        "Visual"
+      ]
+    },
+    {
+      "slug": "PhosphorField",
+      "name": "Phosphor Field",
+      "description": "A layer for Phosphor's right: moving contour fields in six patterns, with CV over scale, lines, warp, and mirrors.",
+      "manualUrl": "https://wavestack.app/phosphor/",
+      "tags": [
+        "Expander",
+        "Visual"
+      ]
+    },
+    {
+      "slug": "PhosphorCells",
+      "name": "Phosphor Cells",
+      "description": "A layer for Phosphor's right: drifting cell patterns in six kinds, drawn as edges, fills, or dots, with CV over rows, scatter, and size.",
+      "manualUrl": "https://wavestack.app/phosphor/",
+      "tags": [
+        "Expander",
+        "Visual"
+      ]
+    },
+    {
+      "slug": "PhosphorStars",
+      "name": "Phosphor Stars",
+      "description": "A layer for Phosphor's right: a star field as a sky, a warp flight, a galaxy, or linked constellations, with CV over density, speed, and heading.",
+      "manualUrl": "https://wavestack.app/phosphor/",
+      "tags": [
+        "Expander",
+        "Visual"
+      ]
+    }
+  ]
+}

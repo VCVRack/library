@@ -21601,5 +21601,62 @@
         "creationTimestamp": 1798821249
       }
     }
+  },
+  "WaveStackModulate": {
+    "buildTimestamp": 1798825278,
+    "creationTimestamp": 1798825278,
+    "modules": {
+      "ModulateCV": {
+        "creationTimestamp": 1798825278
+      },
+      "Modulate": {
+        "creationTimestamp": 1798825278
+      },
+      "ModulateTaps": {
+        "creationTimestamp": 1798825278
+      }
+    }
+  },
+  "WaveStackPhosphor": {
+    "buildTimestamp": 1798825278,
+    "creationTimestamp": 1798825278,
+    "modules": {
+      "PhosphorStage": {
+        "creationTimestamp": 1798825278
+      },
+      "Phosphor": {
+        "creationTimestamp": 1798825278
+      },
+      "PhosphorShapes": {
+        "creationTimestamp": 1798825278
+      },
+      "PhosphorSolids": {
+        "creationTimestamp": 1798825278
+      },
+      "PhosphorParticles": {
+        "creationTimestamp": 1798825278
+      },
+      "PhosphorEffects": {
+        "creationTimestamp": 1798825278
+      },
+      "PhosphorDelay": {
+        "creationTimestamp": 1798825278
+      },
+      "PhosphorLandscape": {
+        "creationTimestamp": 1798825278
+      },
+      "PhosphorTunnel": {
+        "creationTimestamp": 1798825278
+      },
+      "PhosphorField": {
+        "creationTimestamp": 1798825278
+      },
+      "PhosphorCells": {
+        "creationTimestamp": 1798825278
+      },
+      "PhosphorStars": {
+        "creationTimestamp": 1798825278
+      }
+    }
   }
 }

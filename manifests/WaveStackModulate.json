@@ -1,0 +1,52 @@
+{
+  "slug": "WaveStackModulate",
+  "name": "WaveStack Modulate",
+  "version": "2.0.2",
+  "license": "https://vcvrack.com/eula",
+  "brand": "SignalFunctionSet",
+  "author": "Stuart Frederich-Smith",
+  "authorEmail": "hello@signalfunctionset.com",
+  "authorUrl": "https://wavestack.app/",
+  "pluginUrl": "https://wavestack.app/modulate/",
+  "manualUrl": "https://wavestack.app/",
+  "sourceUrl": "",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "minRackVersion": "2.4.0",
+  "modules": [
+    {
+      "slug": "ModulateCV",
+      "name": "Modulate CV",
+      "description": "Modulate's expander for its left: a CV for each source's depth, offset, phase, spread, smooth and rough.",
+      "manualUrl": "https://wavestack.app/modulate/",
+      "tags": [
+        "Expander",
+        "Low-frequency oscillator"
+      ]
+    },
+    {
+      "slug": "Modulate",
+      "name": "Modulate",
+      "description": "Four modulation sources, LFOs to chaos, mixed through a matrix into eight outputs.",
+      "manualUrl": "https://wavestack.app/modulate/",
+      "tags": [
+        "Low-frequency oscillator",
+        "Random",
+        "Mixer",
+        "Clock modulator",
+        "Utility"
+      ]
+    },
+    {
+      "slug": "ModulateTaps",
+      "name": "Modulate Taps",
+      "description": "Modulate's expander for its right: all four taps of every source as jacks, and each source's on a poly jack.",
+      "manualUrl": "https://wavestack.app/modulate/",
+      "tags": [
+        "Expander",
+        "Low-frequency oscillator",
+        "Polyphonic"
+      ]
+    }
+  ]
+}
