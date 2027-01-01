@@ -21586,5 +21586,17 @@
         "creationTimestamp": 1798659015
       }
     }
+  },
+  "Lodoseq": {
+    "buildTimestamp": 1798821249,
+    "creationTimestamp": 1798821249,
+    "modules": {
+      "Zhamba": {
+        "creationTimestamp": 1798821249
+      },
+      "ZhambaSplit": {
+        "creationTimestamp": 1798821249
+      }
+    }
   }
 }

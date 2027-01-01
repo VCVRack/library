@@ -1398,3 +1398,6 @@
 [submodule "repos/Grotto"]
 	path = repos/Grotto
 	url = https://github.com/forrestbaer/grotto-vcv
+[submodule "repos/Lodoseq"]
+	path = repos/Lodoseq
+	url = https://github.com/Reece4000/zhamba

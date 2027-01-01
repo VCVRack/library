@@ -1,0 +1,34 @@
+{
+  "slug": "Lodoseq",
+  "name": "Lodoseq",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "author": "Reece4000",
+  "authorUrl": "https://lodoseq.com",
+  "pluginUrl": "https://lodoseq.com/zhamba",
+  "manualUrl": "https://lodoseq.com/zhamba/manual",
+  "sourceUrl": "https://github.com/Reece4000/zhamba",
+  "modules": [
+    {
+      "slug": "Zhamba",
+      "name": "Zhamba",
+      "description": "8-track tracker sequencer",
+      "tags": [
+        "Sequencer",
+        "Logic",
+        "Polyphonic"
+      ],
+      "keywords": "tracker chiptune pattern phrase chain table groove"
+    },
+    {
+      "slug": "ZhambaSplit",
+      "name": "Zhamba Split",
+      "description": "Splits a Zhamba output into separate jacks",
+      "tags": [
+        "Utility",
+        "Polyphonic"
+      ],
+      "keywords": "tracker splitter breakout"
+    }
+  ]
+}
