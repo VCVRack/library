@@ -1,0 +1,80 @@
+{
+  "slug": "Tidewrack",
+  "name": "Tidewrack",
+  "version": "2.0.0",
+  "license": "proprietary",
+  "brand": "Tidewrack",
+  "author": "Tidewrack",
+  "authorEmail": "tidewracksynths@gmail.com",
+  "authorUrl": "",
+  "pluginUrl": "",
+  "manualUrl": "https://tidewracksynths.github.io/stroke/",
+  "sourceUrl": "",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "Stroke",
+      "name": "Stroke",
+      "description": "Resizable, groove-based clock: 55 grooves that move every output, whatever its ratio, and your own from MIDI files. Four outputs, each with ratio, groove, length, delay and chance",
+      "tags": [
+        "Clock generator",
+        "Clock modulator",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Oars",
+      "name": "Oars",
+      "description": "Stroke expander: eight more clock outputs that divide or multiply, each with its own groove, length, delay and chance. Place to the right of Stroke; up to three chain",
+      "tags": [
+        "Expander",
+        "Clock generator",
+        "Clock modulator",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Tattoo",
+      "name": "Tattoo",
+      "description": "Drum sequencer expander for Stroke: sixteen steps with velocity, chance and rolls, for up to 27 channels that swing with Stroke's groove. Place to the left of Stroke; up to four chain, for 64 steps. Needs a Convoy to the right of Stroke for its outputs",
+      "tags": [
+        "Expander",
+        "Sequencer",
+        "Drum",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Convoy",
+      "name": "Convoy",
+      "description": "Drum outputs for Stroke: nine channels, each with a gate and a velocity, that play the patterns of Tattoo. Place to the right of Stroke; up to three chain",
+      "tags": [
+        "Expander",
+        "Drum",
+        "Sequencer",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Shanty",
+      "name": "Shanty",
+      "description": "Euclidean rhythm expander for Stroke: turns any clock output into a rhythm of hits spread over up to 32 steps, with rotation, bunching, rolls, variation and room left for another clock. Place to the left of Stroke; one is enough for every clock",
+      "tags": [
+        "Expander",
+        "Clock generator",
+        "Sequencer",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "Tiller",
+      "name": "Tiller",
+      "description": "CV expander for Stroke: nine inputs with amounts, each moving any setting of any clock output or drum channel. Place to the left of Stroke; up to four chain",
+      "tags": [
+        "Expander",
+        "Polyphonic"
+      ]
+    }
+  ]
+}

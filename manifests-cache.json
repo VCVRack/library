@@ -21682,5 +21682,29 @@
         "creationTimestamp": 1798825278
       }
     }
+  },
+  "Tidewrack": {
+    "buildTimestamp": 1798848421,
+    "creationTimestamp": 1798848421,
+    "modules": {
+      "Stroke": {
+        "creationTimestamp": 1798848421
+      },
+      "Oars": {
+        "creationTimestamp": 1798848421
+      },
+      "Tattoo": {
+        "creationTimestamp": 1798848421
+      },
+      "Convoy": {
+        "creationTimestamp": 1798848421
+      },
+      "Shanty": {
+        "creationTimestamp": 1798848421
+      },
+      "Tiller": {
+        "creationTimestamp": 1798848421
+      }
+    }
   }
 }
