@@ -281,7 +281,7 @@ def review(paths=None, commit=None, repo_url=None):
 	run_retry("./Rack", "-t", "4", cwd=config.RACK_SYSTEM_DIR)
 
 	# Resize screenshots
-	info("Resizing screenshots")
+	info("Generating PNG and WebP screenshots")
 	run_retry("make", f"-j{os.cpu_count() or 1}", cwd=config.SCREENSHOTS_DIR)
 
 	# Upload packages
@@ -320,7 +320,7 @@ def review(paths=None, commit=None, repo_url=None):
 
 	for plugin in reviewed_plugins:
 		slug = plugin.get_slug()
-		publication_message = f"Published [{slug}](https://library.vcvrack.com/{slug}) {plugin.get_version()} at https://github.com/VCVRack/library/commit/{library_commit}"
+		publication_message = f"Published {slug} {plugin.get_version()} at https://library.vcvrack.com/{slug} {library_commit}"
 		print(publication_message)
 		if not plugin.is_source_in_library():
 			continue
