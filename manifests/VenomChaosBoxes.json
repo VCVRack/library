@@ -1,24 +1,24 @@
 {
   "slug": "VenomChaosBoxes",
   "name": "Venom Chaos Boxes",
-  "description": "A collection of complete synths based on chaos derived from simple circuits and feedback",
-  "version": "2.1.0",
+  "description": "A collection of modules inspired by hardware synths that create chaos from simple circuits and feedback",
+  "version": "2.1.1",
   "license": "proprietary",
   "brand": "Venom",
   "author": "David Benham",
   "authorEmail": "david.benham42@gmail.com",
   "authorUrl": "",
   "pluginUrl": "",
-  "manualUrl": "https://github.com/DaveBenham/VenomPremium/blob/main/VenomChaosBoxes.md",
+  "manualUrl": "https://library.vcvrack.com/VenomChaosBoxes#manual",
   "sourceUrl": "",
   "donateUrl": "https://paypal.me/DaveBenhamMusic",
-  "changelogUrl": "https://github.com/DaveBenham/VenomPremium/blob/main/VenomChaosBoxesChangeLog.md",
+  "changelogUrl": "https://library.vcvrack.com/VenomChaosBoxes/changelog",
   "modules": [
     {
       "slug": "ChaosGatesExpander",
       "name": "Chaos Gates Expander",
       "description": "Adds additional shift register gate outputs to Chaos Box modules. Included with any Chaos Boxes purchase",
-      "manualUrl": "https://github.com/DaveBenham/VenomPremium/blob/main/VenomChaosBoxes.md#chaos-gates-expander",
+      "manualUrl": "https://library.vcvrack.com/VenomChaosBoxes/ChaosGatesExpander#manual",
       "tags": [
         "Expander"
       ]
@@ -27,7 +27,7 @@
       "slug": "ChaosVoltsExpander",
       "name": "Chaos Volts Expander",
       "description": "Adds additional shift register CV outputs to Chaos Box modules. Included with any Chaos Boxes purchase",
-      "manualUrl": "https://github.com/DaveBenham/VenomPremium/blob/main/VenomChaosBoxes.md#chaos-volts-expander",
+      "manualUrl": "https://library.vcvrack.com/VenomChaosBoxes/ChaosVoltsExpander#manual",
       "tags": [
         "Expander"
       ]
@@ -36,7 +36,7 @@
       "slug": "HybridKnot",
       "name": "Hybrid Knot",
       "description": "Digitial emulation of the Lorre Mill Double Knot synthesizer incorporating elements of both versions 2 and 3",
-      "manualUrl": "https://github.com/DaveBenham/VenomPremium/blob/main/VenomChaosBoxes.md#hybrid-knot",
+      "manualUrl": "https://library.vcvrack.com/VenomChaosBoxes/HybridKnot#manual",
       "tags": [
         "Envelope generator",
         "Logic",
@@ -52,7 +52,7 @@
       "slug": "Venjolin",
       "name": "Venjolin",
       "description": "Digitial emulation of the After Later Audio Benjolin V2 plus enhancements",
-      "manualUrl": "https://github.com/DaveBenham/VenomPremium/blob/main/VenomChaosBoxes.md#venjolin",
+      "manualUrl": "https://library.vcvrack.com/VenomChaosBoxes/Venjolin#manual",
       "tags": [
         "Filter",
         "Low-frequency oscillator",
@@ -66,7 +66,7 @@
       "slug": "VenjolinPlus",
       "name": "Venjolin +",
       "description": "Digitial emulation of the After Later Audio Benjolin V2 plus twin peaks resonator and other enhancements. Included with purchase of Venjolin",
-      "manualUrl": "https://github.com/DaveBenham/VenomPremium/blob/main/VenomChaosBoxes.md#venjolin-plus",
+      "manualUrl": "https://library.vcvrack.com/VenomChaosBoxes/VenjolinPlus#manual",
       "tags": [
         "Filter",
         "Low-frequency oscillator",
@@ -80,7 +80,7 @@
       "slug": "VlippooBox",
       "name": "Vlippoo Box",
       "description": "Digitial emulation of Rob Hordijk's Blippoo Box 2018 version",
-      "manualUrl": "https://github.com/DaveBenham/VenomPremium/blob/main/VenomChaosBoxes.md#vlippoo-box",
+      "manualUrl": "https://library.vcvrack.com/VenomChaosBoxes/VlippooBox#manual",
       "tags": [
         "Filter",
         "Low-frequency oscillator",
@@ -94,7 +94,7 @@
       "slug": "VlippooBoxPlus",
       "name": "Vlippoo Box +",
       "description": "Digitial emulation of Rob Hordijk's Blippoo Box with additional controls, inputs, and outputs. Included with purchase of Vlippoo Box",
-      "manualUrl": "https://github.com/DaveBenham/VenomPremium/blob/main/VenomChaosBoxes.md#vlippoo-box-plus",
+      "manualUrl": "https://library.vcvrack.com/VenomChaosBoxes/VlippooBoxPlus#manual",
       "tags": [
         "Filter",
         "Low-frequency oscillator",
