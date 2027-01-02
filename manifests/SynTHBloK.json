@@ -1,7 +1,7 @@
 {
   "slug": "SynTHBloK",
   "name": "SynTHBloK",
-  "version": "2.4.2",
+  "version": "2.4.4",
   "license": "GPL-3.0-or-later",
   "brand": "NoiZee ToyZ",
   "author": "Nicholas Kollmann",
@@ -94,7 +94,7 @@
     },
     {
       "slug": "Echo",
-      "name": "MTX-ECHO",
+      "name": "ECHO LOOP",
       "description": "Stereo delay and looper: 12 delay types (MTX ping-pong, clean digital, chorused, analog, tape, lo-fi, ducking, reverse, ping-pong, slap, octave shimmer, multi-head space echo), tap tempo and clock with 11 subdivisions incl. dual, freeze, kill dry, trails, reverb, 6 presets, 60 s stereo looper with overdub, play once and undo",
       "tags": [
         "Effect",
@@ -335,7 +335,7 @@
     },
     {
       "slug": "Stereo",
-      "name": "Stereo Phaser",
+      "name": "Stereo Shaper",
       "description": "Stereo width, tilt, air, glue, punch and clip, with analyzer",
       "tags": [
         "Effect",
