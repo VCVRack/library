@@ -21706,5 +21706,17 @@
         "creationTimestamp": 1798848421
       }
     }
+  },
+  "MADZINE-Originals": {
+    "buildTimestamp": 1798913425,
+    "creationTimestamp": 1798913425,
+    "modules": {
+      "VCO": {
+        "creationTimestamp": 1798913425
+      },
+      "VCF": {
+        "creationTimestamp": 1798913425
+      }
+    }
   }
 }

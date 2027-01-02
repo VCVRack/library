@@ -1,0 +1,35 @@
+{
+  "slug": "MADZINE-Originals",
+  "name": "MADZINE Originals",
+  "version": "2.0.0",
+  "license": "proprietary",
+  "brand": "MADZINE",
+  "author": "MAD",
+  "authorEmail": "madzinetw@gmail.com",
+  "authorUrl": "https://madzine.work",
+  "pluginUrl": "https://madzine.work",
+  "manualUrl": "https://madzine.work/modules.html",
+  "sourceUrl": "",
+  "donateUrl": "https://www.patreon.com/c/madzinetw",
+  "modules": [
+    {
+      "slug": "VCO",
+      "name": "VCO",
+      "description": "16HP polyphonic oscillator with sine-to-fold, sine-to-saw and sine-to-pulse outputs, shape and symmetry with CV per output, and exponential or through-zero linear FM. Waveforms analyzed from recordings of hardware oscillators.",
+      "tags": [
+        "Oscillator",
+        "Polyphonic"
+      ]
+    },
+    {
+      "slug": "VCF",
+      "name": "VCF",
+      "description": "12HP polyphonic filter with five-track input mixer, even-harmonic drive, 18 dB, 24 dB and ping modes, simultaneous LPF, BPF and HPF outputs and an LPF/HPF blend output. LPF and BPF analyzed from recordings of hardware filters.",
+      "tags": [
+        "Filter",
+        "Mixer",
+        "Polyphonic"
+      ]
+    }
+  ]
+}
