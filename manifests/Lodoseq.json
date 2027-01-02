@@ -1,13 +1,13 @@
 {
   "slug": "Lodoseq",
   "name": "Lodoseq",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "license": "GPL-3.0-or-later",
   "author": "Reece4000",
   "authorUrl": "https://lodoseq.com",
-  "pluginUrl": "https://lodoseq.com/zhamba",
-  "manualUrl": "https://lodoseq.com/zhamba/manual",
-  "sourceUrl": "https://github.com/Reece4000/zhamba",
+  "pluginUrl": "https://lodoseq.com/rack",
+  "manualUrl": "https://lodoseq.com/rack/zhamba/manual",
+  "sourceUrl": "https://github.com/Reece4000/lodoseq-rack",
   "modules": [
     {
       "slug": "Zhamba",
@@ -29,6 +29,18 @@
         "Polyphonic"
       ],
       "keywords": "tracker splitter breakout"
+    },
+    {
+      "slug": "Antioch",
+      "name": "Antioch",
+      "description": "Sampler with slicing and a shaped envelope",
+      "manualUrl": "https://lodoseq.com/rack/antioch/manual",
+      "tags": [
+        "Sampler",
+        "Envelope generator",
+        "Polyphonic"
+      ],
+      "keywords": "sample player slicer slice chop loop break drum one-shot wav aiff flac mp3 ogg"
     }
   ]
 }
